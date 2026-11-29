@@ -3223,6 +3223,24 @@
         "rating": "4.8"
       },
       {
+        "id": "spa-vittacorpus",
+        "name": "Vitta Corpus",
+        "category": "Website",
+        "image": "/portfolio/spa-vittacorpus.webp",
+        "url": "https://demo-spa-vittacorpus.vercel.app",
+        "description": "Relaxing and therapeutic massage, lymphatic drainage and tired-leg care with Fernando in Póvoa de Varzim.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massage Therapy",
+        "location": "Póvoa de Varzim",
+        "reviewCount": "36+",
+        "rating": "5"
+      },
+      {
         "id": "mechanic-adelinolopes",
         "name": "Adelino Lopes",
         "category": "Website",
@@ -7838,7 +7856,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "440 projects across 62 industries",
+    "projectCount": "441 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

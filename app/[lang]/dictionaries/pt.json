@@ -1135,6 +1135,24 @@
         "rating": "4.8"
       },
       {
+        "id": "spa-vittacorpus",
+        "name": "Vitta Corpus",
+        "category": "Website",
+        "image": "/portfolio/spa-vittacorpus.webp",
+        "url": "https://demo-spa-vittacorpus.vercel.app",
+        "description": "Massagem de relaxamento e terapêutica, drenagem linfática e pernas cansadas com o Fernando na Póvoa de Varzim.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massagem Terapêutica",
+        "location": "Póvoa de Varzim",
+        "reviewCount": "36+",
+        "rating": "5"
+      },
+      {
         "id": "mechanic-adelinolopes",
         "name": "Adelino Lopes",
         "category": "Website",
@@ -7838,7 +7856,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "440 projetos em 62 setores",
+    "projectCount": "441 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
