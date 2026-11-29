@@ -7240,6 +7240,24 @@
         "rating": "4.5"
       },
       {
+        "id": "electrician-bfservicos",
+        "name": "bf Serviços Técnicos",
+        "category": "Website",
+        "image": "/portfolio/electrician-bfservicos.webp",
+        "url": "https://demo-electrician-bfservicos.vercel.app",
+        "description": "Eletricista na Madalena, Vila Nova de Gaia: instalações, reparações, quadros elétricos e iluminação.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Eletricista",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "3+",
+        "rating": "5"
+      },
+      {
         "id": "electrician-instalacaocerta",
         "name": "Instalação Certa - Soluções Elétricas",
         "category": "Website",
@@ -8036,7 +8054,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "451 projetos em 62 setores",
+    "projectCount": "452 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
