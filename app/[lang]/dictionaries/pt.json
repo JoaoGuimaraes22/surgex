@@ -379,6 +379,24 @@
         "rating": "4.7"
       },
       {
+        "id": "avac-avanorte",
+        "name": "Avanorte",
+        "category": "Website",
+        "image": "/portfolio/avac-avanorte.webp",
+        "url": "https://demo-avac-avanorte.vercel.app",
+        "description": "Avanorte, Porto: assistência técnica certificada, manutenção preventiva e instalação de ar condicionado para casas, lojas e escritórios.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "AVAC",
+        "location": "Porto",
+        "reviewCount": "5+",
+        "rating": "4.8"
+      },
+      {
         "id": "avac-frixira",
         "name": "Frixira",
         "category": "Website",
@@ -8108,7 +8126,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "455 projetos em 62 setores",
+    "projectCount": "456 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
