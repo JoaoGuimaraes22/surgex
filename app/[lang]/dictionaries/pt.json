@@ -5294,6 +5294,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-petfamily",
+        "name": "Pet Family Clínica Veterinária",
+        "category": "Website",
+        "image": "/portfolio/vet-petfamily.webp",
+        "url": "https://demo-vet-petfamily.vercel.app",
+        "description": "Clínica veterinária pequena em Aveiro: a Dra. Luísa cuida de cães e gatos, idosos e resgatados, a preços justos.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Clínica Veterinária",
+        "location": "Aveiro",
+        "reviewCount": "107+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-primetails",
         "name": "Prime Tails",
         "category": "Website",
@@ -8144,7 +8162,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "457 projetos em 62 setores",
+    "projectCount": "458 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
