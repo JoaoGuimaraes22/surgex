@@ -7492,6 +7492,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-andryrangel",
+        "name": "Andry Rangel - Estética Avançada & Academy",
+        "category": "Website",
+        "image": "/portfolio/estetica-andryrangel.webp",
+        "url": "https://demo-estetica-andryrangel.vercel.app",
+        "description": "Depilação a laser, micropigmentação de sobrancelhas e lábios, sobrancelhas e pestanas em Santarém.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Santarém",
+        "reviewCount": "62+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-bamboo",
         "name": "Bamboo - Clínica de Estética",
         "category": "Website",
@@ -8090,7 +8108,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "454 projetos em 62 setores",
+    "projectCount": "455 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

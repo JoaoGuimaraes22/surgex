@@ -417,6 +417,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-andryrangel",
+        "name": "Andry Rangel - Estética Avançada & Academy",
+        "category": "Website",
+        "image": "/portfolio/estetica-andryrangel.webp",
+        "url": "https://demo-estetica-andryrangel.vercel.app",
+        "description": "Laser hair removal, brow and lip micropigmentation, brows and lashes in Santarém.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Santarém",
+        "reviewCount": "62+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-bamboo",
         "name": "Bamboo - Clínica de Estética",
         "category": "Website",
@@ -8090,7 +8108,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "454 projects across 62 industries",
+    "projectCount": "455 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
