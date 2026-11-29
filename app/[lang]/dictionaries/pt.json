@@ -6790,6 +6790,24 @@
         "rating": "4.8"
       },
       {
+        "id": "cleaning-elelimpa",
+        "name": "Ele Limpa",
+        "category": "Website",
+        "image": "/portfolio/cleaning-elelimpa.webp",
+        "url": "https://demo-cleaning-elelimpa.vercel.app",
+        "description": "Limpeza de condomínios, casas e escritórios em Alhandra e Vila Franca de Xira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Limpeza",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "9+",
+        "rating": "5"
+      },
+      {
         "id": "limpezas-jm",
         "name": "JM Limpezas",
         "category": "Website",
@@ -7928,7 +7946,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "445 projetos em 62 setores",
+    "projectCount": "446 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
