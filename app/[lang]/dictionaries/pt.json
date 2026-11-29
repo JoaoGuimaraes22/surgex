@@ -2233,6 +2233,24 @@
         "rating": "4.3"
       },
       {
+        "id": "mechanic-zmauto",
+        "name": "ZM Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-zmauto.webp",
+        "url": "https://demo-mechanic-zmauto.vercel.app",
+        "description": "Eletricista auto em Valongo: alternadores, motores de arranque, ar condicionado e diagnóstico.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Valongo",
+        "reviewCount": "113+",
+        "rating": "4.6"
+      },
+      {
         "id": "clinic-cmeoeiras",
         "name": "Centro Médico e Enfermagem de Oeiras",
         "category": "Website",
@@ -8072,7 +8090,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "453 projetos em 62 setores",
+    "projectCount": "454 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
