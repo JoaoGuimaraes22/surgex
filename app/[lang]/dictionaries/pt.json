@@ -4699,6 +4699,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-monserrate",
+        "name": "Clínica Veterinária de Monserrate",
+        "category": "Website",
+        "image": "/portfolio/vet-monserrate.webp",
+        "url": "https://demo-vet-monserrate.vercel.app",
+        "description": "Veterinário de bairro em Monserrate, Viana do Castelo: consultas, vacinas, cirurgia e análises para cães e gatos com a Dra. Rita.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Viana do Castelo",
+        "reviewCount": "12+",
+        "rating": "4.6"
+      },
+      {
         "id": "vet-cvsintra",
         "name": "Clínica Veterinária de Sintra",
         "category": "Website",
@@ -7856,7 +7874,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "441 projetos em 62 setores",
+    "projectCount": "442 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
