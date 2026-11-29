@@ -991,6 +991,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-andreiareis",
+        "name": "Andreia Reis",
+        "category": "Website",
+        "image": "/portfolio/estetica-andreiareis.webp",
+        "url": "https://demo-estetica-andreiareis.vercel.app",
+        "description": "Massagem terapêutica, drenagem linfática e tratamentos de rosto no centro de Portimão.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massagem Terapêutica",
+        "location": "Portimão",
+        "reviewCount": "81+",
+        "rating": "5"
+      },
+      {
         "id": "spa-ariana",
         "name": "Ariana Studio",
         "category": "Website",
@@ -7892,7 +7910,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "443 projetos em 62 setores",
+    "projectCount": "444 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
