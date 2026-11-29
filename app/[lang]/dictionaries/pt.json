@@ -4681,6 +4681,24 @@
         "rating": "4.7"
       },
       {
+        "id": "vet-dase",
+        "name": "Clínica Médico Veterinária da Sé",
+        "category": "Website",
+        "image": "/portfolio/vet-dase.webp",
+        "url": "https://demo-vet-dase.vercel.app",
+        "description": "Clínica veterinária no Cais das Falcoeiras, Aveiro: consultas, exames no local, passaporte europeu, cirurgia e tosquias.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Aveiro",
+        "reviewCount": "87+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-4patas",
         "name": "Clínica Veterinária 4 Patas",
         "category": "Website",
@@ -8126,7 +8144,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "456 projetos em 62 setores",
+    "projectCount": "457 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
