@@ -6376,6 +6376,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-sandravalente",
+        "name": "Sandra Valente | Clínica de Estética Avançada",
+        "category": "Website",
+        "image": "/portfolio/estetica-sandravalente.webp",
+        "url": "https://demo-estetica-sandravalente.vercel.app",
+        "description": "Estética de corpo e rosto na Figueira da Foz: criolipólise, mesoterapia, massagem modeladora, peeling e lash lift, com conselho honesto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Figueira da Foz",
+        "reviewCount": "81+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-santabeleza",
         "name": "Santa Beleza & Spa",
         "category": "Website",
@@ -8000,7 +8018,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "449 projetos em 62 setores",
+    "projectCount": "450 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
