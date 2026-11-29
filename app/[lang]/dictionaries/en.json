@@ -3331,6 +3331,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-amsport",
+        "name": "AMSPORT",
+        "category": "Website",
+        "image": "/portfolio/mechanic-amsport.webp",
+        "url": "https://demo-mechanic-amsport.vercel.app",
+        "description": "Car workshop in Viseu: servicing, diagnostics, brakes and same-day repairs for locals and travellers.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Viseu",
+        "reviewCount": "121+",
+        "rating": "4.7"
+      },
+      {
         "id": "mechanic-artvolin",
         "name": "Artvolin",
         "category": "Website",
@@ -7982,7 +8000,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "448 projects across 62 industries",
+    "projectCount": "449 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

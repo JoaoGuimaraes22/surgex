@@ -1225,6 +1225,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-amsport",
+        "name": "AMSPORT",
+        "category": "Website",
+        "image": "/portfolio/mechanic-amsport.webp",
+        "url": "https://demo-mechanic-amsport.vercel.app",
+        "description": "Oficina em Viseu: revisões, diagnóstico, travões e reparações no próprio dia, para quem vive cá e quem está de passagem.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Viseu",
+        "reviewCount": "121+",
+        "rating": "4.7"
+      },
+      {
         "id": "mechanic-artvolin",
         "name": "Artvolin",
         "category": "Website",
@@ -7982,7 +8000,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "448 projetos em 62 setores",
+    "projectCount": "449 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
