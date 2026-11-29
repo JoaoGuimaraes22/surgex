@@ -4895,6 +4895,24 @@
         "rating": "5"
       },
       {
+        "id": "osteo-kisaude",
+        "name": "KISaúde Porto",
+        "category": "Website",
+        "image": "/portfolio/osteo-kisaude.webp",
+        "url": "https://demo-osteo-kisaude.vercel.app",
+        "description": "Pediatric osteopathy, lactation consulting and laser therapy for mothers and babies in Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Physiotherapy",
+        "location": "Porto",
+        "reviewCount": "139+",
+        "rating": "5"
+      },
+      {
         "id": "nursery-viveirodoeste",
         "name": "Viveiro do Este",
         "category": "Website",
@@ -8054,7 +8072,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "452 projects across 62 industries",
+    "projectCount": "453 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
