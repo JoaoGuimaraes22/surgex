@@ -255,6 +255,24 @@
         "rating": "5"
       },
       {
+        "id": "flooring-revipil",
+        "name": "Revipil",
+        "category": "Website",
+        "image": "/portfolio/flooring-revipil.webp",
+        "url": "https://demo-flooring-revipil.vercel.app",
+        "description": "Réguas de PVC à medida para paredes e tetos, pavimento flutuante e vinílico, rodapés e remates.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Pavimentos & Decks",
+        "location": "Palmela",
+        "reviewCount": "12+",
+        "rating": "3.9"
+      },
+      {
         "id": "decking-socerne",
         "name": "SOCERNE",
         "category": "Website",
@@ -7964,7 +7982,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "447 projetos em 62 setores",
+    "projectCount": "448 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

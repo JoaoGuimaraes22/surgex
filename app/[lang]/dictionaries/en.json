@@ -2361,6 +2361,24 @@
         "rating": "5"
       },
       {
+        "id": "flooring-revipil",
+        "name": "Revipil",
+        "category": "Website",
+        "image": "/portfolio/flooring-revipil.webp",
+        "url": "https://demo-flooring-revipil.vercel.app",
+        "description": "PVC boards cut to measure for walls and ceilings, floating and click vinyl floors, skirting and trims.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Flooring & Decks",
+        "location": "Palmela",
+        "reviewCount": "12+",
+        "rating": "3.9"
+      },
+      {
         "id": "decking-socerne",
         "name": "SOCERNE",
         "category": "Website",
@@ -7964,7 +7982,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "447 projects across 62 industries",
+    "projectCount": "448 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
