@@ -5493,6 +5493,24 @@
         "rating": "4.7"
       },
       {
+        "id": "waste-absorvalor",
+        "name": "Absorvalor",
+        "category": "Website",
+        "image": "/portfolio/waste-absorvalor.webp",
+        "url": "https://demo-waste-absorvalor.vercel.app",
+        "description": "Recolhemos cartão, filme plástico, paletes e embalagens da sua empresa em Leiria, triamos, enfardamos e reciclamos, com a e-GAR tratada.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Gestão de Resíduos",
+        "location": "Leiria",
+        "reviewCount": "16+",
+        "rating": "4.3"
+      },
+      {
         "id": "residuos-recissequeira",
         "name": "Recissequeira",
         "category": "Website",
@@ -8018,7 +8036,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "450 projetos em 62 setores",
+    "projectCount": "451 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

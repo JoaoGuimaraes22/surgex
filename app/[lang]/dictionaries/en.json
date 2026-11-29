@@ -7635,6 +7635,24 @@
         "rating": "4.7"
       },
       {
+        "id": "waste-absorvalor",
+        "name": "Absorvalor",
+        "category": "Website",
+        "image": "/portfolio/waste-absorvalor.webp",
+        "url": "https://demo-waste-absorvalor.vercel.app",
+        "description": "Cardboard, plastic film, pallets and packaging collected from your company in Leiria, sorted, baled and recycled, with the e-GAR handled.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Waste Management",
+        "location": "Leiria",
+        "reviewCount": "16+",
+        "rating": "4.3"
+      },
+      {
         "id": "residuos-recissequeira",
         "name": "Recissequeira",
         "category": "Website",
@@ -8018,7 +8036,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "450 projects across 62 industries",
+    "projectCount": "451 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
