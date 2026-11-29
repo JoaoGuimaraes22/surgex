@@ -3727,6 +3727,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-escapesbarcelinhos",
+        "name": "Escapes Barcelinhos",
+        "category": "Website",
+        "image": "/portfolio/mechanic-escapesbarcelinhos.webp",
+        "url": "https://demo-mechanic-escapesbarcelinhos.vercel.app",
+        "description": "Exhausts, tyres, wheel alignment and general mechanics in Barcelinhos, Barcelos, since 1999.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Barcelos",
+        "reviewCount": "209+",
+        "rating": "4.4"
+      },
+      {
         "id": "mechanic-evoperformance",
         "name": "Evoperformance",
         "category": "Website",
@@ -7874,7 +7892,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "442 projects across 62 industries",
+    "projectCount": "443 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

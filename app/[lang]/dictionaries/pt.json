@@ -1639,6 +1639,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-escapesbarcelinhos",
+        "name": "Escapes Barcelinhos",
+        "category": "Website",
+        "image": "/portfolio/mechanic-escapesbarcelinhos.webp",
+        "url": "https://demo-mechanic-escapesbarcelinhos.vercel.app",
+        "description": "Escapes, pneus, alinhamento de direção e mecânica geral em Barcelinhos, Barcelos, desde 1999.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Barcelos",
+        "reviewCount": "209+",
+        "rating": "4.4"
+      },
+      {
         "id": "mechanic-evoperformance",
         "name": "Evoperformance",
         "category": "Website",
@@ -7874,7 +7892,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "442 projetos em 62 setores",
+    "projectCount": "443 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
