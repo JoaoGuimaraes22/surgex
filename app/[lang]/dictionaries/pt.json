@@ -3438,6 +3438,24 @@
         "rating": "4.2"
       },
       {
+        "id": "tiles-marum",
+        "name": "Marum - Tiles & Bathrooms",
+        "category": "Website",
+        "image": "/portfolio/tiles-marum.webp",
+        "url": "https://demo-tiles-marum.vercel.app",
+        "description": "Showroom de cerâmica e casas de banho em Almancil: pavimentos, revestimentos, sanitários e decoração.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Cerâmica & Casas de Banho",
+        "location": "Loulé",
+        "reviewCount": "10+",
+        "rating": "4.9"
+      },
+      {
         "id": "madeiras-delfim",
         "name": "Delfim Ferreira Martins & Filho, Lda.",
         "category": "Website",
@@ -7910,7 +7928,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "444 projetos em 62 setores",
+    "projectCount": "445 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
