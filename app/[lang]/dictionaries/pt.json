@@ -5240,6 +5240,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-torreense",
+        "name": "Veterinária Torreense",
+        "category": "Website",
+        "image": "/portfolio/vet-torreense.webp",
+        "url": "https://demo-vet-torreense.vercel.app",
+        "description": "Veterinário e produtos para animais em Torres Vedras há ~35 anos: consultas, vacinas, chip e um balcão cheio.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Torres Vedras",
+        "reviewCount": "38+",
+        "rating": "4.5"
+      },
+      {
         "id": "vet-davila",
         "name": "Veterinário da Vila",
         "category": "Website",
@@ -7946,7 +7964,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "446 projetos em 62 setores",
+    "projectCount": "447 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
