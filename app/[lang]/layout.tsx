@@ -103,7 +103,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     ...(dict.metadata.address && {
       address: {
         "@type": "PostalAddress",
-        addressLocality: dict.metadata.address,
+        // The public address is a locality only (a home office): «Carcavelos, Lisboa» → locality + region.
+        addressLocality: dict.metadata.address.split(",")[0]!.trim(),
+        ...(dict.metadata.address.includes(",") && { addressRegion: dict.metadata.address.split(",").slice(1).join(",").trim() }),
         addressCountry: "PT",
       },
     }),
