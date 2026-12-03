@@ -120,6 +120,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     }),
     // schema.org text from the SurgeX work plan's facts (`ignite client plan sync-site surgex`).
     ...((dict.metadata as { openingHours?: string | string[] }).openingHours && { openingHours: (dict.metadata as { openingHours?: string | string[] }).openingHours }),
+    // the closures (holidays as closed days), written from the work plan by `ignite client plan sync-site surgex`
+    ...((dict.metadata as { openingHoursSpecification?: object[] }).openingHoursSpecification?.length && { openingHoursSpecification: (dict.metadata as { openingHoursSpecification?: object[] }).openingHoursSpecification }),
     ...(dict.metadata.priceRange && { priceRange: dict.metadata.priceRange }),
     ...(dict.metadata.sameAs && { sameAs: dict.metadata.sameAs }),
   };
