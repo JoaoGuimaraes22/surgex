@@ -116,12 +116,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         longitude: dict.metadata.geo.longitude,
       },
     }),
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "09:00",
-      closes: "18:00",
-    },
+    // schema.org text from the SurgeX work plan's facts (`ignite client plan sync-site surgex`).
+    ...((dict.metadata as { openingHours?: string | string[] }).openingHours && { openingHours: (dict.metadata as { openingHours?: string | string[] }).openingHours }),
     ...(dict.metadata.priceRange && { priceRange: dict.metadata.priceRange }),
     ...(dict.metadata.sameAs && { sameAs: dict.metadata.sameAs }),
   };
