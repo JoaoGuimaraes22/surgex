@@ -20,7 +20,29 @@
       "https://www.google.com/search?kgmid=/g/11z8vrsbpp"
     ],
     "openingHours": "Mo-Fr 09:00-18:00",
-    "openingHoursSpecification": [{"@type":"OpeningHoursSpecification","opens":"00:00","closes":"00:00","validFrom":"2026-12-24","validThrough":"2026-12-24"},{"@type":"OpeningHoursSpecification","opens":"00:00","closes":"00:00","validFrom":"2026-12-25","validThrough":"2026-12-25"},{"@type":"OpeningHoursSpecification","opens":"00:00","closes":"00:00","validFrom":"2027-01-01","validThrough":"2027-01-01"}]
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "opens": "00:00",
+        "closes": "00:00",
+        "validFrom": "2026-12-24",
+        "validThrough": "2026-12-24"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "opens": "00:00",
+        "closes": "00:00",
+        "validFrom": "2026-12-25",
+        "validThrough": "2026-12-25"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "opens": "00:00",
+        "closes": "00:00",
+        "validFrom": "2027-01-01",
+        "validThrough": "2027-01-01"
+      }
+    ]
   },
   "ui": {
     "skipToContent": "Saltar para o conteúdo",
@@ -1189,24 +1211,6 @@
         "location": "Póvoa de Varzim",
         "reviewCount": "78+",
         "rating": "4.8"
-      },
-      {
-        "id": "spa-vittacorpus",
-        "name": "Vitta Corpus",
-        "category": "Website",
-        "image": "/portfolio/spa-vittacorpus.webp",
-        "url": "https://demo-spa-vittacorpus.vercel.app",
-        "description": "Massagem de relaxamento e terapêutica, drenagem linfática e pernas cansadas com o Fernando na Póvoa de Varzim.",
-        "services": [
-          "Web Design",
-          "SEO",
-          "Google Reviews Integration",
-          "Multi-language"
-        ],
-        "niche": "Massagem Terapêutica",
-        "location": "Póvoa de Varzim",
-        "reviewCount": "36+",
-        "rating": "5"
       },
       {
         "id": "mechanic-adelinolopes",
