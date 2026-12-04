@@ -5,6 +5,7 @@ import { i18n } from "@/i18n-config";
 import { getDictionary, hasLocale } from "./dictionaries";
 import { notFound } from "next/navigation";
 import { Analytics } from "@vercel/analytics/next";
+import { ContactTracking } from "./_components/contact-tracking";
 import { SITE_URL, ogLocale, bcp47Locale, schemaIds } from "./_lib/seo";
 import JsonLd from "./_components/json-ld";
 
@@ -153,6 +154,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <JsonLd data={jsonLd} />
         {children}
         <Analytics />
+        <ContactTracking />
       </body>
     </html>
   );
