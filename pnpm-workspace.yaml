@@ -8,3 +8,6 @@ overrides:
   # dev-only via typescript-eslint (^11.0.1). `pnpm update` keeps 11.0.9 since it satisfies the range, so the
   # floor is pinned here; drop once the lock resolves >= 11.0.10 without it.
   "minimatch@>=11.0.6 <11.0.10": "^11.0.10"
+  # cross-spawn Windows command/argument injection (Dependabot, critical + 2 high; vulnerable < 7.1.1),
+  # dev-only (eslint and friends); same reason as above, drop once the lock resolves >= 7.1.1 by itself.
+  "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1"
