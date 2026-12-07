@@ -100,7 +100,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     ...(dict.metadata.phone && { telephone: dict.metadata.phone }),
     ...(dict.metadata.email && { email: dict.metadata.email }),
     image: `${SITE_URL}/og-image.jpg`,
-    logo: `${SITE_URL}/og-image.jpg`,
+    logo: `${SITE_URL}/logo.png`,
     ...(dict.metadata.address && {
       address: {
         "@type": "PostalAddress",

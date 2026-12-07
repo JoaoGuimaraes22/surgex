@@ -105,7 +105,7 @@ export default async function AboutPage({
         "@id": ids.business,
         name: dict.metadata.name,
         url: `${SITE_URL}/${lang}`,
-        logo: `${SITE_URL}/sgx-logo.webp`,
+        logo: `${SITE_URL}/logo.png`,
         image: `${SITE_URL}/og-image.jpg`,
         description: dict.metadata.description,
         foundingDate: FOUNDING_DATE,
