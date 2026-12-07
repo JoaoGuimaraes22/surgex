@@ -1,9 +1,10 @@
 # Settings only (no packages): read by pnpm 10 and 11 alike.
-overrides:
-  # GHSA-g3hv-75wg-m249 (minimatch globparts amplification, fixed only in 11.0.1), lint-time via typescript-eslint
-  # 8.70; its one call, minimatch(path, pattern, {dot}), is unchanged in 11. Drop once typescript-eslint >= 8.73.
-  "@typescript-eslint/typescript-estree>minimatch": "^11.0.1"
 # pnpm 11 refuses to run scripts while a build is unapproved; unrs-resolver (eslint-import) ships prebuilt
 # bindings, so its postinstall is not needed.
 allowBuilds:
   unrs-resolver: false
+overrides:
+  # minimatch shared matcher cache proto-key bypass (Dependabot, low; vulnerable 11.0.6–11.0.9, fixed 11.0.10),
+  # dev-only via typescript-eslint (^11.0.1). `pnpm update` keeps 11.0.9 since it satisfies the range, so the
+  # floor is pinned here; drop once the lock resolves >= 11.0.10 without it.
+  "minimatch@>=11.0.6 <11.0.10": "^11.0.10"
