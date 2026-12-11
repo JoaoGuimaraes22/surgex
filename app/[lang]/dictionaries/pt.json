@@ -12,7 +12,14 @@
       "longitude": -9.1393
     },
     "priceRange": "€€",
-    "sameAs": ["https://www.linkedin.com/company/surgex-ai/","https://www.instagram.com/surgex_ai_agency/","https://www.facebook.com/profile.php?id=61573244306554","https://x.com/SurgeX_AI","https://www.pai.pt/paginas/693256-surgex","https://www.google.com/search?kgmid=/g/11z8vrsbpp"],
+    "sameAs": [
+      "https://www.linkedin.com/company/surgex-ai/",
+      "https://www.instagram.com/surgex_ai_agency/",
+      "https://www.facebook.com/profile.php?id=61573244306554",
+      "https://x.com/SurgeX_AI",
+      "https://www.pai.pt/paginas/693256-surgex",
+      "https://www.google.com/search?kgmid=/g/11z8vrsbpp"
+    ],
     "openingHours": "Mo-Fr 09:00-18:00",
     "openingHoursSpecification": [
       {
@@ -3748,8 +3755,8 @@
         "name": "Bloom Vet",
         "category": "Website",
         "image": "/portfolio/vet-bloomvet.webp",
-        "url": "https://demo-vet-bloomvet.vercel.app",
-        "description": "A Bloom Vet é um pequeno consultório veterinário em Telheiras, Lisboa, para cães e gatos: consultas, vacinas, esterilização, medicina interna e acompanhamento.",
+        "url": "https://bloomvet.pt",
+        "description": "Bloom Vet, consultório veterinário em Telheiras, Lisboa, para cães e gatos: consultas, vacinas, esterilização e medicina interna.",
         "services": [
           "Web Design",
           "SEO",
