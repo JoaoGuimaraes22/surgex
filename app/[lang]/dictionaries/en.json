@@ -193,9 +193,9 @@
         "id": "setup",
         "tag": "01",
         "title": "Setup",
-        "price": "€500",
+        "price": "€250–500",
         "period": "one-time",
-        "description": "Everything to get your business online in 48 hours. Billed in month 4, after three months of seeing the site work.",
+        "description": "Everything to get your business online in 48 hours. The price depends on the size of the business and is agreed before we start. Billed in month 4, after three months of seeing the site work.",
         "features": [
           "Website In 48h",
           "Google Maps Listing",
@@ -8307,6 +8307,89 @@
       ]
     }
   },
+  "howItWorksPage": {
+    "meta": {
+      "title": "How It Works: €35 a Month, No Lock-In | SurgeX",
+      "description": "What the €35 a month covers, what the setup is and when it is paid, changes, the domain and what happens if you leave. All on one page."
+    },
+    "label": "HOW IT WORKS",
+    "headline": "How it works.",
+    "intro": "€35 a month, no lock-in, and a setup fee you only pay in month 4. Here is what that covers, no small print.",
+    "monthly": {
+      "tag": "01",
+      "title": "Every month: €35",
+      "items": [
+        "The domain and the site's hosting, with security and updates",
+        "The changes you ask for: texts, photos, opening hours, prices",
+        "Your Google profile always up to date, and your other listings too",
+        "Support by WhatsApp or email"
+      ],
+      "note": "The monthly fee starts in the month the site goes live on your domain. Before that you pay nothing."
+    },
+    "setup": {
+      "tag": "02",
+      "title": "Once: the setup",
+      "items": [
+        "The site live in 48 hours, in Portuguese and English",
+        "Your business on Google Maps, Apple Maps and Bing, with your Google profile set up",
+        "Domain and email configured",
+        "The first SEO pass: the pages and the words your local customers search for"
+      ],
+      "note": "This work is done from day one. The setup fee runs from €250 to €500, depending on the size of the business, and is agreed before we start. You only pay it in month 4, after 3 months of seeing the site work."
+    },
+    "faqLabel": "QUESTIONS",
+    "faqHeadline": "What people usually ask me.",
+    "faq": [
+      {
+        "question": "Can I ask for changes?",
+        "answer": "Yes, they are included in the €35. Send me what you want changed, a text, a photo, opening hours or a price, and I take care of it."
+      },
+      {
+        "question": "Is there any cost besides the €35?",
+        "answer": "Only the setup fee, paid once and only in month 4. Nothing else gets added later. Google or Meta ads, if they ever make sense, are separate and come out of your own budget."
+      },
+      {
+        "question": "What if I don't like it and leave before month 4?",
+        "answer": "You don't owe the setup fee. The site goes offline and the months already invoiced are not refunded."
+      },
+      {
+        "question": "Is there a lock-in?",
+        "answer": "No. From month 4 you change plans or cancel whenever you want, with 30 days' notice. The setup fee, once invoiced, is not refunded."
+      },
+      {
+        "question": "What if I stop paying?",
+        "answer": "The site stays live as long as a plan is active. If you cancel, it goes offline and I hand you the texts and the images to take with you."
+      },
+      {
+        "question": "Is the domain mine?",
+        "answer": "Yes, the domain belongs to your business: if you ever leave, you keep it. The site itself, the design and the code, stays with us; you take the texts and the images."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "About 48 hours from the moment I have your information. You see the final version, approve it, and it goes live."
+      }
+    ],
+    "plansLabel": "IF YOU WANT MORE",
+    "plans": [
+      {
+        "name": "Growth",
+        "price": "€65/month",
+        "line": "Everything in the €35, plus ongoing local SEO and AI search visibility, a chatbot on the site, a WhatsApp button and Google review requests."
+      },
+      {
+        "name": "Complete",
+        "price": "€100/month",
+        "line": "Everything in Growth, plus social media with automatic publishing, campaigns and newsletters, and a monthly results report."
+      }
+    ],
+    "clientsLabel": "CLIENTS",
+    "clientsHeadline": "Some client sites, already live.",
+    "visit": "Visit the site",
+    "cta": {
+      "text": "Any questions left? Reply to my WhatsApp message or write to me here.",
+      "button": "Talk to me"
+    }
+  },
   "stats": {
     "label": "METRICS",
     "headline": "By the Numbers.",
@@ -8338,8 +8421,8 @@
         "answer": "48 hours on average, from the moment we have your information. You review the final version, approve it, and it goes live together with your listings on Google Maps, Apple Maps and TripAdvisor."
       },
       {
-        "question": "What does the €500 setup include?",
-        "answer": "A premium bilingual website delivered in 48 hours, your business listed on Google Maps (Google Business Profile), Apple Maps, TripAdvisor and Bing, domain and email set up, and a first SEO optimization. Nothing is paid upfront: the monthly plan starts when your site goes live on your domain, and the €500 setup is only billed in month 4, after three months of seeing the site work. Leave before month 4 and you owe nothing (the site goes offline)."
+        "question": "What does the setup include?",
+        "answer": "A premium bilingual website delivered in 48 hours, your business listed on Google Maps (Google Business Profile), Apple Maps, TripAdvisor and Bing, domain and email set up, and a first SEO optimization. Nothing is paid upfront: the monthly plan starts when your site goes live on your domain, and the setup (€250 to €500, depending on the size of the business) is only billed in month 4, after three months of seeing the site work. Leave before month 4 and you owe nothing (the site goes offline)."
       },
       {
         "question": "What do I get for €35, €65 or €100 a month?",
@@ -8398,6 +8481,10 @@
       {
         "label": "Process",
         "href": "#process"
+      },
+      {
+        "label": "How it works",
+        "href": "/en/como-funciona"
       },
       {
         "label": "About",

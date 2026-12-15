@@ -193,9 +193,9 @@
         "id": "setup",
         "tag": "01",
         "title": "Setup",
-        "price": "500€",
+        "price": "250–500€",
         "period": "único",
-        "description": "Tudo para pôr o seu negócio online em 48 horas. Faturado só no 4.º mês, depois de 3 meses a ver o site a trabalhar.",
+        "description": "Tudo para pôr o seu negócio online em 48 horas. O valor depende do tamanho do negócio e fica combinado antes de começarmos. Faturado só no 4.º mês, depois de 3 meses a ver o site a trabalhar.",
         "features": [
           "Website em 48h",
           "Listagem Google Maps",
@@ -8307,6 +8307,89 @@
       ]
     }
   },
+  "howItWorksPage": {
+    "meta": {
+      "title": "Como Funciona: 35 € por Mês, Sem Fidelização | SurgeX",
+      "description": "O que inclui a mensalidade de 35 €, o que é o arranque e quando se paga, as alterações, o domínio e o que acontece se sair. Tudo numa página."
+    },
+    "label": "COMO FUNCIONA",
+    "headline": "Como funciona.",
+    "intro": "35 € por mês, sem fidelização, e um arranque que só se paga ao 4.º mês. Aqui está o que isso inclui, sem letras pequenas.",
+    "monthly": {
+      "tag": "01",
+      "title": "Todos os meses: 35 €",
+      "items": [
+        "O domínio e o alojamento do site, com segurança e atualizações",
+        "As alterações que pedir: textos, fotos, horários, preços",
+        "O seu perfil no Google sempre em dia, e as outras listagens também",
+        "Suporte por WhatsApp ou email"
+      ],
+      "note": "A mensalidade começa no mês em que o site fica online no seu domínio. Antes disso não paga nada."
+    },
+    "setup": {
+      "tag": "02",
+      "title": "Uma vez: o arranque",
+      "items": [
+        "O site online em 48 horas, em português e inglês",
+        "O negócio no Google Maps, Apple Maps e Bing, com o perfil do Google tratado",
+        "Domínio e email configurados",
+        "A primeira otimização SEO: as páginas e as palavras que os clientes da sua zona pesquisam"
+      ],
+      "note": "Este trabalho é feito desde o primeiro dia. O arranque vai de 250 € a 500 €, conforme o tamanho do negócio, e fica combinado antes de começarmos. Só se paga ao 4.º mês, depois de 3 meses a ver o site a trabalhar."
+    },
+    "faqLabel": "PERGUNTAS",
+    "faqHeadline": "O que me costumam perguntar.",
+    "faq": [
+      {
+        "question": "Posso pedir alterações?",
+        "answer": "Sim, estão incluídas nos 35 €. Envie-me o que quer mudar, um texto, uma foto, um horário ou um preço, e eu trato disso."
+      },
+      {
+        "question": "Há algum custo além dos 35 €?",
+        "answer": "Só o arranque, pago uma vez e só ao 4.º mês. Não há mais nada para acrescentar depois. Anúncios no Google ou na Meta, se um dia fizerem sentido, são à parte e saem do seu orçamento."
+      },
+      {
+        "question": "E se não gostar e sair antes do 4.º mês?",
+        "answer": "Não deve o arranque. O site sai do ar e as mensalidades já faturadas não se devolvem."
+      },
+      {
+        "question": "Há fidelização?",
+        "answer": "Não. A partir do 4.º mês muda de plano ou cancela quando quiser, com 30 dias de aviso. O arranque, depois de faturado, não se devolve."
+      },
+      {
+        "question": "E se deixar de pagar?",
+        "answer": "O site fica no ar enquanto houver um plano ativo. Se cancelar, sai do ar e eu entrego-lhe os textos e as imagens para levar consigo."
+      },
+      {
+        "question": "O domínio é meu?",
+        "answer": "Sim, o domínio é do seu negócio: se um dia sair, fica com ele. O site em si, o design e o código, fica connosco; leva os textos e as imagens."
+      },
+      {
+        "question": "Quanto tempo demora?",
+        "answer": "Cerca de 48 horas a partir do momento em que tenho a sua informação. Vê a versão final, aprova, e fica online."
+      }
+    ],
+    "plansLabel": "SE QUISER MAIS",
+    "plans": [
+      {
+        "name": "Crescimento",
+        "price": "65 €/mês",
+        "line": "Tudo dos 35 €, mais SEO local e pesquisa com IA em contínuo, chatbot no site, botão de WhatsApp e pedidos de avaliação no Google."
+      },
+      {
+        "name": "Completo",
+        "price": "100 €/mês",
+        "line": "Tudo do Crescimento, mais redes sociais com publicação automática, campanhas e newsletters, e um relatório mensal de resultados."
+      }
+    ],
+    "clientsLabel": "CLIENTES",
+    "clientsHeadline": "Alguns sites de clientes, já no ar.",
+    "visit": "Ver o site",
+    "cta": {
+      "text": "Ficou alguma dúvida? Responda à minha mensagem no WhatsApp ou escreva-me aqui.",
+      "button": "Falar comigo"
+    }
+  },
   "stats": {
     "label": "MÉTRICAS",
     "headline": "Em Números.",
@@ -8338,8 +8421,8 @@
         "answer": "Em média, 48 horas a partir do momento em que temos a sua informação. Revê a versão final, aprova, e fica online juntamente com as suas listagens no Google Maps, Apple Maps e TripAdvisor."
       },
       {
-        "question": "O que inclui o setup de 500€?",
-        "answer": "Um website premium bilingue entregue em 48 horas, o seu negócio listado no Google Maps (Google Business Profile), Apple Maps, TripAdvisor e Bing, configuração de domínio e email, e uma primeira otimização SEO. Não paga nada à cabeça: a mensalidade começa quando o site fica online no seu domínio, e os 500€ do setup só são faturados no 4.º mês, depois de 3 meses a ver o site a trabalhar. Se sair antes do 4.º mês, não deve nada (o site sai do ar)."
+        "question": "O que inclui o setup?",
+        "answer": "Um website premium bilingue entregue em 48 horas, o seu negócio listado no Google Maps (Google Business Profile), Apple Maps, TripAdvisor e Bing, configuração de domínio e email, e uma primeira otimização SEO. Não paga nada à cabeça: a mensalidade começa quando o site fica online no seu domínio, e o setup (de 250€ a 500€, conforme o tamanho do negócio) só é faturado no 4.º mês, depois de 3 meses a ver o site a trabalhar. Se sair antes do 4.º mês, não deve nada (o site sai do ar)."
       },
       {
         "question": "O que recebo por 35€, 65€ ou 100€ por mês?",
@@ -8398,6 +8481,10 @@
       {
         "label": "Processo",
         "href": "#process"
+      },
+      {
+        "label": "Como funciona",
+        "href": "/pt/como-funciona"
       },
       {
         "label": "Sobre",

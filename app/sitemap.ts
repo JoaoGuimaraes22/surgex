@@ -9,7 +9,7 @@ import { SITE_URL } from "./[lang]/_lib/seo";
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = SITE_URL;
 
-  const pages = ["", "/about", "/projects", "/services"];
+  const pages = ["", "/about", "/projects", "/services", "/como-funciona"];
 
   const staticPages = pages.flatMap((page) =>
     i18n.locales.map((lang) => ({

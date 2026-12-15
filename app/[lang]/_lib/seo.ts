@@ -1,11 +1,11 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://www.surgex.pt";
 
-type LabelKey = "home" | "blog" | "services" | "about";
+type LabelKey = "home" | "blog" | "services" | "about" | "howItWorks";
 
 const BREADCRUMB_LABELS: Record<string, Record<LabelKey, string>> = {
-  en: { home: "Home", blog: "Blog", services: "Services", about: "About" },
-  pt: { home: "Início", blog: "Blog", services: "Serviços", about: "Sobre" },
+  en: { home: "Home", blog: "Blog", services: "Services", about: "About", howItWorks: "How it works" },
+  pt: { home: "Início", blog: "Blog", services: "Serviços", about: "Sobre", howItWorks: "Como funciona" },
 };
 
 export function bcp47Locale(lang: string): string {
