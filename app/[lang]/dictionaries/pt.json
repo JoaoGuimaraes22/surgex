@@ -255,7 +255,11 @@
       }
     ],
     "cta": "Iniciar Projeto",
-    "note": "Cada plano inclui exatamente o que está listado — nada escondido para acrescentar depois. A mensalidade começa no 1.º mês, quando o site fica online no seu domínio; antes disso não paga nada. O setup só se paga no 4.º mês: se não servir, sai antes e não deve nada (o site sai do ar). Sem fidelização: a partir do 4.º mês cancela quando quiser, com 30 dias de aviso. O investimento em anúncios Google ou Meta é sempre à parte e sai do seu próprio orçamento."
+    "note": "Cada plano inclui exatamente o que está listado — nada escondido para acrescentar depois. A mensalidade começa no 1.º mês, quando o site fica online no seu domínio; antes disso não paga nada. O setup só se paga no 4.º mês: se não servir, sai antes e não deve nada (o site sai do ar). Sem fidelização: a partir do 4.º mês cancela quando quiser, com 30 dias de aviso. O investimento em anúncios Google ou Meta é sempre à parte e sai do seu próprio orçamento.",
+    "more": {
+      "label": "Tudo o que está incluído, ponto por ponto",
+      "href": "/pt/como-funciona"
+    }
   },
   "portfolio": {
     "label": "TRABALHO",
@@ -8201,7 +8205,11 @@
         "description": "Todos os meses recebe um relatório do que aconteceu. O que funciona ganha mais atenção, o que não funciona sai. Uma parceria contínua, não um projeto pontual.",
         "status": "DEPLOYED"
       }
-    ]
+    ],
+    "more": {
+      "label": "Preços, arranque, alterações e o que acontece se sair: como funciona",
+      "href": "/pt/como-funciona"
+    }
   },
   "about": {
     "label": "SOBRE",

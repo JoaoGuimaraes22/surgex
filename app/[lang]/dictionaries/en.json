@@ -255,7 +255,11 @@
       }
     ],
     "cta": "Start a Project",
-    "note": "Each plan includes exactly what is listed — nothing hidden to add later. The monthly plan starts in month 1, when your site goes live on your domain; before that you pay nothing. The setup is only billed in month 4: leave before month 4 and you owe nothing (the site goes offline). No lock-in: from month 4 you can cancel whenever you want, with 30 days' notice. Ad spend on Google or Meta is always extra and comes from your own budget."
+    "note": "Each plan includes exactly what is listed — nothing hidden to add later. The monthly plan starts in month 1, when your site goes live on your domain; before that you pay nothing. The setup is only billed in month 4: leave before month 4 and you owe nothing (the site goes offline). No lock-in: from month 4 you can cancel whenever you want, with 30 days' notice. Ad spend on Google or Meta is always extra and comes from your own budget.",
+    "more": {
+      "label": "Everything that is included, point by point",
+      "href": "/en/como-funciona"
+    }
   },
   "portfolio": {
     "label": "WORK",
@@ -8201,7 +8205,11 @@
         "description": "Every month you get a report of what happened. What works gets more attention, what doesn't gets dropped. An ongoing partnership, not a one-off project.",
         "status": "DEPLOYED"
       }
-    ]
+    ],
+    "more": {
+      "label": "Prices, the setup, edits and what happens if you leave: how it works",
+      "href": "/en/como-funciona"
+    }
   },
   "about": {
     "label": "ABOUT",

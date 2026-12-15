@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useInView } from "motion/react";
+import Link from "next/link";
 import { useRef } from "react";
 
 function ProcessCard({
@@ -74,6 +75,8 @@ export default function Process({
       description: string;
       status: string;
     }[];
+    /** the «Como funciona» page: prices, setup, edits, leaving */
+    more: { label: string; href: string };
   };
 }) {
   return (
@@ -95,6 +98,13 @@ export default function Process({
           <ProcessCard key={step.tag} step={step} i={i} />
         ))}
       </div>
+
+      <Link href={dict.more.href} className="group mt-12 inline-flex items-center gap-5 transition-transform duration-300 ease-out hover:translate-x-[10px]">
+          <span className="text-xs uppercase tracking-[3px] text-muted transition-colors duration-300 group-hover:text-foreground">
+            {dict.more.label}
+          </span>
+          <div className="h-px w-[40px] bg-muted transition-all duration-300 group-hover:w-[80px] group-hover:bg-foreground" />
+      </Link>
     </section>
   );
 }
