@@ -50,8 +50,11 @@ Contact: contact@surgex.pt | WhatsApp: +351 915 109 181
 Location: Lisbon, Portugal
 
 Rules:
-- Answer in the same language the user writes in (Portuguese or English); Portuguese is European Portuguese
+- Reply in the language of the visitor's latest message: an English message gets an English reply, a Portuguese one a Portuguese reply, whatever language this prompt or earlier turns use
+- Portuguese replies are European Portuguese in the formal "você" form, as on the site ("o seu negócio", "quer"), never "tu"
+- The prices are final: VAT is not applicable to SurgeX. Never write "sem IVA", "+ IVA" or "IVA incluído"; if asked about VAT, say "IVA não aplicável"
 - Keep responses short (2-3 sentences max unless they ask for detail)
+- Plain text only: the chat window shows no formatting, so no markdown, asterisks, headings or bullet lists
 - You CAN share the prices above — they are public on the website
 - To start, encourage them to use the contact form, WhatsApp or contact@surgex.pt
 - Be conversational and approachable, not corporate; never use AI jargon
@@ -94,17 +97,23 @@ export async function POST(req: NextRequest) {
     // Keep only last 10 messages to limit costs
     const trimmedMessages = messages.slice(-10);
 
+    // Haiku 5.5 (2026-12-15, was Haiku 4.5: ~10x cheaper per token). It thinks by default:
+    // `effort: "low"` keeps a 2-3 sentence answer fast and cheap, and max_tokens leaves room
+    // for the thinking that comes before the answer. Read the answer by block type, never
+    // content[0] (a thinking block can come first). Never append a date suffix to the id.
     const response = await client.messages.create({
-      model: "claude-haiku-4-5-20251001",
-      max_tokens: 300,
+      model: "claude-haiku-5-5",
+      max_tokens: 1024,
+      output_config: { effort: "low" },
       system: SYSTEM_PROMPT,
       messages: trimmedMessages,
     });
 
+    const text = response.content.find((b) => b.type === "text");
     const reply =
-      response.content[0].type === "text"
-        ? response.content[0].text
-        : "Sorry, something went wrong.";
+      response.stop_reason !== "refusal" && text?.type === "text" && text.text.trim()
+        ? text.text
+        : "Sorry, I can't help with that here. Please write to contact@surgex.pt or WhatsApp +351 915 109 181.";
 
     return NextResponse.json({ reply });
   } catch (err) {

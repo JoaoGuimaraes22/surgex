@@ -162,7 +162,7 @@ export default function ChatWidget({
                   key={msg.id}
                   className={
                     msg.role === "assistant"
-                      ? `max-w-[85%] border px-4 py-2.5 text-sm ${
+                      ? `max-w-[85%] whitespace-pre-line border px-4 py-2.5 text-sm ${
                           isDark
                             ? "border-[#333] text-[#ccc]"
                             : "border-muted/20 text-foreground/70"
