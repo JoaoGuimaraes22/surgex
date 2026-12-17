@@ -2369,6 +2369,24 @@
         "client": true
       },
       {
+        "id": "movers-mbmudancas",
+        "name": "MB mudanças e montagem",
+        "category": "Website",
+        "image": "/portfolio/movers-mbmudancas.webp",
+        "url": "https://demo-movers-mbmudancas.vercel.app",
+        "description": "Mudanças de casa e escritório com desmontagem e montagem de móveis.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mudanças & Montagens",
+        "location": "Sintra",
+        "reviewCount": "2+",
+        "rating": "5"
+      },
+      {
         "id": "movers-gomes",
         "name": "Mudanças & Transportes Gomes",
         "category": "Website",
@@ -8173,7 +8191,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "459 projetos em 62 setores",
+    "projectCount": "460 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
