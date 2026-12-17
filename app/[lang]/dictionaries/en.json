@@ -3720,6 +3720,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-bcauto",
+        "name": "BC Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-bcauto.webp",
+        "url": "https://demo-mechanic-bcauto.vercel.app",
+        "description": "Multi-brand car workshop on the Santo Isidoro road, Ericeira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Mafra",
+        "reviewCount": "25+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-borgata",
         "name": "Borgata Performance",
         "category": "Website",
@@ -8191,7 +8209,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "460 projects across 62 industries",
+    "projectCount": "461 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

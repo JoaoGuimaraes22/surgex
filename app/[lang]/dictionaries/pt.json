@@ -1560,6 +1560,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-bcauto",
+        "name": "BC Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-bcauto.webp",
+        "url": "https://demo-mechanic-bcauto.vercel.app",
+        "description": "Oficina auto multimarca na estrada de Santo Isidoro, Ericeira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Mafra",
+        "reviewCount": "25+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-borgata",
         "name": "Borgata Performance",
         "category": "Website",
@@ -8191,7 +8209,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "460 projetos em 62 setores",
+    "projectCount": "461 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
