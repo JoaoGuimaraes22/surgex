@@ -3144,6 +3144,24 @@
         "rating": "4.6"
       },
       {
+        "id": "chaves-cmarques",
+        "name": "Chaves C. Marques",
+        "category": "Website",
+        "image": "/portfolio/chaves-cmarques.webp",
+        "url": "https://demo-chaves-cmarques.vercel.app",
+        "description": "Family locksmith in Almada centre: key copies that work first time, car keys and remotes, lock changes and shoe repair.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Locksmith",
+        "location": "Almada",
+        "reviewCount": "275+",
+        "rating": "4.4"
+      },
+      {
         "id": "chaves-olivais",
         "name": "Chaves Dos Olivais",
         "category": "Website",
@@ -8245,7 +8263,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "463 projects across 62 industries",
+    "projectCount": "464 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

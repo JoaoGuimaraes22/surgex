@@ -984,6 +984,24 @@
         "rating": "4.6"
       },
       {
+        "id": "chaves-cmarques",
+        "name": "Chaves C. Marques",
+        "category": "Website",
+        "image": "/portfolio/chaves-cmarques.webp",
+        "url": "https://demo-chaves-cmarques.vercel.app",
+        "description": "Chaves em Almada: cópias que funcionam à primeira, chaves de carro e comandos, troca de fechaduras e sapataria.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Chaves e Fechaduras",
+        "location": "Almada",
+        "reviewCount": "275+",
+        "rating": "4.4"
+      },
+      {
         "id": "chaves-olivais",
         "name": "Chaves Dos Olivais",
         "category": "Website",
@@ -8245,7 +8263,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "463 projetos em 62 setores",
+    "projectCount": "464 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
