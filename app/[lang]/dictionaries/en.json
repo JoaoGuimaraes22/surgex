@@ -3234,6 +3234,24 @@
         "rating": "4.8"
       },
       {
+        "id": "massagem-calordaalma",
+        "name": "Calor da Alma",
+        "category": "Website",
+        "image": "/portfolio/massagem-calordaalma.webp",
+        "url": "https://demo-massagem-calordaalma.vercel.app",
+        "description": "Therapeutic, sports and relaxing massage, lymphatic drainage and pregnancy massage in Montijo with Carla Mesquita.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massage Therapy",
+        "location": "Montijo",
+        "reviewCount": "155+",
+        "rating": "5"
+      },
+      {
         "id": "medspa-joel",
         "name": "Clinic & Spa Joel",
         "category": "Website",
@@ -8209,7 +8227,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "461 projects across 62 industries",
+    "projectCount": "462 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

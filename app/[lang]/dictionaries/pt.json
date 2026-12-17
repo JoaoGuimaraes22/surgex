@@ -1074,6 +1074,24 @@
         "rating": "4.8"
       },
       {
+        "id": "massagem-calordaalma",
+        "name": "Calor da Alma",
+        "category": "Website",
+        "image": "/portfolio/massagem-calordaalma.webp",
+        "url": "https://demo-massagem-calordaalma.vercel.app",
+        "description": "Massagem terapêutica, desportiva e de relaxamento, drenagem linfática e massagem pré-mamã no Montijo, com a Carla Mesquita.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massagem Terapêutica",
+        "location": "Montijo",
+        "reviewCount": "155+",
+        "rating": "5"
+      },
+      {
         "id": "medspa-joel",
         "name": "Clinic & Spa Joel",
         "category": "Website",
@@ -8209,7 +8227,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "461 projetos em 62 setores",
+    "projectCount": "462 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
