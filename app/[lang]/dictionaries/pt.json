@@ -2836,6 +2836,24 @@
         "rating": "5"
       },
       {
+        "id": "plumbing-carloscosta",
+        "name": "Carlos Costa Canalizações e Desentupimentos",
+        "category": "Website",
+        "image": "/portfolio/plumbing-carloscosta.webp",
+        "url": "https://demo-plumbing-carloscosta.vercel.app",
+        "description": "Canalizador em São Domingos de Rana, Cascais: desentupimentos, águas quentes e frias, reparações, limpeza de esgotos e caleiras.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Canalização",
+        "location": "Cascais",
+        "reviewCount": "5+",
+        "rating": "3.2"
+      },
+      {
         "id": "plumbing-gulpitubo",
         "name": "Gulpitubo - Canalizações",
         "category": "Website",
@@ -8155,7 +8173,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "458 projetos em 62 setores",
+    "projectCount": "459 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

@@ -4996,6 +4996,24 @@
         "rating": "5"
       },
       {
+        "id": "plumbing-carloscosta",
+        "name": "Carlos Costa Canalizações e Desentupimentos",
+        "category": "Website",
+        "image": "/portfolio/plumbing-carloscosta.webp",
+        "url": "https://demo-plumbing-carloscosta.vercel.app",
+        "description": "Plumber in São Domingos de Rana, Cascais: drain unblocking, hot and cold water lines, repairs, sewer and gutter cleaning.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Plumbing",
+        "location": "Cascais",
+        "reviewCount": "5+",
+        "rating": "3.2"
+      },
+      {
         "id": "plumbing-gulpitubo",
         "name": "Gulpitubo - Canalizações",
         "category": "Website",
@@ -8155,7 +8173,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "458 projects across 62 industries",
+    "projectCount": "459 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
