@@ -7374,6 +7374,24 @@
         "rating": "4.9"
       },
       {
+        "id": "vet-vilarinho",
+        "name": "Consultório Veterinário De Vilarinho",
+        "category": "Website",
+        "image": "/portfolio/vet-vilarinho.webp",
+        "url": "https://demo-vet-vilarinho.vercel.app",
+        "description": "Neighbourhood vet in Macieira da Maia, Vila do Conde: consults, vaccines, surgery and care for dogs and cats, from the same team for years.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Vila do Conde",
+        "reviewCount": "71+",
+        "rating": "4.6"
+      },
+      {
         "id": "vet-cvls",
         "name": "CVLS",
         "category": "Website",
@@ -8227,7 +8245,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "462 projects across 62 industries",
+    "projectCount": "463 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
