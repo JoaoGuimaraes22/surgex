@@ -4476,6 +4476,24 @@
         "rating": "4.3"
       },
       {
+        "id": "mechanic-vcautomoveis",
+        "name": "VC Automóveis",
+        "category": "Website",
+        "image": "/portfolio/mechanic-vcautomoveis.webp",
+        "url": "https://demo-mechanic-vcautomoveis.vercel.app",
+        "description": "Honest car repair in Meadela, Viana do Castelo: diagnostics, servicing, mechanics, ECU reprogramming.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Viana do Castelo",
+        "reviewCount": "59+",
+        "rating": "4.9"
+      },
+      {
         "id": "mechanic-zmauto",
         "name": "ZM Auto",
         "category": "Website",
@@ -8281,7 +8299,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "465 projects across 62 industries",
+    "projectCount": "466 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
