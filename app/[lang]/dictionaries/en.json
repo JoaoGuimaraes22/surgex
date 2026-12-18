@@ -2084,6 +2084,24 @@
         "rating": "2.3"
       },
       {
+        "id": "condo-andarconser",
+        "name": "Andarconser",
+        "category": "Website",
+        "image": "/portfolio/condo-andarconser.webp",
+        "url": "https://demo-condo-andarconser.vercel.app",
+        "description": "Condominium administrator in Santa Marta do Pinhal, Seixal: meetings, accounts, quotas, maintenance and insurance.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Condominium Management",
+        "location": "Seixal",
+        "reviewCount": "36+",
+        "rating": "2.3"
+      },
+      {
         "id": "condo-domuslider",
         "name": "Domuslider",
         "category": "Website",
@@ -8263,7 +8281,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "464 projects across 62 industries",
+    "projectCount": "465 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
