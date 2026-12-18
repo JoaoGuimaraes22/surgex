@@ -5284,6 +5284,24 @@
         "rating": "3.7"
       },
       {
+        "id": "realestate-carlatorres",
+        "name": "Carla Torres Consultora Imobiliária",
+        "category": "Website",
+        "image": "/portfolio/realestate-carlatorres.webp",
+        "url": "https://demo-realestate-carlatorres.vercel.app",
+        "description": "Real estate consultant in Coimbra: buy, sell or rent with one person beside you from the first visit to the deed.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Real Estate",
+        "location": "Coimbra",
+        "reviewCount": "10+",
+        "rating": "5"
+      },
+      {
         "id": "realestate-alvarocastela",
         "name": "Consultoria imobiliária Álvaro Castela",
         "category": "Website",
@@ -8299,7 +8317,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "466 projects across 62 industries",
+    "projectCount": "467 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
