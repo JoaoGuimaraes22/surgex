@@ -5988,6 +5988,24 @@
         "rating": "4.8"
       },
       {
+        "id": "tutoring-hsa",
+        "name": "HSA - High School Academy",
+        "category": "Website",
+        "image": "/portfolio/tutoring-hsa.webp",
+        "url": "https://demo-tutoring-hsa.vercel.app",
+        "description": "Tutoring in Barreiro from primary school to university, exam preparation and school transport.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Tutoring Centre",
+        "location": "Barreiro",
+        "reviewCount": "15+",
+        "rating": "4.2"
+      },
+      {
         "id": "explicacoes-rumoaexcelencia",
         "name": "Rumo à Excelência",
         "category": "Website",
@@ -8317,7 +8335,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "467 projects across 62 industries",
+    "projectCount": "468 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

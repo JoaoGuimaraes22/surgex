@@ -3773,6 +3773,24 @@
         "rating": "4.8"
       },
       {
+        "id": "tutoring-hsa",
+        "name": "HSA - High School Academy",
+        "category": "Website",
+        "image": "/portfolio/tutoring-hsa.webp",
+        "url": "https://demo-tutoring-hsa.vercel.app",
+        "description": "Explicações no Barreiro, do 1.º ciclo ao superior, preparação para exames e transporte escolar.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Centro de Explicações",
+        "location": "Barreiro",
+        "reviewCount": "15+",
+        "rating": "4.2"
+      },
+      {
         "id": "explicacoes-rumoaexcelencia",
         "name": "Rumo à Excelência",
         "category": "Website",
@@ -8317,7 +8335,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "467 projetos em 62 setores",
+    "projectCount": "468 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
