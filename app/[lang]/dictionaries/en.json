@@ -734,6 +734,24 @@
         "rating": "5"
       },
       {
+        "id": "laser-depilaser",
+        "name": "Depilaser",
+        "category": "Website",
+        "image": "/portfolio/laser-depilaser.webp",
+        "url": "https://demo-laser-depilaser.vercel.app",
+        "description": "Laser hair removal, electrocoagulation, waxing, facials and body treatments in Évora.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Évora",
+        "reviewCount": "11+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-depilcenter",
         "name": "DepilCenter",
         "category": "Website",
@@ -8335,7 +8353,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "468 projects across 62 industries",
+    "projectCount": "469 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

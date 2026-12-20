@@ -5901,6 +5901,24 @@
         "rating": "5"
       },
       {
+        "id": "laser-depilaser",
+        "name": "Depilaser",
+        "category": "Website",
+        "image": "/portfolio/laser-depilaser.webp",
+        "url": "https://demo-laser-depilaser.vercel.app",
+        "description": "Depilação a laser, electrocoagulação, cera e tratamentos de rosto e corpo em Évora.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Évora",
+        "reviewCount": "11+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-depilcenter",
         "name": "DepilCenter",
         "category": "Website",
@@ -8335,7 +8353,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "468 projetos em 62 setores",
+    "projectCount": "469 projetos em 62 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
