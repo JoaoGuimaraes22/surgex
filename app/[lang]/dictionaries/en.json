@@ -7681,24 +7681,6 @@
         "rating": "4.7"
       },
       {
-        "id": "vet-primetails",
-        "name": "Prime Tails",
-        "category": "Website",
-        "image": "/portfolio/vet-primetails.webp",
-        "url": "https://demo-vet-primetails.vercel.app",
-        "description": "Prime Tails is the neighbourhood vet in the historic centre of Oeiras: separate consultation rooms for dogs and cats, a pet spa for baths and grooming, and a boutique.",
-        "services": [
-          "Web Design",
-          "SEO",
-          "Google Reviews Integration",
-          "Multi-language"
-        ],
-        "niche": "Veterinary",
-        "location": "Oeiras",
-        "reviewCount": "36+",
-        "rating": "5"
-      },
-      {
         "id": "vet-bicharada",
         "name": "República da Bicharada",
         "category": "Website",
