@@ -7753,6 +7753,24 @@
         "rating": "4.5"
       },
       {
+        "id": "vet-caocompulgas",
+        "name": "Veterinário Cão Com Pulgas",
+        "category": "Website",
+        "image": "/portfolio/vet-caocompulgas.webp",
+        "url": "https://demo-vet-caocompulgas.vercel.app",
+        "description": "Vet in Barreiro with Dra. Susana: consultations, vaccines, surgery, baths and home visits for dogs and cats.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Barreiro",
+        "reviewCount": "320+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-davila",
         "name": "Veterinário da Vila",
         "category": "Website",
@@ -8353,7 +8371,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "469 projects across 62 industries",
+    "projectCount": "470 projects across 62 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
