@@ -27,14 +27,6 @@ const LEGACY_SERVICE_REDIRECTS: Record<string, string> = {
 };
 
 const nextConfig: NextConfig = {
-  /**
-   * The tracked demo link (2026-12-15): outreach messages carry `surgex.pt/v/<project>`; equipa
-   * records the visit on the lead (`/api/visita/<project>`, ignite apps/equipa) and answers with a
-   * 302 to the demo. Kept off the locale proxy (`proxy.ts` matcher).
-   */
-  async rewrites() {
-    return [{ source: "/v/:project", destination: "https://equipa.surgex.pt/api/visita/:project" }];
-  },
   async redirects() {
     return [
       ...Object.entries(LEGACY_SERVICE_REDIRECTS).map(([from, to]) => ({
