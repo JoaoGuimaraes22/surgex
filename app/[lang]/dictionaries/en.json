@@ -8059,6 +8059,24 @@
         "location": "Loures",
         "reviewCount": "16+",
         "rating": "3.6"
+      },
+      {
+        "id": "yoga-raizes",
+        "name": "Espaço Raízes",
+        "category": "Website",
+        "image": "/portfolio/yoga-raizes.webp",
+        "url": "https://demo-yoga-raizes.vercel.app",
+        "description": "Hatha Yoga for all levels, Qi Gong, Tibetan bowls and Thai massage on Rua de Tomar, Coimbra.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Yoga Studio",
+        "location": "Coimbra",
+        "reviewCount": "73+",
+        "rating": "5"
       }
     ],
     "cta": "View Project",
@@ -8332,10 +8350,14 @@
       {
         "id": "windows-doors",
         "label": "Windows & Doors"
+      },
+      {
+        "id": "yoga-studio",
+        "label": "Yoga Studio"
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "470 projects across 62 industries",
+    "projectCount": "471 projects across 63 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

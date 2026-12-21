@@ -5865,6 +5865,24 @@
         "rating": "3.6"
       },
       {
+        "id": "yoga-raizes",
+        "name": "Espaço Raízes",
+        "category": "Website",
+        "image": "/portfolio/yoga-raizes.webp",
+        "url": "https://demo-yoga-raizes.vercel.app",
+        "description": "Hatha Yoga para todos os níveis, Qi Gong, taças tibetanas e massagem thai na Rua de Tomar, em Coimbra.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estúdio de Yoga",
+        "location": "Coimbra",
+        "reviewCount": "73+",
+        "rating": "5"
+      },
+      {
         "id": "barbershop-vip",
         "name": "Barbearia VIP",
         "category": "Website",
@@ -8332,10 +8350,14 @@
       {
         "id": "windows-doors",
         "label": "Caixilharia"
+      },
+      {
+        "id": "yoga-studio",
+        "label": "Estúdio de Yoga"
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "470 projetos em 62 setores",
+    "projectCount": "471 projetos em 63 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
