@@ -26,9 +26,15 @@ const LEGACY_SERVICE_REDIRECTS: Record<string, string> = {
   "geo-aeo": "get-found",
 };
 
+const BARE_DOMAIN: { type: "host"; value: string }[] = [{ type: "host", value: "surgex\\.pt" }];
+
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // surgex.pt → www, here and not in Vercel's domain settings: ChatGPT's Business Hub opens its verification file on
+      // the bare domain and refuses a redirect (2026-12-22). Everything else on the bare domain still goes to www.
+      { source: "/", has: BARE_DOMAIN, destination: "https://www.surgex.pt/", permanent: true },
+      { source: "/:path((?!openai-business-profile-).+)", has: BARE_DOMAIN, destination: "https://www.surgex.pt/:path*", permanent: true },
       ...Object.entries(LEGACY_SERVICE_REDIRECTS).map(([from, to]) => ({
         source: `/:lang(en|pt)/services/${from}`,
         destination: `/:lang/services/${to}`,

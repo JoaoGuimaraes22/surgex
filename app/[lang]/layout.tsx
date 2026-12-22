@@ -69,6 +69,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       apple: "/apple-touch-icon.png",
     },
     manifest: "/site.webmanifest",
+    // ChatGPT Business Hub (chatgpt.com/business-hub), claimed as jssgmrs22 2026-12-22.
+    verification: { other: { "business-profile-verification": "SUpDfB0H3Ms6QrykzqCwjTMtOGJakopqMcQSDJdMD7o" } },
     robots: {
       index: true,
       follow: true,
