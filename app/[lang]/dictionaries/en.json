@@ -8167,6 +8167,24 @@
         "location": "Coimbra",
         "reviewCount": "73+",
         "rating": "5"
+      },
+      {
+        "id": "yoga-lifeisyoga",
+        "name": "Life is Yoga Academy",
+        "category": "Website",
+        "image": "/portfolio/yoga-lifeisyoga.webp",
+        "url": "https://demo-yoga-lifeisyoga.vercel.app",
+        "description": "Yoga, meditation, stretching and massage with Susana Ferreira in the centre of Santa Maria da Feira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Yoga Studio",
+        "location": "Santa Maria da Feira",
+        "reviewCount": "28+",
+        "rating": "5"
       }
     ],
     "cta": "View Project",
@@ -8451,7 +8469,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "476 projects across 64 industries",
+    "projectCount": "477 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

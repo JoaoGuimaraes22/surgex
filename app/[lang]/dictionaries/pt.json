@@ -5973,6 +5973,24 @@
         "rating": "5"
       },
       {
+        "id": "yoga-lifeisyoga",
+        "name": "Life is Yoga Academy",
+        "category": "Website",
+        "image": "/portfolio/yoga-lifeisyoga.webp",
+        "url": "https://demo-yoga-lifeisyoga.vercel.app",
+        "description": "Yoga, meditação, alongamento e massagem com Susana Ferreira, no centro de Santa Maria da Feira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estúdio de Yoga",
+        "location": "Santa Maria da Feira",
+        "reviewCount": "28+",
+        "rating": "5"
+      },
+      {
         "id": "barbershop-vip",
         "name": "Barbearia VIP",
         "category": "Website",
@@ -8451,7 +8469,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "476 projetos em 64 setores",
+    "projectCount": "477 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
