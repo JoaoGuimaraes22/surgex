@@ -2549,6 +2549,24 @@
         "client": true
       },
       {
+        "id": "movers-jms",
+        "name": "JMS Transportes e Mudanças",
+        "category": "Website",
+        "image": "/portfolio/movers-jms.webp",
+        "url": "https://demo-movers-jms.vercel.app",
+        "description": "Mudanças e transportes a partir de Valongo, em todo o distrito do Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mudanças & Montagens",
+        "location": "Valongo",
+        "reviewCount": "20+",
+        "rating": "4.5"
+      },
+      {
         "id": "movers-mbmudancas",
         "name": "MB mudanças e montagem",
         "category": "Website",
@@ -8595,7 +8613,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "484 projetos em 64 setores",
+    "projectCount": "485 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
