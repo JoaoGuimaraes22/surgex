@@ -2228,6 +2228,24 @@
         "rating": "3.5"
       },
       {
+        "id": "condo-geofraccao",
+        "name": "Geofracção",
+        "category": "Website",
+        "image": "/portfolio/condo-geofraccao.webp",
+        "url": "https://demo-condo-geofraccao.vercel.app",
+        "description": "Condominium administration in Guimarães since 2002: accounts, assemblies, repairs and insurance, with an office open Monday to Friday.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Condominium Management",
+        "location": "Guimarães",
+        "reviewCount": "6+",
+        "rating": "3.8"
+      },
+      {
         "id": "danca-joanamachado",
         "name": "Escola de Dança Joana Machado",
         "category": "Website",
@@ -9029,7 +9047,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "508 projects across 65 industries",
+    "projectCount": "509 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
