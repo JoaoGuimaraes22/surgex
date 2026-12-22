@@ -6077,6 +6077,24 @@
         "rating": "4.9"
       },
       {
+        "id": "vet-vetinzone",
+        "name": "Vetin Zone",
+        "category": "Website",
+        "image": "/portfolio/vet-vetinzone.webp",
+        "url": "https://demo-vet-vetinzone.vercel.app",
+        "description": "Clínica veterinária ao km 2,2 da EN252, na Jardia, Montijo.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Montijo",
+        "reviewCount": "122+",
+        "rating": "4.8"
+      },
+      {
         "id": "vet-vetlife",
         "name": "Vetlife - Saúde Animal",
         "category": "Website",
@@ -9083,7 +9101,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "511 projetos em 65 setores",
+    "projectCount": "512 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
