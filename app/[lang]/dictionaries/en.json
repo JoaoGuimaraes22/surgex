@@ -3162,6 +3162,24 @@
         "rating": "5"
       },
       {
+        "id": "coach-rafaelamoraes",
+        "name": "Rafaela Moraes",
+        "category": "Website",
+        "image": "/portfolio/coach-rafaelamoraes.webp",
+        "url": "https://demo-coach-rafaelamoraes.vercel.app",
+        "description": "Therapist and coach in central Aveiro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Life Coach",
+        "location": "Aveiro",
+        "reviewCount": "21+",
+        "rating": "5"
+      },
+      {
         "id": "coach-soniadarocha",
         "name": "Sónia da Rocha · Relationship Coaching & Family Constellations",
         "category": "Website",
@@ -8631,7 +8649,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "486 projects across 64 industries",
+    "projectCount": "487 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
