@@ -266,6 +266,24 @@
     "headline": "Selected Projects.",
     "projects": [
       {
+        "id": "accounting-alejandramendes",
+        "name": "Alejandra Mendes",
+        "category": "Website",
+        "image": "/portfolio/accounting-alejandramendes.webp",
+        "url": "https://demo-accounting-alejandramendes.vercel.app",
+        "description": "Certified accountant in Vila Nova de Gaia: bookkeeping, IRS, IRC and VAT, payroll and starting a business.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Accounting",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "14+",
+        "rating": "5"
+      },
+      {
         "id": "contabilidade-codifinanca",
         "name": "Codifinança",
         "category": "Website",
@@ -8811,7 +8829,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "496 projects across 64 industries",
+    "projectCount": "497 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

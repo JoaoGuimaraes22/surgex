@@ -8527,6 +8527,24 @@
         "location": "Algés",
         "reviewCount": "8+",
         "rating": "3.6"
+      },
+      {
+        "id": "accounting-alejandramendes",
+        "name": "Alejandra Mendes",
+        "category": "Website",
+        "image": "/portfolio/accounting-alejandramendes.webp",
+        "url": "https://demo-accounting-alejandramendes.vercel.app",
+        "description": "Contabilista certificada em Vila Nova de Gaia: contabilidade, IRS, IRC e IVA, salários e início de atividade.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Contabilidade",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "14+",
+        "rating": "5"
       }
     ],
     "cta": "Ver Projeto",
@@ -8811,7 +8829,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "496 projetos em 64 setores",
+    "projectCount": "497 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
