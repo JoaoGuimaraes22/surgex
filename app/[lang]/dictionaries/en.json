@@ -2854,6 +2854,24 @@
         "rating": "3.7"
       },
       {
+        "id": "hvac-inclima",
+        "name": "IN CLIMA",
+        "category": "Website",
+        "image": "/portfolio/hvac-inclima.webp",
+        "url": "https://demo-hvac-inclima.vercel.app",
+        "description": "Air conditioning, heat pumps, solar panels and heating, sold, fitted and maintained from our shop in Boliqueime, Algarve.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "HVAC",
+        "location": "Loulé",
+        "reviewCount": "7+",
+        "rating": "4.6"
+      },
+      {
         "id": "climatizacao-refritec",
         "name": "Refritec",
         "category": "Website",
@@ -9209,7 +9227,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "518 projects across 65 industries",
+    "projectCount": "519 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

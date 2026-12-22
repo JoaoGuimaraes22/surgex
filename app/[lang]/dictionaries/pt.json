@@ -460,6 +460,24 @@
         "rating": "3.7"
       },
       {
+        "id": "hvac-inclima",
+        "name": "IN CLIMA",
+        "category": "Website",
+        "image": "/portfolio/hvac-inclima.webp",
+        "url": "https://demo-hvac-inclima.vercel.app",
+        "description": "Ar condicionado, bombas de calor, painéis solares e aquecimento: venda, montagem e manutenção em Boliqueime, no Algarve.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "AVAC",
+        "location": "Loulé",
+        "reviewCount": "7+",
+        "rating": "4.6"
+      },
+      {
         "id": "climatizacao-refritec",
         "name": "Refritec",
         "category": "Website",
@@ -9209,7 +9227,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "518 projetos em 65 setores",
+    "projectCount": "519 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
