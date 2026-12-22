@@ -4420,6 +4420,24 @@
         "rating": "4.9"
       },
       {
+        "id": "mechanic-fullpowerauto",
+        "name": "FullPowerAuto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-fullpowerauto.webp",
+        "url": "https://demo-mechanic-fullpowerauto.vercel.app",
+        "description": "Workshop on the EN13 in Navais, Póvoa de Varzim: mechanics, electronics, remapping, exhausts, turbos and diesel injection.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Póvoa de Varzim",
+        "reviewCount": "173+",
+        "rating": "4.7"
+      },
+      {
         "id": "mechanic-amadorauto",
         "name": "Garagem Amadorauto",
         "category": "Website",
@@ -9119,7 +9137,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "513 projects across 65 industries",
+    "projectCount": "514 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
