@@ -1254,6 +1254,24 @@
         "rating": "4.4"
       },
       {
+        "id": "medspa-etel",
+        "name": "Instituto de Saúde e Massagem Etel",
+        "category": "Website",
+        "image": "/portfolio/medspa-etel.webp",
+        "url": "https://demo-medspa-etel.vercel.app",
+        "description": "Massagem terapêutica e de relaxamento em Beja com a Etelvina, na Galeria dos Valentes.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massagem Terapêutica",
+        "location": "Beja",
+        "reviewCount": "20+",
+        "rating": "5"
+      },
+      {
         "id": "spa-marbelle",
         "name": "MarBelle Fisioterapia & Spa",
         "category": "Website",
@@ -8829,7 +8847,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "497 projetos em 64 setores",
+    "projectCount": "498 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
