@@ -1398,6 +1398,24 @@
         "rating": "4.4"
       },
       {
+        "id": "mechanic-autoalves",
+        "name": "Auto Alves",
+        "category": "Website",
+        "image": "/portfolio/mechanic-autoalves.webp",
+        "url": "https://demo-mechanic-autoalves.vercel.app",
+        "description": "Oficina na EN13 em Azurara, Vila do Conde: pneus, alinhamento, travões, suspensão, diagnóstico e revisões.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Vila do Conde",
+        "reviewCount": "67+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-autoarroios",
         "name": "Auto Arroios",
         "category": "Website",
@@ -8577,7 +8595,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "483 projetos em 64 setores",
+    "projectCount": "484 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

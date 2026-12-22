@@ -3630,6 +3630,24 @@
         "rating": "4.4"
       },
       {
+        "id": "mechanic-autoalves",
+        "name": "Auto Alves",
+        "category": "Website",
+        "image": "/portfolio/mechanic-autoalves.webp",
+        "url": "https://demo-mechanic-autoalves.vercel.app",
+        "description": "Car workshop on the EN13 in Azurara, Vila do Conde: tyres, wheel alignment, brakes, suspension, diagnostics and servicing.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Vila do Conde",
+        "reviewCount": "67+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-autoarroios",
         "name": "Auto Arroios",
         "category": "Website",
@@ -8577,7 +8595,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "483 projects across 64 industries",
+    "projectCount": "484 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
