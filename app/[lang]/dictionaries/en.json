@@ -8240,6 +8240,24 @@
         "rating": "4.3"
       },
       {
+        "id": "recycling-csfp",
+        "name": "CSFP - Gestão de Resíduos, Lda.",
+        "category": "Website",
+        "image": "/portfolio/recycling-csfp.webp",
+        "url": "https://demo-recycling-csfp.vercel.app",
+        "description": "CSFP buys scrap metal, old appliances and lead batteries in Mafra, and sells second-hand goods.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Waste Management",
+        "location": "Mafra",
+        "reviewCount": "22+",
+        "rating": "4.9"
+      },
+      {
         "id": "residuos-recissequeira",
         "name": "Recissequeira",
         "category": "Website",
@@ -8667,7 +8685,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "488 projects across 64 industries",
+    "projectCount": "489 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

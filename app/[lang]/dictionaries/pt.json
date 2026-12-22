@@ -5990,6 +5990,24 @@
         "rating": "4.3"
       },
       {
+        "id": "recycling-csfp",
+        "name": "CSFP - Gestão de Resíduos, Lda.",
+        "category": "Website",
+        "image": "/portfolio/recycling-csfp.webp",
+        "url": "https://demo-recycling-csfp.vercel.app",
+        "description": "A CSFP compra sucata, equipamentos elétricos e baterias em Mafra, e vende artigos em segunda mão.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Gestão de Resíduos",
+        "location": "Mafra",
+        "reviewCount": "22+",
+        "rating": "4.9"
+      },
+      {
         "id": "residuos-recissequeira",
         "name": "Recissequeira",
         "category": "Website",
@@ -8667,7 +8685,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "488 projetos em 64 setores",
+    "projectCount": "489 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
