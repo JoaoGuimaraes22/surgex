@@ -5214,6 +5214,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-hellmanvet",
+        "name": "Clínica Veterinária de Alhadas - HellmanVet",
+        "category": "Website",
+        "image": "/portfolio/vet-hellmanvet.webp",
+        "url": "https://demo-vet-hellmanvet.vercel.app",
+        "description": "Clínica veterinária na Serra das Alhadas, Figueira da Foz.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Figueira da Foz",
+        "reviewCount": "66+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-abcvet",
         "name": "Clínica Veterinária de Caneças",
         "category": "Website",
@@ -8865,7 +8883,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "499 projetos em 64 setores",
+    "projectCount": "500 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
