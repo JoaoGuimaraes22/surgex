@@ -3522,6 +3522,24 @@
         "rating": "4.8"
       },
       {
+        "id": "massagem-thaisarcanjo",
+        "name": "Thaís Arcanjo Corpo & Equilíbrio",
+        "category": "Website",
+        "image": "/portfolio/massagem-thaisarcanjo.webp",
+        "url": "https://demo-massagem-thaisarcanjo.vercel.app",
+        "description": "Therapeutic massage, lymphatic drainage and rituals for women, in an attic room in central Vila Real.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massage Therapy",
+        "location": "Vila Real",
+        "reviewCount": "148+",
+        "rating": "5"
+      },
+      {
         "id": "mechanic-9auto",
         "name": "9 Auto Oficina Multimarcas",
         "category": "Website",
@@ -8613,7 +8631,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "485 projects across 64 industries",
+    "projectCount": "486 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

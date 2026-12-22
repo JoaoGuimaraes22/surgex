@@ -1290,6 +1290,24 @@
         "rating": "4.8"
       },
       {
+        "id": "massagem-thaisarcanjo",
+        "name": "Thaís Arcanjo Corpo & Equilíbrio",
+        "category": "Website",
+        "image": "/portfolio/massagem-thaisarcanjo.webp",
+        "url": "https://demo-massagem-thaisarcanjo.vercel.app",
+        "description": "Massagem terapêutica, drenagem linfática e rituais só para mulheres, numa água-furtada no centro de Vila Real.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massagem Terapêutica",
+        "location": "Vila Real",
+        "reviewCount": "148+",
+        "rating": "5"
+      },
+      {
         "id": "mechanic-9auto",
         "name": "9 Auto Oficina Multimarcas",
         "category": "Website",
@@ -8613,7 +8631,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "485 projetos em 64 setores",
+    "projectCount": "486 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
