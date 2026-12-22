@@ -1596,6 +1596,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-autofeluja",
+        "name": "Auto Feluja",
+        "category": "Website",
+        "image": "/portfolio/mechanic-autofeluja.webp",
+        "url": "https://demo-mechanic-autofeluja.vercel.app",
+        "description": "Oficina multimarca na zona industrial de Loulé: revisões, pneus, travões, diagnóstico e ar condicionado.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Oficina Mecânica",
+        "location": "Loulé",
+        "reviewCount": "94+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-autoideal",
         "name": "Auto Ideal Fonte Nova",
         "category": "Website",
@@ -8793,7 +8811,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "495 projetos em 64 setores",
+    "projectCount": "496 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

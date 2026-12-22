@@ -3864,6 +3864,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-autofeluja",
+        "name": "Auto Feluja",
+        "category": "Website",
+        "image": "/portfolio/mechanic-autofeluja.webp",
+        "url": "https://demo-mechanic-autofeluja.vercel.app",
+        "description": "Multi-brand garage in Loulé's industrial zone: servicing, tyres, brakes, diagnostics and air conditioning.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Loulé",
+        "reviewCount": "94+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-autoideal",
         "name": "Auto Ideal Fonte Nova",
         "category": "Website",
@@ -8793,7 +8811,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "495 projects across 64 industries",
+    "projectCount": "496 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
