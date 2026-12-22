@@ -5534,6 +5534,24 @@
         "rating": "4.5"
       },
       {
+        "id": "plumbing-aqualar",
+        "name": "Aqualar",
+        "category": "Website",
+        "image": "/portfolio/plumbing-aqualar.webp",
+        "url": "https://demo-plumbing-aqualar.vercel.app",
+        "description": "Aqualar, by Alberto Neves: plumbing, water and gas networks, water heaters, gutters and irrigation, from a shop in Leça da Palmeira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Plumbing",
+        "location": "Matosinhos",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "plumbing-arkad",
         "name": "Arkad Reparações",
         "category": "Website",
@@ -8953,7 +8971,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "504 projects across 64 industries",
+    "projectCount": "505 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

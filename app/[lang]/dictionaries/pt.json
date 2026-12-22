@@ -3212,6 +3212,24 @@
         "rating": "4.5"
       },
       {
+        "id": "plumbing-aqualar",
+        "name": "Aqualar",
+        "category": "Website",
+        "image": "/portfolio/plumbing-aqualar.webp",
+        "url": "https://demo-plumbing-aqualar.vercel.app",
+        "description": "Aqualar, de Alberto Neves: canalizações, redes de água e gás, esquentadores, caleiras e rega, com loja aberta em Leça da Palmeira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Canalizações",
+        "location": "Matosinhos",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "plumbing-arkad",
         "name": "Arkad Reparações",
         "category": "Website",
@@ -8953,7 +8971,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "504 projetos em 64 setores",
+    "projectCount": "505 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
