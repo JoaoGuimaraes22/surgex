@@ -3414,6 +3414,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-9auto",
+        "name": "9 Auto Oficina Multimarcas",
+        "category": "Website",
+        "image": "/portfolio/mechanic-9auto.webp",
+        "url": "https://demo-mechanic-9auto.vercel.app",
+        "description": "Multi-brand car workshop on the N9 at km 66.5, Torres Vedras.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Torres Vedras",
+        "reviewCount": "42+",
+        "rating": "4.2"
+      },
+      {
         "id": "mechanic-adelinolopes",
         "name": "Adelino Lopes",
         "category": "Website",
@@ -8379,7 +8397,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "472 projects across 64 industries",
+    "projectCount": "473 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
