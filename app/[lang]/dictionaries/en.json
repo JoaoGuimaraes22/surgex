@@ -2748,6 +2748,24 @@
         "rating": "3"
       },
       {
+        "id": "junk-isidromonteiro",
+        "name": "Sucata Isidro Monteiro",
+        "category": "Website",
+        "image": "/portfolio/junk-isidromonteiro.webp",
+        "url": "https://demo-junk-isidromonteiro.vercel.app",
+        "description": "Scrap metal, cable, old appliances and full garages in Barroselas, Viana do Castelo.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Junk Removal",
+        "location": "Viana do Castelo",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "landscaping-pioneiros",
         "name": "Abate de Árvores e Limpeza de Terrenos",
         "category": "Website",
@@ -8703,7 +8721,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "490 projects across 64 industries",
+    "projectCount": "491 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

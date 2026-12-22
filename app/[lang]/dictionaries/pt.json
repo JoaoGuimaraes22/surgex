@@ -516,6 +516,24 @@
         "rating": "3"
       },
       {
+        "id": "junk-isidromonteiro",
+        "name": "Sucata Isidro Monteiro",
+        "category": "Website",
+        "image": "/portfolio/junk-isidromonteiro.webp",
+        "url": "https://demo-junk-isidromonteiro.vercel.app",
+        "description": "Recolha de sucata, cabos, eletrodomésticos velhos e garagens cheias em Barroselas, Viana do Castelo.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Recolha de Sucata",
+        "location": "Viana do Castelo",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "landscaping-pioneiros",
         "name": "Abate de Árvores e Limpeza de Terrenos",
         "category": "Website",
@@ -8703,7 +8721,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "490 projetos em 64 setores",
+    "projectCount": "491 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
