@@ -3396,6 +3396,24 @@
         "rating": "5"
       },
       {
+        "id": "massagem-praiaecampo",
+        "name": "Massagens entre Praia e Campo",
+        "category": "Website",
+        "image": "/portfolio/massagem-praiaecampo.webp",
+        "url": "https://demo-massagem-praiaecampo.vercel.app",
+        "description": "Relaxing and deep tissue massage with Sandra in Sesimbra, in a room open to the garden and the hills.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massage Therapy",
+        "location": "Sesimbra",
+        "reviewCount": "120+",
+        "rating": "5"
+      },
+      {
         "id": "spa-padma",
         "name": "Padma Spa",
         "category": "Website",
@@ -7518,6 +7536,24 @@
         "rating": "4.6"
       },
       {
+        "id": "vet-santiago",
+        "name": "Consultório Veterinário Santiago II",
+        "category": "Website",
+        "image": "/portfolio/vet-santiago.webp",
+        "url": "https://demo-vet-santiago.vercel.app",
+        "description": "Vet practice in Loulé: consultations, surgery and urgent cases in opening hours.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Loulé",
+        "reviewCount": "250+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-cvls",
         "name": "CVLS",
         "category": "Website",
@@ -8397,7 +8433,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "473 projects across 64 industries",
+    "projectCount": "475 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
