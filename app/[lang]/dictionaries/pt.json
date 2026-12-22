@@ -8419,6 +8419,24 @@
         "rating": "4.6"
       },
       {
+        "id": "medspa-basestudio",
+        "name": "BASE Studio",
+        "category": "Website",
+        "image": "/portfolio/medspa-basestudio.webp",
+        "url": "https://demo-medspa-basestudio.vercel.app",
+        "description": "Unhas, depilação a laser, rosto, corpo e cabelo num estúdio calmo em Vila Nova de Gaia.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "80+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-berose",
         "name": "Be Rose - estética & bem estar",
         "category": "Website",
@@ -9047,7 +9065,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "509 projetos em 65 setores",
+    "projectCount": "510 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

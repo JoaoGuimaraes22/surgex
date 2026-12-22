@@ -500,6 +500,24 @@
         "rating": "4.6"
       },
       {
+        "id": "medspa-basestudio",
+        "name": "BASE Studio",
+        "category": "Website",
+        "image": "/portfolio/medspa-basestudio.webp",
+        "url": "https://demo-medspa-basestudio.vercel.app",
+        "description": "Nails, laser hair removal, face, body and scalp care in a calm studio in Vila Nova de Gaia.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "80+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-berose",
         "name": "Be Rose - estética & bem estar",
         "category": "Website",
@@ -9047,7 +9065,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "509 projects across 65 industries",
+    "projectCount": "510 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
