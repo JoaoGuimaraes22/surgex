@@ -7539,6 +7539,24 @@
         "rating": "5"
       },
       {
+        "id": "cleaning-lalimpezas",
+        "name": "L&A - Limpezas",
+        "category": "Website",
+        "image": "/portfolio/cleaning-lalimpezas.webp",
+        "url": "https://demo-cleaning-lalimpezas.vercel.app",
+        "description": "Limpezas em Vila Nova de Gaia: alojamento local entre hóspedes, casas e empresas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Limpezas",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "29+",
+        "rating": "5"
+      },
+      {
         "id": "limpezas-pbm",
         "name": "PBM Limpeza & Higienização",
         "category": "Website",
@@ -8775,7 +8793,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "494 projetos em 64 setores",
+    "projectCount": "495 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
