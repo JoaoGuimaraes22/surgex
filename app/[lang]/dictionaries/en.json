@@ -5630,6 +5630,24 @@
         "rating": "4.8"
       },
       {
+        "id": "junk-primeiros",
+        "name": "Primeiros",
+        "category": "Website",
+        "image": "/portfolio/junk-primeiros.webp",
+        "url": "https://demo-junk-primeiros.vercel.app",
+        "description": "We buy house contents and sell used and new furniture in Arcozelo, Barcelos.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Second-Hand Furniture",
+        "location": "Barcelos",
+        "reviewCount": "74+",
+        "rating": "4.5"
+      },
+      {
         "id": "storage-boxtorent",
         "name": "Box to Rent Almada",
         "category": "Website",
@@ -8312,6 +8330,10 @@
         "label": "Repairs & Alterations"
       },
       {
+        "id": "second-hand-furniture",
+        "label": "Second-Hand Furniture"
+      },
+      {
         "id": "self-storage",
         "label": "Self-Storage"
       },
@@ -8357,7 +8379,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "471 projects across 63 industries",
+    "projectCount": "472 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
