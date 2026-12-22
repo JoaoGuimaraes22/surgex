@@ -8041,6 +8041,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-barbaraespinha",
+        "name": "Veterinária Dra. Bárbara Espinha",
+        "category": "Website",
+        "image": "/portfolio/vet-barbaraespinha.webp",
+        "url": "https://demo-vet-barbaraespinha.vercel.app",
+        "description": "Vet in Portimão, on Avenida 25 de Abril.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Portimão",
+        "reviewCount": "48+",
+        "rating": "4.3"
+      },
+      {
         "id": "vet-torreense",
         "name": "Veterinária Torreense",
         "category": "Website",
@@ -8757,7 +8775,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "493 projects across 64 industries",
+    "projectCount": "494 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
