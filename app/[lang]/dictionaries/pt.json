@@ -8169,6 +8169,24 @@
         "rating": "4.9"
       },
       {
+        "id": "estetica-beunique",
+        "name": "BeUnique Beauty and Academy",
+        "category": "Website",
+        "image": "/portfolio/estetica-beunique.webp",
+        "url": "https://demo-estetica-beunique.vercel.app",
+        "description": "Sobrancelhas, pestanas, cabelo, unhas, massagens e laser na Guarda.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Guarda",
+        "reviewCount": "63+",
+        "rating": "4.8"
+      },
+      {
         "id": "estetica-bloomcherie",
         "name": "Bloom Chérie",
         "category": "Website",
@@ -8721,7 +8739,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "491 projetos em 64 setores",
+    "projectCount": "492 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

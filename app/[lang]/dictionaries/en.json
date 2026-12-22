@@ -518,6 +518,24 @@
         "rating": "4.9"
       },
       {
+        "id": "estetica-beunique",
+        "name": "BeUnique Beauty and Academy",
+        "category": "Website",
+        "image": "/portfolio/estetica-beunique.webp",
+        "url": "https://demo-estetica-beunique.vercel.app",
+        "description": "Brows, lashes, hair, nails, massage and laser in Guarda.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Guarda",
+        "reviewCount": "63+",
+        "rating": "4.8"
+      },
+      {
         "id": "estetica-bloomcherie",
         "name": "Bloom Chérie",
         "category": "Website",
@@ -8721,7 +8739,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "491 projects across 64 industries",
+    "projectCount": "492 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
