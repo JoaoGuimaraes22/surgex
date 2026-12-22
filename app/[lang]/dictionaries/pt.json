@@ -7953,6 +7953,24 @@
         "rating": "5"
       },
       {
+        "id": "electrician-colibri",
+        "name": "Colibri Serviços Elétricos e Remodelações",
+        "category": "Website",
+        "image": "/portfolio/electrician-colibri.webp",
+        "url": "https://demo-electrician-colibri.vercel.app",
+        "description": "Paulo Cardoso, eletricista no Porto desde 1988.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Eletricista",
+        "location": "Porto",
+        "reviewCount": "88+",
+        "rating": "4.8"
+      },
+      {
         "id": "electrician-instalacaocerta",
         "name": "Instalação Certa - Soluções Elétricas",
         "category": "Website",
@@ -8847,7 +8865,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "498 projetos em 64 setores",
+    "projectCount": "499 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
