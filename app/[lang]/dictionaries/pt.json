@@ -6511,6 +6511,24 @@
         "rating": "4.8"
       },
       {
+        "id": "medspa-essenciabeleza",
+        "name": "Essência da Beleza",
+        "category": "Website",
+        "image": "/portfolio/medspa-essenciabeleza.webp",
+        "url": "https://demo-medspa-essenciabeleza.vercel.app",
+        "description": "Laser de díodo, tratamentos de rosto e corpo e unhas na Av. Sá Carneiro, em Bragança.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Bragança",
+        "reviewCount": "21+",
+        "rating": "4.5"
+      },
+      {
         "id": "estetica-harmonie",
         "name": "Esthétique Harmonie",
         "category": "Website",
@@ -8935,7 +8953,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "503 projetos em 64 setores",
+    "projectCount": "504 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

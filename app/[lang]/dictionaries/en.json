@@ -914,6 +914,24 @@
         "rating": "4.8"
       },
       {
+        "id": "medspa-essenciabeleza",
+        "name": "Essência da Beleza",
+        "category": "Website",
+        "image": "/portfolio/medspa-essenciabeleza.webp",
+        "url": "https://demo-medspa-essenciabeleza.vercel.app",
+        "description": "Diode laser, facials, body treatments and nails on Av. Sá Carneiro, Bragança.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Bragança",
+        "reviewCount": "21+",
+        "rating": "4.5"
+      },
+      {
         "id": "estetica-harmonie",
         "name": "Esthétique Harmonie",
         "category": "Website",
@@ -8935,7 +8953,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "503 projects across 64 industries",
+    "projectCount": "504 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
