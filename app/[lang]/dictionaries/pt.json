@@ -2388,6 +2388,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-txgarage",
+        "name": "TX Garage Service",
+        "category": "Website",
+        "image": "/portfolio/mechanic-txgarage.webp",
+        "url": "https://demo-mechanic-txgarage.vercel.app",
+        "description": "A oficina no Barreiro que os donos de MINI recomendam uns aos outros.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânico",
+        "location": "Barreiro",
+        "reviewCount": "51+",
+        "rating": "4.9"
+      },
+      {
         "id": "mechanic-udiel",
         "name": "Udiel",
         "category": "Website",
@@ -8685,7 +8703,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "489 projetos em 64 setores",
+    "projectCount": "490 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

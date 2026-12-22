@@ -4620,6 +4620,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-txgarage",
+        "name": "TX Garage Service",
+        "category": "Website",
+        "image": "/portfolio/mechanic-txgarage.webp",
+        "url": "https://demo-mechanic-txgarage.vercel.app",
+        "description": "Independent garage in Barreiro that MINI owners recommend to each other.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Barreiro",
+        "reviewCount": "51+",
+        "rating": "4.9"
+      },
+      {
         "id": "mechanic-udiel",
         "name": "Udiel",
         "category": "Website",
@@ -8685,7 +8703,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "489 projects across 64 industries",
+    "projectCount": "490 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
