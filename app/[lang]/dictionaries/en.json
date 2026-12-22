@@ -4924,6 +4924,24 @@
         "rating": "4.3"
       },
       {
+        "id": "locksmith-serralhariabranco",
+        "name": "Serralharia Branco",
+        "category": "Website",
+        "image": "/portfolio/locksmith-serralhariabranco.webp",
+        "url": "https://demo-locksmith-serralhariabranco.vercel.app",
+        "description": "Family metalwork shop in Leça do Balio since 1988: gates, garage doors, stairs, grilles and frames in iron, aluminium and stainless steel.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Metalwork",
+        "location": "Matosinhos",
+        "reviewCount": "49+",
+        "rating": "4.3"
+      },
+      {
         "id": "serralharia-frteixeira",
         "name": "Fernando Rafael Teixeira",
         "category": "Website",
@@ -8880,6 +8898,10 @@
         "label": "Medical Clinic"
       },
       {
+        "id": "metalwork",
+        "label": "Metalwork"
+      },
+      {
         "id": "metalwork-renovation",
         "label": "Metalwork & Renovation"
       },
@@ -8989,7 +9011,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "506 projects across 64 industries",
+    "projectCount": "507 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

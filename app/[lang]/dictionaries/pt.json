@@ -2602,6 +2602,24 @@
         "rating": "4.3"
       },
       {
+        "id": "locksmith-serralhariabranco",
+        "name": "Serralharia Branco",
+        "category": "Website",
+        "image": "/portfolio/locksmith-serralhariabranco.webp",
+        "url": "https://demo-locksmith-serralhariabranco.vercel.app",
+        "description": "Serralharia familiar em Leça do Balio desde 1988: portões, portas de garagem, escadas, grades e caixilharia em ferro, alumínio e inox.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Serralharia",
+        "location": "Matosinhos",
+        "reviewCount": "49+",
+        "rating": "4.3"
+      },
+      {
         "id": "serralharia-frteixeira",
         "name": "Fernando Rafael Teixeira",
         "category": "Website",
@@ -8880,6 +8898,10 @@
         "label": "Clínica Médica"
       },
       {
+        "id": "metalwork",
+        "label": "Serralharia"
+      },
+      {
         "id": "metalwork-renovation",
         "label": "Serralharia & Remodelação"
       },
@@ -8989,7 +9011,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "506 projetos em 64 setores",
+    "projectCount": "507 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
