@@ -8363,6 +8363,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-multivet",
+        "name": "Multivet",
+        "category": "Website",
+        "image": "/portfolio/vet-multivet.webp",
+        "url": "https://demo-vet-multivet.vercel.app",
+        "description": "Vets for horses, cattle, sheep, goats and pigs, on your farm.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Évora",
+        "reviewCount": "3+",
+        "rating": "4.3"
+      },
+      {
         "id": "vet-petfamily",
         "name": "Pet Family Clínica Veterinária",
         "category": "Website",
@@ -9191,7 +9209,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "517 projects across 65 industries",
+    "projectCount": "518 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

@@ -5951,6 +5951,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-multivet",
+        "name": "Multivet",
+        "category": "Website",
+        "image": "/portfolio/vet-multivet.webp",
+        "url": "https://demo-vet-multivet.vercel.app",
+        "description": "Veterinários de equinos, bovinos, ovinos, caprinos e suínos, na sua exploração.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Évora",
+        "reviewCount": "3+",
+        "rating": "4.3"
+      },
+      {
         "id": "vet-petfamily",
         "name": "Pet Family Clínica Veterinária",
         "category": "Website",
@@ -9191,7 +9209,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "517 projetos em 65 setores",
+    "projectCount": "518 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
