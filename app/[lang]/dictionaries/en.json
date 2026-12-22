@@ -2748,6 +2748,24 @@
         "rating": "5"
       },
       {
+        "id": "landscaping-terrenosviseu",
+        "name": "Limpeza de Terrenos e Florestas",
+        "category": "Website",
+        "image": "/portfolio/landscaping-terrenosviseu.webp",
+        "url": "https://demo-landscaping-terrenosviseu.vercel.app",
+        "description": "Land, woodland and garden clearing in the Viseu region.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Landscaping",
+        "location": "Viseu",
+        "reviewCount": "21+",
+        "rating": "3.6"
+      },
+      {
         "id": "jardins-rtjardins",
         "name": "RT Jardins e Regas",
         "category": "Website",
@@ -8487,7 +8505,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "478 projects across 64 industries",
+    "projectCount": "479 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
