@@ -1270,6 +1270,24 @@
         "rating": "4.8"
       },
       {
+        "id": "massagem-marcelaoliveira",
+        "name": "Espaço Marcela Oliveira",
+        "category": "Website",
+        "image": "/portfolio/massagem-marcelaoliveira.webp",
+        "url": "https://demo-massagem-marcelaoliveira.vercel.app",
+        "description": "Drenagem linfática e massagem modeladora, método Renata França, e coaching para mulheres, em Leiria.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massagem Terapêutica",
+        "location": "Leiria",
+        "reviewCount": "70+",
+        "rating": "5"
+      },
+      {
         "id": "spa-halonature",
         "name": "HaloNature",
         "category": "Website",
@@ -9173,7 +9191,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "516 projetos em 65 setores",
+    "projectCount": "517 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
