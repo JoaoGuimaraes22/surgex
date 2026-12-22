@@ -5876,6 +5876,24 @@
         "rating": "5"
       },
       {
+        "id": "realestate-domusplaza",
+        "name": "Domus Plaza",
+        "category": "Website",
+        "image": "/portfolio/realestate-domusplaza.webp",
+        "url": "https://demo-realestate-domusplaza.vercel.app",
+        "description": "Real estate agency in Vila Franca de Xira: land, buildings and homes to buy, sell or rent, valuations and care for your property.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Real Estate",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "12+",
+        "rating": "4.6"
+      },
+      {
         "id": "realestate-habifranca",
         "name": "Habifrança",
         "category": "Website",
@@ -9065,7 +9083,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "510 projects across 65 industries",
+    "projectCount": "511 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
