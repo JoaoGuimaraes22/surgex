@@ -1540,6 +1540,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-autocampina",
+        "name": "Auto Campina",
+        "category": "Website",
+        "image": "/portfolio/mechanic-autocampina.webp",
+        "url": "https://demo-mechanic-autocampina.vercel.app",
+        "description": "Oficina na N2, em Faro: revisões, diagnóstico, bate-chapa e pintura, pneus e autocaravanas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Oficina Mecânica",
+        "location": "Faro",
+        "reviewCount": "90+",
+        "rating": "4.2"
+      },
+      {
         "id": "mechanic-centrallaranjeiro",
         "name": "Auto Central do Laranjeiro",
         "category": "Website",
@@ -9011,7 +9029,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "507 projetos em 65 setores",
+    "projectCount": "508 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

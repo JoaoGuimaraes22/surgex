@@ -3862,6 +3862,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-autocampina",
+        "name": "Auto Campina",
+        "category": "Website",
+        "image": "/portfolio/mechanic-autocampina.webp",
+        "url": "https://demo-mechanic-autocampina.vercel.app",
+        "description": "Car workshop on the N2 in Faro: servicing, diagnosis, bodywork and paint, tyres and motorhomes.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Faro",
+        "reviewCount": "90+",
+        "rating": "4.2"
+      },
+      {
         "id": "mechanic-centrallaranjeiro",
         "name": "Auto Central do Laranjeiro",
         "category": "Website",
@@ -9011,7 +9029,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "507 projects across 65 industries",
+    "projectCount": "508 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
