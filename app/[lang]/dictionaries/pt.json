@@ -6691,6 +6691,24 @@
         "rating": "5"
       },
       {
+        "id": "medspa-formenwoman",
+        "name": "Estética For Men Woman",
+        "category": "Website",
+        "image": "/portfolio/medspa-formenwoman.webp",
+        "url": "https://demo-medspa-formenwoman.vercel.app",
+        "description": "Massagem, depilação, limpeza de pele, manicure e pedicure para homem e mulher na Avenida da Boavista, Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Porto",
+        "reviewCount": "233+",
+        "rating": "5"
+      },
+      {
         "id": "medspa-eva",
         "name": "Eva Clínica Estética Avançada",
         "category": "Website",
@@ -9155,7 +9173,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "515 projetos em 65 setores",
+    "projectCount": "516 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
