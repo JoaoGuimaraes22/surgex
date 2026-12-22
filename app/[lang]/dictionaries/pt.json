@@ -5611,6 +5611,24 @@
         "rating": "4.6"
       },
       {
+        "id": "vet-setpet",
+        "name": "SetPet Veterinário",
+        "category": "Website",
+        "image": "/portfolio/vet-setpet.webp",
+        "url": "https://demo-vet-setpet.vercel.app",
+        "description": "Clínica veterinária na Quinta do Anjo, Palmela: cães, gatos, coelhos, aves e exóticos.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Palmela",
+        "reviewCount": "55+",
+        "rating": "4.3"
+      },
+      {
         "id": "vet-vetconde",
         "name": "Vetconde - Clínica Veterinária",
         "category": "Website",
@@ -8541,7 +8559,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "481 projetos em 64 setores",
+    "projectCount": "482 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
