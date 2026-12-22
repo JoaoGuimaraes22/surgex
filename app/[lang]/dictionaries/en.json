@@ -8041,6 +8041,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-vetestoi",
+        "name": "Vetestoi Centro Veterinário de Estoi",
+        "category": "Website",
+        "image": "/portfolio/vet-vetestoi.webp",
+        "url": "https://demo-vet-vetestoi.vercel.app",
+        "description": "Village vet in Estoi, Faro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Faro",
+        "reviewCount": "27+",
+        "rating": "4.9"
+      },
+      {
         "id": "vet-vetlife",
         "name": "Vetlife - Saúde Animal",
         "category": "Website",
@@ -8649,7 +8667,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "487 projects across 64 industries",
+    "projectCount": "488 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
