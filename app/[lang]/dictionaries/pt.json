@@ -7791,6 +7791,24 @@
         "rating": "3.9"
       },
       {
+        "id": "trainer-pontopt",
+        "name": "PontoPT Premium Studio",
+        "category": "Website",
+        "image": "/portfolio/trainer-pontopt.webp",
+        "url": "https://demo-trainer-pontopt.vercel.app",
+        "description": "Estúdio de treino acompanhado no centro da Maia.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Fitness",
+        "location": "Maia",
+        "reviewCount": "62+",
+        "rating": "5"
+      },
+      {
         "id": "flooring-lourencoamancio",
         "name": "Lourenço & Amancio",
         "category": "Website",
@@ -8559,7 +8577,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "482 projetos em 64 setores",
+    "projectCount": "483 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
