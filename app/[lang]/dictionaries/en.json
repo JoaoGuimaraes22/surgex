@@ -4296,6 +4296,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-ffautoservice",
+        "name": "FF Autoservice",
+        "category": "Website",
+        "image": "/portfolio/mechanic-ffautoservice.webp",
+        "url": "https://demo-mechanic-ffautoservice.vercel.app",
+        "description": "Car servicing, diagnosis, brakes, suspension, wheels and ECU work in Palmela.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Palmela",
+        "reviewCount": "52+",
+        "rating": "4.9"
+      },
+      {
         "id": "mechanic-amadorauto",
         "name": "Garagem Amadorauto",
         "category": "Website",
@@ -8901,7 +8919,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "501 projects across 64 industries",
+    "projectCount": "502 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

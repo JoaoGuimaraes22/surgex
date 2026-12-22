@@ -1992,6 +1992,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-ffautoservice",
+        "name": "FF Autoservice",
+        "category": "Website",
+        "image": "/portfolio/mechanic-ffautoservice.webp",
+        "url": "https://demo-mechanic-ffautoservice.vercel.app",
+        "description": "Revisão, diagnóstico, travões, suspensão, jantes e centralinas em Palmela.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Palmela",
+        "reviewCount": "52+",
+        "rating": "4.9"
+      },
+      {
         "id": "mechanic-amadorauto",
         "name": "Garagem Amadorauto",
         "category": "Website",
@@ -8901,7 +8919,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "501 projetos em 64 setores",
+    "projectCount": "502 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
