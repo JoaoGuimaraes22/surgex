@@ -7773,6 +7773,24 @@
         "rating": "3.9"
       },
       {
+        "id": "flooring-lourencoamancio",
+        "name": "Lourenço & Amancio",
+        "category": "Website",
+        "image": "/portfolio/flooring-lourencoamancio.webp",
+        "url": "https://demo-flooring-lourencoamancio.vercel.app",
+        "description": "Loja de pavimentos laminados em Montenegro, Faro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Pavimentos & Decks",
+        "location": "Faro",
+        "reviewCount": "29+",
+        "rating": "4.7"
+      },
+      {
         "id": "flooring-paviera",
         "name": "Paviera",
         "category": "Website",
@@ -8523,7 +8541,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "480 projetos em 64 setores",
+    "projectCount": "481 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

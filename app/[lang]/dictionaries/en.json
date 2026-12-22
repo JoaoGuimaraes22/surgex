@@ -2444,6 +2444,24 @@
         "rating": "3.9"
       },
       {
+        "id": "flooring-lourencoamancio",
+        "name": "Lourenço & Amancio",
+        "category": "Website",
+        "image": "/portfolio/flooring-lourencoamancio.webp",
+        "url": "https://demo-flooring-lourencoamancio.vercel.app",
+        "description": "Laminate flooring showroom in Montenegro, Faro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Flooring & Decks",
+        "location": "Faro",
+        "reviewCount": "29+",
+        "rating": "4.7"
+      },
+      {
         "id": "flooring-paviera",
         "name": "Paviera",
         "category": "Website",
@@ -8523,7 +8541,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "480 projects across 64 industries",
+    "projectCount": "481 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
