@@ -1848,6 +1848,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-faiscalandia",
+        "name": "Faiscalândia",
+        "category": "Website",
+        "image": "/portfolio/mechanic-faiscalandia.webp",
+        "url": "https://demo-mechanic-faiscalandia.vercel.app",
+        "description": "Eletricidade auto, diagnóstico eletrónico, ar condicionado e mecânica na Rua da Junqueira, em Aveiro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Aveiro",
+        "reviewCount": "95+",
+        "rating": "4.6"
+      },
+      {
         "id": "mechanic-amadorauto",
         "name": "Garagem Amadorauto",
         "category": "Website",
@@ -8469,7 +8487,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "477 projetos em 64 setores",
+    "projectCount": "478 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
