@@ -624,6 +624,24 @@
         "rating": "5"
       },
       {
+        "id": "language-englishinstitute",
+        "name": "English Institute Setúbal",
+        "category": "Website",
+        "image": "/portfolio/language-englishinstitute.webp",
+        "url": "https://demo-language-englishinstitute.vercel.app",
+        "description": "Cursos de inglês em Setúbal desde 1984: crianças, adolescentes e adultos, do A1 ao C2, com preparação para exames Cambridge e teste de nível grátis.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Escola de Línguas",
+        "location": "Setúbal",
+        "reviewCount": "26+",
+        "rating": "4.9"
+      },
+      {
         "id": "language-karolina",
         "name": "Inglês com Karolina",
         "category": "Website",
@@ -8433,7 +8451,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "475 projetos em 64 setores",
+    "projectCount": "476 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
