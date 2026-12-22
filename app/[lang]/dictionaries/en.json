@@ -6508,6 +6508,24 @@
         "rating": "5"
       },
       {
+        "id": "vet-4v",
+        "name": "4V Serviços Veterinários",
+        "category": "Website",
+        "image": "/portfolio/vet-4v.webp",
+        "url": "https://demo-vet-4v.vercel.app",
+        "description": "Vet in Santarém since 2015: consultations, vaccines, surgery, X-ray, home visits and grooming.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Santarém",
+        "reviewCount": "118+",
+        "rating": "4.9"
+      },
+      {
         "id": "vet-6fs",
         "name": "6 F´s - Serviços Veterinários",
         "category": "Website",
@@ -8971,7 +8989,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "505 projects across 64 industries",
+    "projectCount": "506 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
