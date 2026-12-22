@@ -1184,6 +1184,24 @@
         "rating": "4.8"
       },
       {
+        "id": "estetica-kardeny",
+        "name": "Kardeny Pimentel Beauty",
+        "category": "Website",
+        "image": "/portfolio/estetica-kardeny.webp",
+        "url": "https://demo-estetica-kardeny.vercel.app",
+        "description": "Eyebrows, lashes, nails, waxing and hair at Granja Park, Castelo Branco.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Castelo Branco",
+        "reviewCount": "37+",
+        "rating": "4.8"
+      },
+      {
         "id": "medspa-kufundala",
         "name": "Kufundala Beauty",
         "category": "Website",
@@ -8505,7 +8523,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "479 projects across 64 industries",
+    "projectCount": "480 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

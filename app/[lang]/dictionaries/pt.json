@@ -6513,6 +6513,24 @@
         "rating": "4.8"
       },
       {
+        "id": "estetica-kardeny",
+        "name": "Kardeny Pimentel Beauty",
+        "category": "Website",
+        "image": "/portfolio/estetica-kardeny.webp",
+        "url": "https://demo-estetica-kardeny.vercel.app",
+        "description": "Sobrancelhas, pestanas, unhas, depilação e cabelo no Granja Park, em Castelo Branco.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Castelo Branco",
+        "reviewCount": "37+",
+        "rating": "4.8"
+      },
+      {
         "id": "medspa-kufundala",
         "name": "Kufundala Beauty",
         "category": "Website",
@@ -8505,7 +8523,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "479 projetos em 64 setores",
+    "projectCount": "480 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
