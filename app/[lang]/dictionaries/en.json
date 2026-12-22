@@ -2730,6 +2730,24 @@
         "rating": "4.8"
       },
       {
+        "id": "hvac-cristech",
+        "name": "Cristech Climatização",
+        "category": "Website",
+        "image": "/portfolio/hvac-cristech.webp",
+        "url": "https://demo-hvac-cristech.vercel.app",
+        "description": "Air conditioning, ventilation, heating and refrigeration: assembly, maintenance and repair from Loures, up to 50 km from Lisbon.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "HVAC",
+        "location": "Loures",
+        "reviewCount": "3+",
+        "rating": "2"
+      },
+      {
         "id": "avac-frixira",
         "name": "Frixira",
         "category": "Website",
@@ -8919,7 +8937,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "502 projects across 64 industries",
+    "projectCount": "503 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
