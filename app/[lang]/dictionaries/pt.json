@@ -8311,6 +8311,24 @@
         "rating": "5"
       },
       {
+        "id": "flooring-beckerdecor",
+        "name": "Becker Décor",
+        "category": "Website",
+        "image": "/portfolio/flooring-beckerdecor.webp",
+        "url": "https://demo-flooring-beckerdecor.vercel.app",
+        "description": "Pavimentos vinílicos e flutuantes, rodapés, escadas e afagamento na Póvoa de Varzim, Vila do Conde e Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Pavimentos",
+        "location": "Póvoa de Varzim",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "flooring-lourencoamancio",
         "name": "Lourenço & Amancio",
         "category": "Website",
@@ -9137,7 +9155,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "514 projetos em 65 setores",
+    "projectCount": "515 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

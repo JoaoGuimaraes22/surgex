@@ -2588,6 +2588,24 @@
         "rating": "5"
       },
       {
+        "id": "flooring-beckerdecor",
+        "name": "Becker Décor",
+        "category": "Website",
+        "image": "/portfolio/flooring-beckerdecor.webp",
+        "url": "https://demo-flooring-beckerdecor.vercel.app",
+        "description": "Vinyl and floating floors, skirting, stairs and wood floor sanding in Póvoa de Varzim, Vila do Conde and Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Flooring & Decks",
+        "location": "Póvoa de Varzim",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "flooring-lourencoamancio",
         "name": "Lourenço & Amancio",
         "category": "Website",
@@ -9137,7 +9155,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "514 projects across 65 industries",
+    "projectCount": "515 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
