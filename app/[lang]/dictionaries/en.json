@@ -5088,6 +5088,24 @@
         "rating": "5"
       },
       {
+        "id": "music-orfeaovaladares",
+        "name": "Orfeão de Valadares",
+        "category": "Website",
+        "image": "/portfolio/music-orfeaovaladares.webp",
+        "url": "https://demo-music-orfeaovaladares.vercel.app",
+        "description": "Music school for all ages, choirs, dance and table tennis in Valadares, Vila Nova de Gaia.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Music School",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "52+",
+        "rating": "4.7"
+      },
+      {
         "id": "music-simps",
         "name": "Sociedade de Instrução Musical de Porto Salvo",
         "category": "Website",
@@ -8739,7 +8757,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "492 projects across 64 industries",
+    "projectCount": "493 projects across 64 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
