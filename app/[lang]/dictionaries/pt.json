@@ -3142,6 +3142,24 @@
         "rating": "5"
       },
       {
+        "id": "physio-movterapia",
+        "name": "MovTerapia",
+        "category": "Website",
+        "image": "/portfolio/physio-movterapia.webp",
+        "url": "https://demo-physio-movterapia.vercel.app",
+        "description": "Centro de recuperação em Loures: osteopatia, massagem, Pilates clínico, podologia e drenagem linfática.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Fisioterapia",
+        "location": "Loures",
+        "reviewCount": "68+",
+        "rating": "4.9"
+      },
+      {
         "id": "nursery-viveirodoeste",
         "name": "Viveiro do Este",
         "category": "Website",
@@ -8883,7 +8901,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "500 projetos em 64 setores",
+    "projectCount": "501 projetos em 64 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
