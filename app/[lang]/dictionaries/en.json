@@ -3070,6 +3070,24 @@
         "rating": "5"
       },
       {
+        "id": "language-englishtime",
+        "name": "It’s English Time! Escola de Inglês",
+        "category": "Website",
+        "image": "/portfolio/language-englishtime.webp",
+        "url": "https://demo-language-englishtime.vercel.app",
+        "description": "English classes for children, teenagers and adults on Avenida dos Banhos, Póvoa de Varzim.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Language School",
+        "location": "Póvoa de Varzim",
+        "reviewCount": "19+",
+        "rating": "5"
+      },
+      {
         "id": "language-joanamesquita",
         "name": "Joana Mesquita — Professora de Português e Inglês",
         "category": "Website",
@@ -9101,7 +9119,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "512 projects across 65 industries",
+    "projectCount": "513 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
