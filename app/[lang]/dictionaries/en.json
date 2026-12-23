@@ -1922,6 +1922,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-cardosoalves",
+        "name": "Auto Cardoso Alves",
+        "category": "Website",
+        "image": "/portfolio/mechanic-cardosoalves.webp",
+        "url": "https://demo-mechanic-cardosoalves.vercel.app",
+        "description": "Collision centre in Alto Estanqueiro-Jardia, Montijo: bodywork, booth painting, polishing and restoration.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Auto Body",
+        "location": "Montijo",
+        "reviewCount": "67+",
+        "rating": "4.6"
+      },
+      {
         "id": "mechanic-freshmotive",
         "name": "Fresh Motive",
         "category": "Website",
@@ -9533,7 +9551,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "536 projects across 65 industries",
+    "projectCount": "537 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
