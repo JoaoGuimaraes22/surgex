@@ -2835,6 +2835,24 @@
         "rating": "5"
       },
       {
+        "id": "electrician-miguelteixeira",
+        "name": "Eletricista Miguel Teixeira",
+        "category": "Website",
+        "image": "/portfolio/electrician-miguelteixeira.webp",
+        "url": "https://demo-electrician-miguelteixeira.vercel.app",
+        "description": "Electrician in Braga: new installations, renovations, fault repairs and EV chargers.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Electrician",
+        "location": "Braga",
+        "reviewCount": "80+",
+        "rating": "4.9"
+      },
+      {
         "id": "electrician-instalacaocerta",
         "name": "Instalação Certa - Soluções Elétricas",
         "category": "Website",
@@ -10326,7 +10344,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "580 projects across 67 industries",
+    "projectCount": "581 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
