@@ -9999,6 +9999,24 @@
         "location": "Vila Nova de Gaia",
         "reviewCount": "14+",
         "rating": "5"
+      },
+      {
+        "id": "accounting-arsh",
+        "name": "ARSH Contabilidade e Fiscalidade",
+        "category": "Website",
+        "image": "/portfolio/accounting-arsh.webp",
+        "url": "https://demo-accounting-arsh.vercel.app",
+        "description": "Gabinete de contabilidade em Odivelas: IRS, IVA, contas de empresa e multas, explicados em punjabi, hindi, português e inglês.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Contabilidade",
+        "location": "Odivelas",
+        "reviewCount": "110+",
+        "rating": "5"
       }
     ],
     "cta": "Ver Projeto",
@@ -10295,7 +10313,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "578 projetos em 67 setores",
+    "projectCount": "579 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

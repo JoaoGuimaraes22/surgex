@@ -279,6 +279,24 @@
         "rating": "5"
       },
       {
+        "id": "accounting-arsh",
+        "name": "ARSH Contabilidade e Fiscalidade",
+        "category": "Website",
+        "image": "/portfolio/accounting-arsh.webp",
+        "url": "https://demo-accounting-arsh.vercel.app",
+        "description": "Accounting office in Odivelas: income tax, VAT, company accounts and fines, explained in Punjabi, Hindi, Portuguese and English.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Accounting",
+        "location": "Odivelas",
+        "reviewCount": "110+",
+        "rating": "5"
+      },
+      {
         "id": "contabilidade-codifinanca",
         "name": "Codifinança",
         "category": "Website",
@@ -10290,7 +10308,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "578 projects across 67 industries",
+    "projectCount": "579 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
