@@ -4707,6 +4707,24 @@
         "rating": "4.4"
       },
       {
+        "id": "mechanic-speedpneus",
+        "name": "Speed Pneus",
+        "category": "Website",
+        "image": "/portfolio/mechanic-speedpneus.webp",
+        "url": "https://demo-mechanic-speedpneus.vercel.app",
+        "description": "Pneus novos e semi-novos, alinhamento de direção e reparação de pneus e jantes em Beja.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Pneus",
+        "location": "Beja",
+        "reviewCount": "103+",
+        "rating": "4.7"
+      },
+      {
         "id": "tutoring-hsa",
         "name": "HSA - High School Academy",
         "category": "Website",
@@ -10151,7 +10169,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "570 projetos em 67 setores",
+    "projectCount": "571 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

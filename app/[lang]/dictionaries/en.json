@@ -7437,6 +7437,24 @@
         "rating": "4.4"
       },
       {
+        "id": "mechanic-speedpneus",
+        "name": "Speed Pneus",
+        "category": "Website",
+        "image": "/portfolio/mechanic-speedpneus.webp",
+        "url": "https://demo-mechanic-speedpneus.vercel.app",
+        "description": "New and part-worn tyres, wheel alignment, tyre and rim repair in Beja, Portugal.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Tire Shop",
+        "location": "Beja",
+        "reviewCount": "103+",
+        "rating": "4.7"
+      },
+      {
         "id": "tutoring-hsa",
         "name": "HSA - High School Academy",
         "category": "Website",
@@ -10146,7 +10164,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "570 projects across 67 industries",
+    "projectCount": "571 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
