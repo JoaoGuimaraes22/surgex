@@ -1760,6 +1760,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-slimdreams",
+        "name": "Slim Dreams",
+        "category": "Website",
+        "image": "/portfolio/estetica-slimdreams.webp",
+        "url": "https://demo-estetica-slimdreams.vercel.app",
+        "description": "Body treatments, massage, facials and diode laser in Odivelas, with an assessment first.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Odivelas",
+        "reviewCount": "33+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-sofiapiairo",
         "name": "Sofia Piairo Centro de Estética Avançada",
         "category": "Website",
@@ -9991,7 +10009,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "561 projects across 67 industries",
+    "projectCount": "562 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
