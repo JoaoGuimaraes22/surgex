@@ -3267,6 +3267,24 @@
         "rating": "5"
       },
       {
+        "id": "movers-sergiobraga",
+        "name": "Transportes, Mudanças, Fretes, Translados",
+        "category": "Website",
+        "image": "/portfolio/movers-sergiobraga.webp",
+        "url": "https://demo-movers-sergiobraga.vercel.app",
+        "description": "Mudanças, fretes e transporte de móveis em Braga com o Sérgio.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mudanças & Montagens",
+        "location": "Braga",
+        "reviewCount": "18+",
+        "rating": "5"
+      },
+      {
         "id": "movers-exodo",
         "name": "Êxodo Mudanças e Transportes",
         "category": "Website",
@@ -10259,7 +10277,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "576 projetos em 67 setores",
+    "projectCount": "577 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
