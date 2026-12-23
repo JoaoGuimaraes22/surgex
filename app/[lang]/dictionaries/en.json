@@ -8885,6 +8885,24 @@
         "rating": "4.7"
       },
       {
+        "id": "vet-planivet",
+        "name": "Planivet - Clínica Veterinária Dr. Bruno Costa",
+        "category": "Website",
+        "image": "/portfolio/vet-planivet.webp",
+        "url": "https://demo-vet-planivet.vercel.app",
+        "description": "Veterinary clinic in Beja with Dr. Bruno Costa: consultations, tests, surgery, visiting specialists and home visits.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Beja",
+        "reviewCount": "15+",
+        "rating": "5"
+      },
+      {
         "id": "vet-bicharada",
         "name": "República da Bicharada",
         "category": "Website",
@@ -9713,7 +9731,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "546 projects across 65 industries",
+    "projectCount": "547 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
