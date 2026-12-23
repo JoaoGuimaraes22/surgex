@@ -5337,6 +5337,24 @@
         "client": true
       },
       {
+        "id": "movers-g4",
+        "name": "G4 Transportes e Mudanças",
+        "category": "Website",
+        "image": "/portfolio/movers-g4.webp",
+        "url": "https://demo-movers-g4.vercel.app",
+        "description": "House and office moves from Odivelas, across Lisbon.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Moving & Assembly",
+        "location": "Odivelas",
+        "reviewCount": "282+",
+        "rating": "5"
+      },
+      {
         "id": "movers-jms",
         "name": "JMS Transportes e Mudanças",
         "category": "Website",
@@ -9443,7 +9461,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "531 projects across 65 industries",
+    "projectCount": "532 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

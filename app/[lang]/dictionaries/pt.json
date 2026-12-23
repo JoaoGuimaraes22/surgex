@@ -2907,6 +2907,24 @@
         "client": true
       },
       {
+        "id": "movers-g4",
+        "name": "G4 Transportes e Mudanças",
+        "category": "Website",
+        "image": "/portfolio/movers-g4.webp",
+        "url": "https://demo-movers-g4.vercel.app",
+        "description": "Mudanças de casa e escritório a partir de Odivelas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mudanças & Montagens",
+        "location": "Odivelas",
+        "reviewCount": "282+",
+        "rating": "5"
+      },
+      {
         "id": "movers-jms",
         "name": "JMS Transportes e Mudanças",
         "category": "Website",
@@ -9443,7 +9461,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "531 projetos em 65 setores",
+    "projectCount": "532 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
