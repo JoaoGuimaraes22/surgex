@@ -4690,6 +4690,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-fixaway",
+        "name": "Manuel Arraia Automóveis Fixaway",
+        "category": "Website",
+        "image": "/portfolio/mechanic-fixaway.webp",
+        "url": "https://demo-mechanic-fixaway.vercel.app",
+        "description": "Multi-brand workshop in Portimão: servicing, diagnostics, brakes, clutch, keys and a ramp for motorhomes.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Portimão",
+        "reviewCount": "120+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-dobairro",
         "name": "Mecânico do Bairro",
         "category": "Website",
@@ -9227,7 +9245,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "519 projects across 65 industries",
+    "projectCount": "520 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

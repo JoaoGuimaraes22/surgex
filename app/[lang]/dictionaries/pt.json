@@ -2296,6 +2296,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-fixaway",
+        "name": "Manuel Arraia Automóveis Fixaway",
+        "category": "Website",
+        "image": "/portfolio/mechanic-fixaway.webp",
+        "url": "https://demo-mechanic-fixaway.vercel.app",
+        "description": "Oficina multimarca em Portimão: revisões, diagnóstico, travões, embraiagem, chaves e uma rampa para autocaravanas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica Automóvel",
+        "location": "Portimão",
+        "reviewCount": "120+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-dobairro",
         "name": "Mecânico do Bairro",
         "category": "Website",
@@ -9227,7 +9245,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "519 projetos em 65 setores",
+    "projectCount": "520 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
