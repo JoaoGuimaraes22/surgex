@@ -1562,6 +1562,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-monicaviegas",
+        "name": "Mónica Viegas Centro de Estética",
+        "category": "Website",
+        "image": "/portfolio/estetica-monicaviegas.webp",
+        "url": "https://demo-estetica-monicaviegas.vercel.app",
+        "description": "Beauty centre in Amora, Seixal: nails, pedicure, laser, facials, massage, head spa and training.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Seixal",
+        "reviewCount": "72+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-nubia",
         "name": "Núbia Centro de Estética",
         "category": "Website",
@@ -9677,7 +9695,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "544 projects across 65 industries",
+    "projectCount": "545 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
