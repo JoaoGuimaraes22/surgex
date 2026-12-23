@@ -1540,6 +1540,24 @@
         "rating": "4.3"
       },
       {
+        "id": "mechanic-activa",
+        "name": "Activa Mecânica",
+        "category": "Website",
+        "image": "/portfolio/mechanic-activa.webp",
+        "url": "https://demo-mechanic-activa.vercel.app",
+        "description": "Oficina em Évora: check-up, revisões, travões, embraiagem, distribuição e diagnóstico.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Oficina Mecânica",
+        "location": "Évora",
+        "reviewCount": "45+",
+        "rating": "5"
+      },
+      {
         "id": "mechanic-adelinolopes",
         "name": "Adelino Lopes",
         "category": "Website",
@@ -9641,7 +9659,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "542 projetos em 65 setores",
+    "projectCount": "543 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

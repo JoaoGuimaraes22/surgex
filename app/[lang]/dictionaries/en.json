@@ -4078,6 +4078,24 @@
         "rating": "4.3"
       },
       {
+        "id": "mechanic-activa",
+        "name": "Activa Mecânica",
+        "category": "Website",
+        "image": "/portfolio/mechanic-activa.webp",
+        "url": "https://demo-mechanic-activa.vercel.app",
+        "description": "Car workshop in Évora: check-ups, servicing, brakes, clutch, timing and diagnostics.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Évora",
+        "reviewCount": "45+",
+        "rating": "5"
+      },
+      {
         "id": "mechanic-adelinolopes",
         "name": "Adelino Lopes",
         "category": "Website",
@@ -9641,7 +9659,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "542 projects across 65 industries",
+    "projectCount": "543 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
