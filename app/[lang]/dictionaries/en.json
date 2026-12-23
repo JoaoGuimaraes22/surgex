@@ -2115,6 +2115,24 @@
         "rating": "4.9"
       },
       {
+        "id": "detailing-stylishone",
+        "name": "The Stylish One",
+        "category": "Website",
+        "image": "/portfolio/detailing-stylishone.webp",
+        "url": "https://demo-detailing-stylishone.vercel.app",
+        "description": "Hand wash, interior cleaning, polishing and ceramic coating in Vila Nova de Gaia, since 2010.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Auto Detailing",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "83+",
+        "rating": "4.7"
+      },
+      {
         "id": "formacao-esteticamais",
         "name": "Estética+ Centro de Formação",
         "category": "Website",
@@ -10092,7 +10110,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "567 projects across 67 industries",
+    "projectCount": "568 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
