@@ -6689,6 +6689,24 @@
         "rating": "5"
       },
       {
+        "id": "vet-pombovet",
+        "name": "Pombo Vet",
+        "category": "Website",
+        "image": "/portfolio/vet-pombovet.webp",
+        "url": "https://demo-vet-pombovet.vercel.app",
+        "description": "Consultório veterinário em Vilar de Andorinho, Gaia: columbofilia, cães e gatos, com o Dr. Luís Pereira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "33+",
+        "rating": "4.6"
+      },
+      {
         "id": "vet-bicharada",
         "name": "República da Bicharada",
         "category": "Website",
@@ -10313,7 +10331,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "579 projetos em 67 setores",
+    "projectCount": "580 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

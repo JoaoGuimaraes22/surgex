@@ -9436,6 +9436,24 @@
         "rating": "5"
       },
       {
+        "id": "vet-pombovet",
+        "name": "Pombo Vet",
+        "category": "Website",
+        "image": "/portfolio/vet-pombovet.webp",
+        "url": "https://demo-vet-pombovet.vercel.app",
+        "description": "Vet practice in Vilar de Andorinho, Gaia: racing pigeons, dogs and cats, with Dr. Luís Pereira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "33+",
+        "rating": "4.6"
+      },
+      {
         "id": "vet-bicharada",
         "name": "República da Bicharada",
         "category": "Website",
@@ -10308,7 +10326,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "579 projects across 67 industries",
+    "projectCount": "580 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
