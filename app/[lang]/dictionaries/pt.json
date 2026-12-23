@@ -4096,6 +4096,24 @@
         "rating": "4.2"
       },
       {
+        "id": "ropeaccess-liebelt",
+        "name": "Liebelt Serviços Verticais",
+        "category": "Website",
+        "image": "/portfolio/ropeaccess-liebelt.webp",
+        "url": "https://demo-ropeaccess-liebelt.vercel.app",
+        "description": "Telhados, impermeabilização, pintura e vidros em altura, com corda ou plataforma.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Trabalhos Verticais",
+        "location": "Seixal",
+        "reviewCount": "50+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-andreiafonseca",
         "name": "Andreia Fonseca",
         "category": "Website",
@@ -9866,6 +9884,10 @@
         "label": "Arranjos e Reparações"
       },
       {
+        "id": "rope-access",
+        "label": "Trabalhos Verticais"
+      },
+      {
         "id": "second-hand-furniture",
         "label": "Móveis Usados"
       },
@@ -9915,7 +9937,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "557 projetos em 66 setores",
+    "projectCount": "558 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
