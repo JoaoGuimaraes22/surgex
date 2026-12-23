@@ -3376,6 +3376,24 @@
         "rating": "4.9"
       },
       {
+        "id": "language-mariafox",
+        "name": "Maria Fox Professora de Inglês",
+        "category": "Website",
+        "image": "/portfolio/language-mariafox.webp",
+        "url": "https://demo-language-mariafox.vercel.app",
+        "description": "Private English lessons with Maria Fox in Portimão or online: conversation, grammar, writing and test preparation, from basic to advanced.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Language School",
+        "location": "Portimão",
+        "reviewCount": "18+",
+        "rating": "5"
+      },
+      {
         "id": "language-professordio",
         "name": "Professor Dio",
         "category": "Website",
@@ -9731,7 +9749,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "547 projects across 65 industries",
+    "projectCount": "548 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
