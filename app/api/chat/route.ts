@@ -33,7 +33,7 @@ Services (five pillars):
 - Campaigns & Outreach: prospecting (email/WhatsApp to potential customers), newsletters and reactivation campaigns, Google/Meta ads when they make sense (ad spend is the client's own budget)
 
 Pricing (public, final — VAT not applicable):
-- Setup: 250–500€ one-time depending on the size of the business (agreed before work starts; 500€ is the top), billed in month 4 (after three months of seeing the site work) — website in 48h + listings on Google Maps, Apple Maps, TripAdvisor, Bing + domain and email setup + first SEO pass
+- Setup: 150€ one-time, the same for every business, billed in month 4 (after three months of seeing the site work) — website in 48h + listings on Google Maps, Apple Maps, TripAdvisor, Bing + domain and email setup + first SEO pass
 - Presença / Presence: 35€/month — hosting, security and updates, listings kept up to date, small content changes, support
 - Crescimento / Growth (recommended): 65€/month — Presence + ongoing local SEO and GEO + AI chatbot + WhatsApp + automatic review requests + follow-ups
 - Completo / Complete: 100€/month — Growth + social media (calendar, AI posts and images, automatic publishing) + campaigns/prospecting/newsletters + monthly results report
