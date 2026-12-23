@@ -1108,6 +1108,24 @@
         "rating": "5"
       },
       {
+        "id": "coach-helenacosta",
+        "name": "Psychic Helena Rodrigues Costa",
+        "category": "Website",
+        "image": "/portfolio/coach-helenacosta.webp",
+        "url": "https://demo-coach-helenacosta.vercel.app",
+        "description": "Tarot, oráculos, mapa natal e coaching holístico com Helena Rodrigues Costa, na sua loja em Viana do Castelo ou online.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Coaching de Vida",
+        "location": "Viana do Castelo",
+        "reviewCount": "80+",
+        "rating": "5"
+      },
+      {
         "id": "coach-rafaelamoraes",
         "name": "Rafaela Moraes",
         "category": "Website",
@@ -9973,7 +9991,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "560 projetos em 67 setores",
+    "projectCount": "561 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
