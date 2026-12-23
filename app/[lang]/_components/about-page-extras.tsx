@@ -136,7 +136,14 @@ export default function AboutPageExtras({
               </div>
               <div>
                 <dt className="text-muted">{dict.location.phoneLabel}</dt>
-                <dd className="mt-1 text-foreground">{dict.location.phone}</dd>
+                <dd className="mt-1 text-foreground">
+                  <a
+                    href={`tel:${dict.location.phone.replace(/\s/g, "")}`}
+                    className="hover:underline"
+                  >
+                    {dict.location.phone}
+                  </a>
+                </dd>
               </div>
             </dl>
           </div>
