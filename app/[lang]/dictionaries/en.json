@@ -5930,6 +5930,24 @@
         "rating": "5"
       },
       {
+        "id": "physio-fisidermus",
+        "name": "FisiDermus",
+        "category": "Website",
+        "image": "/portfolio/physio-fisidermus.webp",
+        "url": "https://demo-physio-fisidermus.vercel.app",
+        "description": "Physiotherapy, clinical Pilates, lymphatic drainage and skin care in Braga, with physiotherapists Lúcia Gomes and Andreia Pereira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Physiotherapy",
+        "location": "Braga",
+        "reviewCount": "30+",
+        "rating": "5"
+      },
+      {
         "id": "physio-fisioandcare",
         "name": "Fisio&Care",
         "category": "Website",
@@ -9587,7 +9605,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "539 projects across 65 industries",
+    "projectCount": "540 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

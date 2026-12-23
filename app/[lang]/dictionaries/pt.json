@@ -3392,6 +3392,24 @@
         "rating": "5"
       },
       {
+        "id": "physio-fisidermus",
+        "name": "FisiDermus",
+        "category": "Website",
+        "image": "/portfolio/physio-fisidermus.webp",
+        "url": "https://demo-physio-fisidermus.vercel.app",
+        "description": "Fisioterapia, pilates clínico, drenagem linfática e cuidados de pele em Braga, com as fisioterapeutas Lúcia Gomes e Andreia Pereira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Fisioterapia",
+        "location": "Braga",
+        "reviewCount": "30+",
+        "rating": "5"
+      },
+      {
         "id": "physio-fisioandcare",
         "name": "Fisio&Care",
         "category": "Website",
@@ -9587,7 +9605,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "539 projetos em 65 setores",
+    "projectCount": "540 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
