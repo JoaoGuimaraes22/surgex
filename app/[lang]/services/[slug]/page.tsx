@@ -11,6 +11,7 @@ import Footer from "../../_components/footer";
 import ChatWidget from "../../_components/chat-widget";
 import WhatsappButton from "../../_components/whatsapp-button";
 import ServiceLanding from "../../_components/service-landing";
+import ClientCases from "../../_components/client-cases";
 import JsonLd from "../../_components/json-ld";
 import { SITE_URL, buildBreadcrumb, breadcrumbLabel } from "../../_lib/seo";
 
@@ -133,7 +134,9 @@ export default async function ServiceDetailPage({
         <JsonLd data={jsonLd} />
         {faqJsonLd && <JsonLd data={faqJsonLd} />}
         <JsonLd data={breadcrumbJsonLd} />
-        <ServiceLanding service={service} lang={lang} />
+        <ServiceLanding service={service} lang={lang}>
+          {slug === "online-presence" && <ClientCases dict={dict.cases} projects={dict.portfolio.projects} />}
+        </ServiceLanding>
       </main>
       <Footer dict={dict.footer} />
       <ChatWidget dict={dict.chat} lang={lang} />

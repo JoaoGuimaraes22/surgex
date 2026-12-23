@@ -366,7 +366,10 @@ function CtaSection({
 export default function ServiceLanding({
   service,
   lang,
+  children,
 }: {
+  /** Proof, when the service has it: after what is included. */
+  children?: React.ReactNode;
   service: {
     tag: string;
     title: string;
@@ -415,6 +418,7 @@ export default function ServiceLanding({
     <>
       <HeroSection tag={service.tag} hero={service.hero} />
       <DescriptionSection data={service.description} />
+      {children}
       <UseCasesSection data={service.useCases} />
       <ProcessSection data={service.process} />
       <BenefitsSection data={service.benefits} />

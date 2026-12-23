@@ -1,6 +1,7 @@
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import Link from "next/link";
+import Author from "./author";
 import type { JSX } from "react";
 
 type Comp<T extends keyof JSX.IntrinsicElements> = (
@@ -82,6 +83,7 @@ export default function BlogArticle({
     title: string;
     description: string;
     date: string;
+    updated?: string;
     category: string;
     readingTime: number;
     content: string;
@@ -94,24 +96,22 @@ export default function BlogArticle({
     category: string;
     minuteRead: string;
     quickAnswerLabel: string;
+    updatedOn: string;
+    author: { name: string; role: string; bio: string; more: string };
   };
   lang: string;
 }) {
-  const formattedDate = new Intl.DateTimeFormat(
-    lang === "pt" ? "pt-PT" : "en-GB",
-    {
-      year: "numeric",
-      month: "long",
-      day: "numeric",
-    }
-  ).format(new Date(post.date));
+  const day = (d: string) =>
+    new Intl.DateTimeFormat(lang === "pt" ? "pt-PT" : "en-GB", { year: "numeric", month: "long", day: "numeric" }).format(new Date(d));
 
   return (
     <article className="relative z-[5] overflow-hidden px-6 pt-32 pb-24">
       <div className="mx-auto max-w-prose">
         {/* Meta labels */}
         <div className="mb-6 flex flex-wrap items-center gap-4 font-mono text-[9px] uppercase tracking-[2px] text-muted">
-          <time dateTime={post.date}>{formattedDate}</time>
+          <time dateTime={post.updated ?? post.date}>
+            {post.updated ? `${dict.updatedOn} ${day(post.updated)}` : day(post.date)}
+          </time>
           <span>·</span>
           <span>{post.category}</span>
           <span>·</span>
@@ -133,6 +133,8 @@ export default function BlogArticle({
           {post.description}
         </p>
 
+        <Author name={dict.author.name} role={dict.author.role} lang={lang} />
+
         {/* Divider */}
         <div className="my-8 h-px w-16 bg-muted" />
 
@@ -149,6 +151,8 @@ export default function BlogArticle({
 
         {/* MDX Content */}
         <MDXRemote source={post.content} components={mdxComponents} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
+
+        <Author {...dict.author} lang={lang} />
 
         {/* Back to Blog CTA */}
         <div className="mt-16">

@@ -8,18 +8,18 @@ import ChatWidget from "../_components/chat-widget";
 import WhatsappButton from "../_components/whatsapp-button";
 import About from "../_components/about";
 import AboutPageExtras from "../_components/about-page-extras";
+import ClientCases from "../_components/client-cases";
 import JsonLd from "../_components/json-ld";
 import {
   SITE_URL,
   bcp47Locale,
   ogLocale,
   schemaIds,
+  founderNode,
   buildBreadcrumb,
   breadcrumbLabel,
 } from "../_lib/seo";
 
-const FOUNDER_LINKEDIN =
-  "https://www.linkedin.com/in/jo%C3%A3o-sebasti%C3%A3o-guimar%C3%A3es-4abaa7197/";
 const FOUNDING_DATE = "2026";
 
 export async function generateMetadata({
@@ -120,10 +120,7 @@ export default async function AboutPage({
         sameAs: dict.metadata.sameAs,
       },
       {
-        "@type": "Person",
-        "@id": ids.founder,
-        name: dict.about.founder.name,
-        jobTitle: dict.about.founder.role,
+        ...founderNode(lang, dict.about.founder),
         description: dict.about.founder.description,
         worksFor: { "@id": ids.business },
         knowsAbout: [
@@ -135,7 +132,6 @@ export default async function AboutPage({
           "Answer Engine Optimization",
         ],
         nationality: "Portuguese",
-        sameAs: [FOUNDER_LINKEDIN],
       },
       breadcrumb,
     ],
@@ -147,8 +143,10 @@ export default async function AboutPage({
       <Navbar dict={dict.navbar} lang={lang} alternates={localeAlternates} />
       <main>
         <JsonLd data={jsonLd} />
-        <AboutPageExtras dict={dict.aboutPage} />
-        <About dict={dict.about} />
+        <AboutPageExtras dict={dict.aboutPage}>
+          <About dict={dict.about} />
+          <ClientCases dict={dict.cases} projects={dict.portfolio.projects} />
+        </AboutPageExtras>
       </main>
       <Footer dict={dict.footer} />
       <ChatWidget dict={dict.chat} lang={lang} />

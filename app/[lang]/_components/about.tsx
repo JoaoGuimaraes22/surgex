@@ -2,6 +2,7 @@
 
 import { motion, useInView } from "motion/react";
 import { useRef } from "react";
+import { FounderPhoto } from "./author";
 
 export default function About({
   dict,
@@ -61,6 +62,10 @@ export default function About({
             </span>
           </div>
 
+          <div className="mt-8">
+            <FounderPhoto size={128} name={dict.founder.name} />
+          </div>
+
           <h3 className="mt-6 text-2xl font-light tracking-[-0.5px] md:text-3xl">
             {dict.founder.name}
           </h3>
@@ -71,7 +76,7 @@ export default function About({
 
           <div className="my-5 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-muted md:group-hover:w-full md:group-hover:bg-foreground" />
 
-          <p className="text-sm leading-relaxed text-muted">
+          <p className="text-base leading-relaxed text-foreground/70">
             {dict.founder.description}
           </p>
 

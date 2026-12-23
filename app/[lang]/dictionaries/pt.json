@@ -10140,8 +10140,8 @@
     "headline": "Quem Somos.",
     "founder": {
       "name": "Sebastião Guimarães",
-      "role": "Fundador & Engenheiro de IA",
-      "description": "Engenheiro tornado fundador de agência. Construo todo o motor de marketing pessoalmente — o website, as listagens, o atendimento, o conteúdo. Quando trabalha com a SurgeX, trabalha diretamente comigo. Sem intermediários, sem falhas de comunicação.",
+      "role": "Fundador da SurgeX",
+      "description": "Sou engenheiro e faço sites para pequenos negócios. Trato do site, do perfil no Google e das alterações que me pedir. Quando escreve para a SurgeX, sou eu que respondo.",
       "status": "ACTIVE"
     },
     "network": {
@@ -10167,7 +10167,7 @@
     "hero": {
       "label": "SOBRE",
       "headline": "Sobre a SurgeX.",
-      "subheadline": "Uma agência de marketing digital em Lisboa, fundada e dirigida por Sebastião Guimarães. Pomos negócios locais online e trazemos-lhes clientes — website, Google Maps, SEO, atendimento automático, redes sociais e campanhas — tudo feito com IA, por isso custa uma fração do habitual."
+      "subheadline": "Somos uma agência pequena, fundada por Sebastião Guimarães. Fazemos sites para negócios de todo o país e tratamos do que vem a seguir: Google, atendimento, redes sociais e campanhas."
     },
     "whatWeDo": {
       "label": "O QUE FAZEMOS",
@@ -10217,7 +10217,7 @@
     },
     "connect": {
       "label": "CONECTAR",
-      "headline": "Perfis verificados.",
+      "headline": "Onde nos encontrar.",
       "description": "A mesma SurgeX em todo o lado. Estes são os canais oficiais — o resto não somos nós.",
       "links": [
         {
@@ -10327,20 +10327,20 @@
     "headline": "Em Números.",
     "items": [
       {
-        "value": "140+",
-        "label": "Projetos Entregues"
+        "value": "4",
+        "label": "Sites de clientes online"
       },
       {
         "value": "48h",
-        "label": "Entrega Média"
+        "label": "Para ter o site pronto"
       },
       {
-        "value": "40+",
-        "label": "Nichos Cobertos"
+        "value": "35 €",
+        "label": "Por mês"
       },
       {
-        "value": "35€",
-        "label": "Por Mês, Desde"
+        "value": "0",
+        "label": "Meses de fidelização"
       }
     ]
   },
@@ -10466,6 +10466,34 @@
       "Quanto custa?",
       "Como apareço no Google Maps?",
       "Quero começar"
+    ]
+  },
+  "cases": {
+    "label": "CLIENTES",
+    "headline": "Sites que fizemos e estão online.",
+    "description": "São negócios reais, com o site no domínio deles. Pode abrir cada um e ver.",
+    "visit": "Ver",
+    "items": [
+      {
+        "id": "music-lamire",
+        "name": "Atelier Lá Mi Ré",
+        "description": "Escola de música em Agualva-Cacém. O site mostra as aulas com os preços, para todas as idades, e responde ao que os alunos mais perguntam. Em português e inglês, online desde outubro de 2026."
+      },
+      {
+        "id": "music-meyou",
+        "name": "Me & You",
+        "description": "Casal de músicos que toca em casamentos, em Lisboa e arredores. O site tem os momentos do dia, os preços de partida e uma página só para a música na igreja. Online desde outubro de 2026."
+      },
+      {
+        "id": "vet-bloomvet",
+        "name": "Bloom Vet",
+        "description": "Consultório veterinário em Telheiras, Lisboa, para cães e gatos. O site mostra os serviços, a morada e como marcar, em português e inglês. Online desde dezembro de 2026."
+      },
+      {
+        "id": "rita-blog",
+        "name": "Cartas de Mim para Ti",
+        "description": "Blog sobre maternidade. O site tem um editor próprio, para a autora escrever e publicar sem depender de nós. Online desde julho de 2026."
+      }
     ]
   }
 }

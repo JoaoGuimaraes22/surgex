@@ -13,5 +13,7 @@
   "minuteRead": "min read",
   "quickAnswerLabel": "QUICK ANSWER",
   "allPosts": "All Posts",
-  "noPosts": "No posts yet. Check back soon."
+  "noPosts": "No posts yet. Check back soon.",
+  "updatedOn": "Updated",
+  "aboutAuthor": "More about the author"
 }
