@@ -1162,6 +1162,24 @@
         "rating": "3.7"
       },
       {
+        "id": "chaves-riotinto",
+        "name": "Chaves Rio Tinto",
+        "category": "Website",
+        "image": "/portfolio/chaves-riotinto.webp",
+        "url": "https://demo-chaves-riotinto.vercel.app",
+        "description": "Loja de chaves e fechaduras em Rio Tinto, Gondomar.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Chaves e Fechaduras",
+        "location": "Gondomar",
+        "reviewCount": "16+",
+        "rating": "4.8"
+      },
+      {
         "id": "chaves-misterchaves",
         "name": "Mister Chaves",
         "category": "Website",
@@ -9335,7 +9353,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "525 projetos em 65 setores",
+    "projectCount": "526 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

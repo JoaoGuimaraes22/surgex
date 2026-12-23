@@ -3574,6 +3574,24 @@
         "rating": "3.7"
       },
       {
+        "id": "chaves-riotinto",
+        "name": "Chaves Rio Tinto",
+        "category": "Website",
+        "image": "/portfolio/chaves-riotinto.webp",
+        "url": "https://demo-chaves-riotinto.vercel.app",
+        "description": "Key and lock shop in Rio Tinto, Gondomar.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Locksmith",
+        "location": "Gondomar",
+        "reviewCount": "16+",
+        "rating": "4.8"
+      },
+      {
         "id": "chaves-misterchaves",
         "name": "Mister Chaves",
         "category": "Website",
@@ -9335,7 +9353,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "525 projects across 65 industries",
+    "projectCount": "526 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
