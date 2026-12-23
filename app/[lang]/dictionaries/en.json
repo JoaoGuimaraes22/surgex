@@ -7246,6 +7246,24 @@
         "rating": "4.9"
       },
       {
+        "id": "vet-acveterinaria",
+        "name": "AC.Veterinária",
+        "category": "Website",
+        "image": "/portfolio/vet-acveterinaria.webp",
+        "url": "https://demo-vet-acveterinaria.vercel.app",
+        "description": "Vet clinic on Avenida das Cantarias, Bragança: consultations, vaccines, surgery, lab tests, baths and grooming.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Bragança",
+        "reviewCount": "38+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-anaeosbichos",
         "name": "Ana e os Bichos",
         "category": "Website",
@@ -9825,7 +9843,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "552 projects across 66 industries",
+    "projectCount": "553 projects across 66 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
