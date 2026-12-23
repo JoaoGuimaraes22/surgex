@@ -6022,6 +6022,24 @@
         "rating": "4.7"
       },
       {
+        "id": "vet-cvet",
+        "name": "CVET - Centro Veterinário da Guarda",
+        "category": "Website",
+        "image": "/portfolio/vet-cvet.webp",
+        "url": "https://demo-vet-cvet.vercel.app",
+        "description": "Consultório veterinário na Guarda: consultas, vacinação, desparasitação e identificação animal.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Guarda",
+        "reviewCount": "16+",
+        "rating": "4.3"
+      },
+      {
         "id": "vet-cvls",
         "name": "CVLS",
         "category": "Website",
@@ -9605,7 +9623,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "540 projetos em 65 setores",
+    "projectCount": "541 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
