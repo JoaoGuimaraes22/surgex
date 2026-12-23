@@ -8723,6 +8723,24 @@
         "rating": "4.3"
       },
       {
+        "id": "vet-transmonvete",
+        "name": "Transmonvete",
+        "category": "Website",
+        "image": "/portfolio/vet-transmonvete.webp",
+        "url": "https://demo-vet-transmonvete.vercel.app",
+        "description": "Veterinary clinic in Vila Real for dogs and cats, with Dra. Carla.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Vila Real",
+        "reviewCount": "96+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-vetconde",
         "name": "Vetconde - Clínica Veterinária",
         "category": "Website",
@@ -9497,7 +9515,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "534 projects across 65 industries",
+    "projectCount": "535 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
