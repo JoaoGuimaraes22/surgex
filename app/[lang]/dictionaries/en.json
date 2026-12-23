@@ -5050,6 +5050,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-bentomartins",
+        "name": "Martins Oficina Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-bentomartins.webp",
+        "url": "https://demo-mechanic-bentomartins.vercel.app",
+        "description": "Mechanics, diagnostics, panel beating and paint in one garage in Castelo Branco.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Castelo Branco",
+        "reviewCount": "55+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-dobairro",
         "name": "Mecânico do Bairro",
         "category": "Website",
@@ -9861,7 +9879,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "554 projects across 66 industries",
+    "projectCount": "555 projects across 66 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

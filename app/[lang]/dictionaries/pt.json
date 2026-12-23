@@ -2440,6 +2440,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-bentomartins",
+        "name": "Martins Oficina Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-bentomartins.webp",
+        "url": "https://demo-mechanic-bentomartins.vercel.app",
+        "description": "Mecânica, diagnóstico, bate-chapas e pintura na mesma oficina, em Castelo Branco.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Oficina",
+        "location": "Castelo Branco",
+        "reviewCount": "55+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-dobairro",
         "name": "Mecânico do Bairro",
         "category": "Website",
@@ -9861,7 +9879,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "554 projetos em 66 setores",
+    "projectCount": "555 projetos em 66 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
