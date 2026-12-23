@@ -2584,6 +2584,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-zemau",
+        "name": "Oficina Zé Mau",
+        "category": "Website",
+        "image": "/portfolio/mechanic-zemau.webp",
+        "url": "https://demo-mechanic-zemau.vercel.app",
+        "description": "Mecânica, bate-chapa, pintura e reboques na N377, em Caixas, Sesimbra, desde 1976.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Oficina Mecânica",
+        "location": "Sesimbra",
+        "reviewCount": "31+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-quimenauto",
         "name": "Quimenauto",
         "category": "Website",
@@ -9749,7 +9767,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "548 projetos em 65 setores",
+    "projectCount": "549 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

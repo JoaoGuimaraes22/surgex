@@ -5140,6 +5140,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-zemau",
+        "name": "Oficina Zé Mau",
+        "category": "Website",
+        "image": "/portfolio/mechanic-zemau.webp",
+        "url": "https://demo-mechanic-zemau.vercel.app",
+        "description": "Car repairs, bodywork, paint and towing on the N377 in Caixas, Sesimbra, since 1976.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Sesimbra",
+        "reviewCount": "31+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-quimenauto",
         "name": "Quimenauto",
         "category": "Website",
@@ -9749,7 +9767,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "548 projects across 65 industries",
+    "projectCount": "549 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
