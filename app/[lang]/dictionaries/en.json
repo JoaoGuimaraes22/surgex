@@ -3171,6 +3171,24 @@
         "location": "Loures"
       },
       {
+        "id": "avac-eliclima",
+        "name": "Eliclima",
+        "category": "Website",
+        "image": "/portfolio/avac-eliclima.webp",
+        "url": "https://demo-avac-eliclima.vercel.app",
+        "description": "Split air conditioning in Braga: installation, maintenance and full washes of the unit, inside and out.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "HVAC",
+        "location": "Braga",
+        "reviewCount": "32+",
+        "rating": "5"
+      },
+      {
         "id": "avac-frixira",
         "name": "Frixira",
         "category": "Website",
@@ -10164,7 +10182,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "571 projects across 67 industries",
+    "projectCount": "572 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
