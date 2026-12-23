@@ -1504,6 +1504,24 @@
         "rating": "4.2"
       },
       {
+        "id": "mechanic-abreuauto",
+        "name": "Abreu Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-abreuauto.webp",
+        "url": "https://demo-mechanic-abreuauto.vercel.app",
+        "description": "Oficina de eletricidade auto e mecânica em Santarém: avarias elétricas, revisões e ar condicionado para gás R134a e R1234yf.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Santarém",
+        "reviewCount": "63+",
+        "rating": "4.3"
+      },
+      {
         "id": "mechanic-adelinolopes",
         "name": "Adelino Lopes",
         "category": "Website",
@@ -9425,7 +9443,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "530 projetos em 65 setores",
+    "projectCount": "531 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

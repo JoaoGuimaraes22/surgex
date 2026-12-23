@@ -3934,6 +3934,24 @@
         "rating": "4.2"
       },
       {
+        "id": "mechanic-abreuauto",
+        "name": "Abreu Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-abreuauto.webp",
+        "url": "https://demo-mechanic-abreuauto.vercel.app",
+        "description": "Auto electrics and mechanics workshop in Santarém: electrical faults, servicing and air conditioning for R134a and R1234yf.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Santarém",
+        "reviewCount": "63+",
+        "rating": "4.3"
+      },
+      {
         "id": "mechanic-adelinolopes",
         "name": "Adelino Lopes",
         "category": "Website",
@@ -9425,7 +9443,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "530 projects across 65 industries",
+    "projectCount": "531 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
