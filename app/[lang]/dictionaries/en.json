@@ -752,6 +752,24 @@
         "rating": "4.7"
       },
       {
+        "id": "medspa-academymorena",
+        "name": "Clinic Academy Morena by Izabel Majeschi",
+        "category": "Website",
+        "image": "/portfolio/medspa-academymorena.webp",
+        "url": "https://demo-medspa-academymorena.vercel.app",
+        "description": "Permanent make-up, skin, hair, nails, laser and massage with Izabel Majeschi in Feijó, Almada.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Almada",
+        "reviewCount": "215+",
+        "rating": "4.8"
+      },
+      {
         "id": "estetica-dula",
         "name": "Clínica Dulá",
         "category": "Website",
@@ -9461,7 +9479,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "532 projects across 65 industries",
+    "projectCount": "533 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

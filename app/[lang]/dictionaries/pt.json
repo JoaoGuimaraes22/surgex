@@ -9085,6 +9085,24 @@
         "rating": "4.7"
       },
       {
+        "id": "medspa-academymorena",
+        "name": "Clinic Academy Morena by Izabel Majeschi",
+        "category": "Website",
+        "image": "/portfolio/medspa-academymorena.webp",
+        "url": "https://demo-medspa-academymorena.vercel.app",
+        "description": "Micropigmentação, pele, cabelo, unhas, laser e massagem com Izabel Majeschi, no Feijó, Almada.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Almada",
+        "reviewCount": "215+",
+        "rating": "4.8"
+      },
+      {
         "id": "contabilidade-joc",
         "name": "JOC Contabilidade",
         "category": "Website",
@@ -9461,7 +9479,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "532 projetos em 65 setores",
+    "projectCount": "533 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
