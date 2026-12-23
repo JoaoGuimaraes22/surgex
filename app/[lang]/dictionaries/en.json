@@ -3016,6 +3016,24 @@
         "rating": "5"
       },
       {
+        "id": "landscaping-emanuelramos",
+        "name": "Arborista Emanuel Ramos",
+        "category": "Website",
+        "image": "/portfolio/landscaping-emanuelramos.webp",
+        "url": "https://demo-landscaping-emanuelramos.vercel.app",
+        "description": "Tree pruning, dismantling and felling by rope and harness.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Landscaping",
+        "location": "Matosinhos",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "landscaping-caetano",
         "name": "Caetano abate e poda de árvores",
         "category": "Website",
@@ -9407,7 +9425,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "529 projects across 65 industries",
+    "projectCount": "530 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

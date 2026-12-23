@@ -586,6 +586,24 @@
         "rating": "5"
       },
       {
+        "id": "landscaping-emanuelramos",
+        "name": "Arborista Emanuel Ramos",
+        "category": "Website",
+        "image": "/portfolio/landscaping-emanuelramos.webp",
+        "url": "https://demo-landscaping-emanuelramos.vercel.app",
+        "description": "Poda, desmontagem e abate de árvores com técnica de escalada.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Abate e Poda de Árvores",
+        "location": "Matosinhos",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "landscaping-caetano",
         "name": "Caetano abate e poda de árvores",
         "category": "Website",
@@ -9407,7 +9425,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "529 projetos em 65 setores",
+    "projectCount": "530 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
