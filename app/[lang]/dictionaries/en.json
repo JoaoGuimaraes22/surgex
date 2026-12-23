@@ -3441,6 +3441,24 @@
         "rating": "3.6"
       },
       {
+        "id": "landscaping-potesgirassois",
+        "name": "Potes & Girassóis",
+        "category": "Website",
+        "image": "/portfolio/landscaping-potesgirassois.webp",
+        "url": "https://demo-landscaping-potesgirassois.vercel.app",
+        "description": "Garden centre in Fernão Ferro, Seixal: trees, plants, turf and pebbles to take home, or the whole garden built for you.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Landscaping",
+        "location": "Seixal",
+        "reviewCount": "164+",
+        "rating": "4.3"
+      },
+      {
         "id": "jardins-rtjardins",
         "name": "RT Jardins e Regas",
         "category": "Website",
@@ -10236,7 +10254,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "575 projects across 67 industries",
+    "projectCount": "576 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

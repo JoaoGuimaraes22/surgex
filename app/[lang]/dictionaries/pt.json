@@ -730,6 +730,24 @@
         "rating": "3.6"
       },
       {
+        "id": "landscaping-potesgirassois",
+        "name": "Potes & Girassóis",
+        "category": "Website",
+        "image": "/portfolio/landscaping-potesgirassois.webp",
+        "url": "https://demo-landscaping-potesgirassois.vercel.app",
+        "description": "Centro de jardinagem em Fernão Ferro, Seixal: árvores, plantas, relva e seixo para levar, ou o jardim feito por nós.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Jardinagem",
+        "location": "Seixal",
+        "reviewCount": "164+",
+        "rating": "4.3"
+      },
+      {
         "id": "jardins-rtjardins",
         "name": "RT Jardins e Regas",
         "category": "Website",
@@ -10241,7 +10259,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "575 projetos em 67 setores",
+    "projectCount": "576 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
