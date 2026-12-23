@@ -2656,6 +2656,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-polvora",
+        "name": "Pólvora Automotive Solutions",
+        "category": "Website",
+        "image": "/portfolio/mechanic-polvora.webp",
+        "url": "https://demo-mechanic-polvora.vercel.app",
+        "description": "Oficina multimarcas em Vila Real: diagnóstico eletrónico, mecânica e revisões com Nuno Pólvora, há mais de 30 anos no ofício.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânico",
+        "location": "Vila Real",
+        "reviewCount": "50+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-quimenauto",
         "name": "Quimenauto",
         "category": "Website",
@@ -9955,7 +9973,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "559 projetos em 67 setores",
+    "projectCount": "560 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

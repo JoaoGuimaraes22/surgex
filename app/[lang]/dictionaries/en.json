@@ -5266,6 +5266,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-polvora",
+        "name": "Pólvora Automotive Solutions",
+        "category": "Website",
+        "image": "/portfolio/mechanic-polvora.webp",
+        "url": "https://demo-mechanic-polvora.vercel.app",
+        "description": "Multi-brand car workshop in Vila Real: electronic diagnosis, mechanics and servicing with Nuno Pólvora, over 30 years in the trade.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Vila Real",
+        "reviewCount": "50+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-quimenauto",
         "name": "Quimenauto",
         "category": "Website",
@@ -9955,7 +9973,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "559 projects across 67 industries",
+    "projectCount": "560 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
