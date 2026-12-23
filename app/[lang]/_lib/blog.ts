@@ -5,7 +5,6 @@ import matter from "gray-matter";
 
 export type BlogPostMeta = {
   slug: string;
-  alternateSlug?: string;
   title: string;
   description: string;
   date: string;
@@ -36,7 +35,6 @@ export function getAllPosts(locale: string): BlogPostMeta[] {
       const { data } = matter(raw);
       return {
         slug: data.slug as string,
-        alternateSlug: data.alternateSlug as string | undefined,
         title: data.title as string,
         description: data.description as string,
         date: data.date as string,
@@ -65,7 +63,6 @@ export function getPostBySlug(
     if (data.slug === slug) {
       return {
         slug: data.slug as string,
-        alternateSlug: data.alternateSlug as string | undefined,
         title: data.title as string,
         description: data.description as string,
         date: data.date as string,
@@ -82,6 +79,7 @@ export function getPostBySlug(
   return null;
 }
 
-export function getAllSlugs(locale: string): string[] {
-  return getAllPosts(locale).map((p) => p.slug);
-}
+/** The blog is in Portuguese only (2026-12-23): `/en/blog` and its posts redirect in `next.config.ts`. */
+export const BLOG_LOCALE = "pt";
+/** Where the language switch leads from any blog page. */
+export const BLOG_ELSEWHERE = { en: "/en" };

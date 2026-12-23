@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { i18n } from "@/i18n-config";
-import { getAllPosts } from "./[lang]/_lib/blog";
+import { BLOG_LOCALE, getAllPosts } from "./[lang]/_lib/blog";
 import { SITE_URL } from "./[lang]/_lib/seo";
 
 // Project detail pages are noindex (thin demo pages), so they stay out.
@@ -24,36 +24,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  const blogListingPages = i18n.locales.map((lang) => ({
-    url: `${siteUrl}/${lang}/blog`,
-    changeFrequency: "weekly" as const,
-    priority: 0.8,
-    alternates: {
-      languages: Object.fromEntries(
-        i18n.locales.map((l) => [l, `${siteUrl}/${l}/blog`])
-      ),
-    },
-  }));
+  const blogListingPages = [{ url: `${siteUrl}/${BLOG_LOCALE}/blog`, changeFrequency: "weekly" as const, priority: 0.8 }];
 
-  // A post exists under its own locale only; the other locale's URL is its
-  // `alternateSlug` (listing every slug under both locales sent Google to 26 soft-404s).
-  const blogPostPages = i18n.locales.flatMap((lang) =>
-    getAllPosts(lang).map((post) => {
-      const other = i18n.locales.find((l) => l !== lang) ?? lang;
-      return {
-        url: `${siteUrl}/${lang}/blog/${post.slug}`,
-        lastModified: new Date(post.updated ?? post.date),
-        changeFrequency: "monthly" as const,
-        priority: 0.7,
-        alternates: {
-          languages: {
-            [lang]: `${siteUrl}/${lang}/blog/${post.slug}`,
-            [other]: `${siteUrl}/${other}/blog/${post.alternateSlug ?? post.slug}`,
-          },
-        },
-      };
-    })
-  );
+  const blogPostPages = getAllPosts(BLOG_LOCALE).map((post) => ({
+    url: `${siteUrl}/${BLOG_LOCALE}/blog/${post.slug}`,
+    lastModified: new Date(post.updated ?? post.date),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
 
   const serviceSlugs = ["online-presence", "get-found", "customer-care", "social-media", "campaigns"];
   const servicePages = serviceSlugs.flatMap((slug) =>

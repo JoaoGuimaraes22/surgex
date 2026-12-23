@@ -4,7 +4,7 @@ import {
   hasLocale,
   getBlogDictionary,
 } from "../../dictionaries";
-import { getPostBySlug, getAllPosts } from "../../_lib/blog";
+import { BLOG_ELSEWHERE, BLOG_LOCALE, getPostBySlug, getAllPosts } from "../../_lib/blog";
 import ThemeProvider from "../../_components/theme-provider";
 import Navbar from "../../_components/navbar";
 import BackgroundSphere from "../../_components/background-sphere";
@@ -26,17 +26,7 @@ const siteUrl = SITE_URL;
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  const locales = ["en", "pt"] as const;
-  const params: { lang: string; slug: string }[] = [];
-
-  for (const lang of locales) {
-    const posts = getAllPosts(lang);
-    for (const post of posts) {
-      params.push({ lang, slug: post.slug });
-    }
-  }
-
-  return params;
+  return getAllPosts(BLOG_LOCALE).map((post) => ({ lang: BLOG_LOCALE, slug: post.slug }));
 }
 
 export async function generateMetadata({
@@ -50,18 +40,11 @@ export async function generateMetadata({
   const post = getPostBySlug(lang, slug);
   if (!post) return {};
 
-  const otherLang = lang === "pt" ? "en" : "pt";
-  const altSlug = post.alternateSlug ?? slug;
-
   return {
     title: `${post.title} | SurgeX`,
     description: post.description,
     alternates: {
       canonical: `${siteUrl}/${lang}/blog/${slug}`,
-      languages: {
-        [lang]: `${siteUrl}/${lang}/blog/${slug}`,
-        [otherLang]: `${siteUrl}/${otherLang}/blog/${altSlug}`,
-      },
     },
     openGraph: {
       title: post.title,
@@ -141,16 +124,10 @@ export default async function BlogPostPage({
     { name: post.title, path: `/blog/${slug}` },
   ]);
 
-  const otherLang2 = lang === "pt" ? "en" : "pt";
-  const localeAlternates = {
-    [lang]: `/${lang}/blog/${post.slug}`,
-    [otherLang2]: `/${otherLang2}/blog/${post.alternateSlug ?? post.slug}`,
-  };
-
   return (
     <ThemeProvider>
       <BackgroundSphere />
-      <Navbar dict={dict.navbar} lang={lang} alternates={localeAlternates} />
+      <Navbar dict={dict.navbar} lang={lang} alternates={BLOG_ELSEWHERE} />
       <main>
         <JsonLd data={jsonLd} />
         <JsonLd data={breadcrumbJsonLd} />

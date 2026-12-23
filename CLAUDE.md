@@ -144,10 +144,9 @@ Only for **differentiating sections** (hero, unique niche sections). Skip for st
 
 ## Blog
 
-- MDX posts in `content/blog/{locale}/` with YAML frontmatter
+- Portuguese only (2026-12-23): MDX posts in `content/blog/pt/` with YAML frontmatter; `/en/blog` redirects
 - Rendered via `next-mdx-remote/rsc` (server component, no client boundary)
 - Frontmatter parsed by `gray-matter` in `_lib/blog.ts`
-- Each post needs `alternateSlug` in frontmatter pointing to the other locale's slug (for locale switcher)
 - Each post needs `quickAnswer` in frontmatter — 40–60 word direct answer to the post's main question. Renders as `.quick-answer` block above MDX body and is exposed via `Article.speakable` schema for AI extraction. Required for AEO.
 - H2 headings should be **questions**, not noun phrases ("How does X work?" not "How X Works") — AI engines prefer extracting from question-format sections
 - Blog UI strings in separate `blog-en.json`/`blog-pt.json` (not in main dicts)

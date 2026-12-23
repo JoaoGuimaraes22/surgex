@@ -79,11 +79,6 @@
         "href": "/en/about"
       },
       {
-        "id": "blog",
-        "label": "Blog",
-        "href": "/en/blog"
-      },
-      {
         "id": "contact",
         "label": "Contact"
       }
@@ -10385,10 +10380,6 @@
       {
         "label": "About",
         "href": "/en/about"
-      },
-      {
-        "label": "Blog",
-        "href": "/en/blog"
       },
       {
         "label": "Contact",

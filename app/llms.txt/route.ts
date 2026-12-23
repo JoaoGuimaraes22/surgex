@@ -1,5 +1,5 @@
 import { buildLlmsTxt, type Locale } from "../[lang]/_lib/llms";
-import { getAllPosts } from "../[lang]/_lib/blog";
+import { BLOG_LOCALE, getAllPosts } from "../[lang]/_lib/blog";
 import { getCitiesDictionary, getServicesDictionary } from "../[lang]/dictionaries";
 import { SITE_URL } from "../[lang]/_lib/seo";
 
@@ -25,8 +25,8 @@ async function extra(lang: Locale): Promise<string[]> {
   const cities = (await getCitiesDictionary(lang)).cities as Record<string, Row>;
   lines.push(`### ${lang === "pt" ? "Cidades" : "Cities"}`, "");
   for (const [slug, c] of Object.entries(cities)) lines.push(`- [${str(c.name)}](${SITE_URL}/${lang}/cities/${slug}): ${str(c.description)}`);
-  lines.push("", "### Blog", "");
-  for (const p of getAllPosts(lang)) lines.push(`- [${p.title}](${SITE_URL}/${lang}/blog/${p.slug}): ${p.description}`);
+  if (lang === BLOG_LOCALE) lines.push("", "### Blog", "");
+  if (lang === BLOG_LOCALE) for (const p of getAllPosts(lang)) lines.push(`- [${p.title}](${SITE_URL}/${lang}/blog/${p.slug}): ${p.description}`);
   lines.push("");
   return lines;
 }

@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { getDictionary, hasLocale, getBlogDictionary } from "../dictionaries";
-import { getAllPosts } from "../_lib/blog";
+import { BLOG_ELSEWHERE, getAllPosts } from "../_lib/blog";
 import ThemeProvider from "../_components/theme-provider";
 import Navbar from "../_components/navbar";
 import BackgroundSphere from "../_components/background-sphere";
@@ -27,10 +27,6 @@ export async function generateMetadata({
     description: blogDict.meta.description,
     alternates: {
       canonical: `${siteUrl}/${lang}/blog`,
-      languages: {
-        en: `${siteUrl}/en/blog`,
-        pt: `${siteUrl}/pt/blog`,
-      },
     },
     openGraph: {
       title: blogDict.meta.title,
@@ -86,7 +82,7 @@ export default async function BlogPage({
   return (
     <ThemeProvider>
       <BackgroundSphere />
-      <Navbar dict={dict.navbar} lang={lang} />
+      <Navbar dict={dict.navbar} lang={lang} alternates={BLOG_ELSEWHERE} />
       <main>
         <JsonLd data={jsonLd} />
         <JsonLd data={breadcrumbJsonLd} />

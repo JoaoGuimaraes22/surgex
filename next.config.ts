@@ -31,18 +31,29 @@ const LEGACY_SERVICE_REDIRECTS: Record<string, string> = {
   "geo-aeo": "get-found",
 };
 
-/** 2026-12-23: posts on the same subject folded into one (old address → the post that keeps it). */
+/**
+ * 2026-12-23: posts on the same subject folded into one (old address → the post that keeps it), and the English blog
+ * taken off: 19 English pages brought 31 of 1,187 impressions, and the customers are Portuguese.
+ */
 const MERGED_POSTS: Record<string, string> = {
   "pt/blog/redes-sociais-vs-website": "pt/blog/porque-sua-empresa-precisa-website",
   "pt/blog/como-responder-avaliacoes-google": "pt/blog/otimizar-perfil-empresarial-google",
   "pt/blog/chatbot-para-pequenas-empresas": "pt/blog/automacao-whatsapp-negocios-locais",
   "pt/blog/ia-automatizacao-negocios-locais": "pt/blog/automacao-whatsapp-negocios-locais",
   "pt/blog/automacao-marcacoes-online": "pt/blog/automacao-whatsapp-negocios-locais",
-  "en/blog/social-media-vs-website": "en/blog/why-your-business-needs-website",
-  "en/blog/google-reviews-respond-guide": "en/blog/google-business-profile-guide",
-  "en/blog/chatbot-for-small-business": "en/blog/whatsapp-automation-local-business",
-  "en/blog/ai-automation-local-businesses": "en/blog/whatsapp-automation-local-business",
-  "en/blog/online-booking-automation": "en/blog/whatsapp-automation-local-business",
+  "en/blog/social-media-vs-website": "pt/blog/porque-sua-empresa-precisa-website",
+  "en/blog/google-reviews-respond-guide": "pt/blog/otimizar-perfil-empresarial-google",
+  "en/blog/chatbot-for-small-business": "pt/blog/automacao-whatsapp-negocios-locais",
+  "en/blog/ai-automation-local-businesses": "pt/blog/automacao-whatsapp-negocios-locais",
+  "en/blog/online-booking-automation": "pt/blog/automacao-whatsapp-negocios-locais",
+  "en/blog": "pt/blog",
+  "en/blog/google-business-profile-guide": "pt/blog/otimizar-perfil-empresarial-google",
+  "en/blog/how-much-does-website-cost-portugal": "pt/blog/quanto-custa-website-portugal",
+  "en/blog/local-seo-appear-on-google": "pt/blog/seo-local-aparecer-google",
+  "en/blog/qr-digital-menu-restaurants": "pt/blog/menu-digital-qr-restaurantes",
+  "en/blog/what-is-geo-aeo-ai-search": "pt/blog/o-que-e-geo-aeo-pesquisa-ia",
+  "en/blog/whatsapp-automation-local-business": "pt/blog/automacao-whatsapp-negocios-locais",
+  "en/blog/why-your-business-needs-website": "pt/blog/porque-sua-empresa-precisa-website",
 };
 
 const BARE_DOMAIN: { type: "host"; value: string }[] = [{ type: "host", value: "surgex\\.pt" }];
