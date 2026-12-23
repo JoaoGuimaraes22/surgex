@@ -837,6 +837,24 @@
         "rating": "4.8"
       },
       {
+        "id": "medspa-claudiabastos",
+        "name": "Cláudia Bastos Wellness Center",
+        "category": "Website",
+        "image": "/portfolio/medspa-claudiabastos.webp",
+        "url": "https://demo-medspa-claudiabastos.vercel.app",
+        "description": "Nails, lashes, facials, waxing and laser in Maia, Portugal: one client at a time, prices in plain view.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Maia",
+        "reviewCount": "65+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-dula",
         "name": "Clínica Dulá",
         "category": "Website",
@@ -10380,7 +10398,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "583 projects across 67 industries",
+    "projectCount": "584 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

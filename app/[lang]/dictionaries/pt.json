@@ -9965,6 +9965,24 @@
         "rating": "4.8"
       },
       {
+        "id": "medspa-claudiabastos",
+        "name": "Cláudia Bastos Wellness Center",
+        "category": "Website",
+        "image": "/portfolio/medspa-claudiabastos.webp",
+        "url": "https://demo-medspa-claudiabastos.vercel.app",
+        "description": "Unhas, pestanas, rosto e depilação a cera ou laser na Maia, com uma cliente de cada vez e os preços à vista.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Maia",
+        "reviewCount": "65+",
+        "rating": "5"
+      },
+      {
         "id": "contabilidade-joc",
         "name": "JOC Contabilidade",
         "category": "Website",
@@ -10385,7 +10403,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "583 projetos em 67 setores",
+    "projectCount": "584 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
