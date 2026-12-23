@@ -4240,6 +4240,24 @@
         "rating": "5"
       },
       {
+        "id": "salon-espacobeleza",
+        "name": "Espaço Beleza",
+        "category": "Website",
+        "image": "/portfolio/salon-espacobeleza.webp",
+        "url": "https://demo-salon-espacobeleza.vercel.app",
+        "description": "Alisamento brasileiro, madeixas, unhas, sobrancelhas, pestanas e massagem no centro de Vila Franca de Xira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Salão",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "46+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-isabelferreira",
         "name": "Isabel Ferreira Cabeleireiro e Estética",
         "category": "Website",
@@ -10133,7 +10151,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "569 projetos em 67 setores",
+    "projectCount": "570 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
