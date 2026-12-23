@@ -1,4 +1,5 @@
 import { MDXRemote } from "next-mdx-remote/rsc";
+import remarkGfm from "remark-gfm";
 import Link from "next/link";
 import type { JSX } from "react";
 
@@ -55,6 +56,17 @@ const mdxComponents = {
       {...props}
     />
   )) as Comp<"pre">,
+  table: ((props) => (
+    <div className="mb-8 overflow-x-auto">
+      <table className="w-full border-collapse text-left text-sm sm:text-base" {...props} />
+    </div>
+  )) as Comp<"table">,
+  th: ((props) => (
+    <th className="border-b border-foreground/30 py-3 pr-4 align-bottom font-medium" {...props} />
+  )) as Comp<"th">,
+  td: ((props) => (
+    <td className="border-b border-muted/20 py-3 pr-4 align-top text-foreground/80" {...props} />
+  )) as Comp<"td">,
   hr: () => <hr className="my-12 border-muted/20" />,
   strong: ((props) => (
     <strong className="text-foreground font-medium" {...props} />
@@ -136,7 +148,7 @@ export default function BlogArticle({
         )}
 
         {/* MDX Content */}
-        <MDXRemote source={post.content} components={mdxComponents} />
+        <MDXRemote source={post.content} components={mdxComponents} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
 
         {/* Back to Blog CTA */}
         <div className="mt-16">
