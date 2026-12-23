@@ -390,6 +390,24 @@
         "rating": "4.1"
       },
       {
+        "id": "spa-otemplo",
+        "name": "O Templo Head SPA",
+        "category": "Website",
+        "image": "/portfolio/spa-otemplo.webp",
+        "url": "https://demo-spa-otemplo.vercel.app",
+        "description": "Head spa japonês e ritual Reverse em Gondomar, de 60 a 165 minutos, para uma ou duas pessoas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Head Spa",
+        "location": "Gondomar",
+        "reviewCount": "41+",
+        "rating": "4.9"
+      },
+      {
         "id": "spa-palma",
         "name": "Palma Head Spa",
         "category": "Website",
@@ -9897,7 +9915,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "556 projetos em 66 setores",
+    "projectCount": "557 projetos em 66 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
