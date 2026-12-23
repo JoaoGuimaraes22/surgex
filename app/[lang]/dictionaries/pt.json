@@ -8167,6 +8167,24 @@
         "rating": "4.9"
       },
       {
+        "id": "formacao-esteticamais",
+        "name": "Estética+ Centro de Formação",
+        "category": "Website",
+        "image": "/portfolio/formacao-esteticamais.webp",
+        "url": "https://demo-formacao-esteticamais.vercel.app",
+        "description": "Formações de estética em Fânzeres, Gondomar: sobrancelhas, unhas de gel, pele, laser e aparatologia.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Formação em Estética",
+        "location": "Gondomar",
+        "reviewCount": "4+",
+        "rating": "5"
+      },
+      {
         "id": "materiais-jveloso",
         "name": "J. Veloso & Irmão",
         "category": "Website",
@@ -9598,6 +9616,10 @@
         "label": "Bar & Noite"
       },
       {
+        "id": "beauty-training",
+        "label": "Formação em Estética"
+      },
+      {
         "id": "building-materials",
         "label": "Materiais de Construção"
       },
@@ -9803,7 +9825,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "551 projetos em 65 setores",
+    "projectCount": "552 projetos em 66 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
