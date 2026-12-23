@@ -3412,6 +3412,24 @@
         "rating": "5"
       },
       {
+        "id": "coach-monicadatta",
+        "name": "Monica Datta",
+        "category": "Website",
+        "image": "/portfolio/coach-monicadatta.webp",
+        "url": "https://demo-coach-monicadatta.vercel.app",
+        "description": "Hypnotherapy and RTT with Monica Datta, in Setúbal or online.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Life Coach",
+        "location": "Setúbal",
+        "reviewCount": "33+",
+        "rating": "5"
+      },
+      {
         "id": "coach-rafaelamoraes",
         "name": "Rafaela Moraes",
         "category": "Website",
@@ -9299,7 +9317,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "523 projects across 65 industries",
+    "projectCount": "524 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
