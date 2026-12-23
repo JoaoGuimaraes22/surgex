@@ -8563,6 +8563,24 @@
         "rating": "4.8"
       },
       {
+        "id": "electrician-farias",
+        "name": "Electro Farias",
+        "category": "Website",
+        "image": "/portfolio/electrician-farias.webp",
+        "url": "https://demo-electrician-farias.vercel.app",
+        "description": "Eletricista em Zambujal, Loures.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Eletricista",
+        "location": "Loures",
+        "reviewCount": "80+",
+        "rating": "5"
+      },
+      {
         "id": "electrician-instalacaocerta",
         "name": "Instalação Certa - Soluções Elétricas",
         "category": "Website",
@@ -9551,7 +9569,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "537 projetos em 65 setores",
+    "projectCount": "538 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
