@@ -7822,6 +7822,24 @@
         "rating": "4.6"
       },
       {
+        "id": "vet-costaazul",
+        "name": "Clínica Veterinária Costa Azul",
+        "category": "Website",
+        "image": "/portfolio/vet-costaazul.webp",
+        "url": "https://demo-vet-costaazul.vercel.app",
+        "description": "Vet clinic in Cotovia, Sesimbra.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Sesimbra",
+        "reviewCount": "57+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-avenida",
         "name": "Clínica Veterinária da Avenida",
         "category": "Website",
@@ -9281,7 +9299,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "522 projects across 65 industries",
+    "projectCount": "523 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
