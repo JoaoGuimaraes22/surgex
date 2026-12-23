@@ -5133,6 +5133,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-garagemtransmontana",
+        "name": "Garagem Transmontana",
+        "category": "Website",
+        "image": "/portfolio/mechanic-garagemtransmontana.webp",
+        "url": "https://demo-mechanic-garagemtransmontana.vercel.app",
+        "description": "Mechanics, bodywork, paint, car electrics, window film and car wash at one address in Bragança: Rua Nova do Toural 10.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Bragança",
+        "reviewCount": "26+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-garagemveiga",
         "name": "Garagem Veiga",
         "category": "Website",
@@ -10344,7 +10362,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "581 projects across 67 industries",
+    "projectCount": "582 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

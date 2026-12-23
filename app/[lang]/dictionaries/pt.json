@@ -2386,6 +2386,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-garagemtransmontana",
+        "name": "Garagem Transmontana",
+        "category": "Website",
+        "image": "/portfolio/mechanic-garagemtransmontana.webp",
+        "url": "https://demo-mechanic-garagemtransmontana.vercel.app",
+        "description": "Mecânica, chaparia, pintura, eletricista, películas e lavagens na mesma morada em Bragança: Rua Nova do Toural 10.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Oficina Mecânica",
+        "location": "Bragança",
+        "reviewCount": "26+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-garagemveiga",
         "name": "Garagem Veiga",
         "category": "Website",
@@ -10349,7 +10367,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "581 projetos em 67 setores",
+    "projectCount": "582 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
