@@ -4197,6 +4197,24 @@
         "rating": "4.8"
       },
       {
+        "id": "wellness-eski",
+        "name": "ESKI-Espaço Alkimia",
+        "category": "Website",
+        "image": "/portfolio/wellness-eski.webp",
+        "url": "https://demo-wellness-eski.vercel.app",
+        "description": "Therapeutic massage, Reiki, Tibetan bowls and family constellations in Santa Maria da Feira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Massage Therapy",
+        "location": "Santa Maria da Feira",
+        "reviewCount": "117+",
+        "rating": "5"
+      },
+      {
         "id": "massagem-marcelaoliveira",
         "name": "Espaço Marcela Oliveira",
         "category": "Website",
@@ -10272,7 +10290,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "577 projects across 67 industries",
+    "projectCount": "578 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
