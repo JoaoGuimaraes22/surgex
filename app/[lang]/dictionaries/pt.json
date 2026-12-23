@@ -2997,6 +2997,24 @@
         "rating": "5"
       },
       {
+        "id": "music-broadway",
+        "name": "Academia Broadway",
+        "category": "Website",
+        "image": "/portfolio/music-broadway.webp",
+        "url": "https://demo-music-broadway.vercel.app",
+        "description": "Escola de teatro musical, dança e música na Lapa, Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Escola de Música",
+        "location": "Porto",
+        "reviewCount": "48+",
+        "rating": "4.7"
+      },
+      {
         "id": "music-desafios",
         "name": "Academia de Música Desafios",
         "category": "Website",
@@ -9371,7 +9389,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "527 projetos em 65 setores",
+    "projectCount": "528 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
