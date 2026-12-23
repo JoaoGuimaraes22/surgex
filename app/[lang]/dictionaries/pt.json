@@ -9049,6 +9049,24 @@
         "rating": "3.8"
       },
       {
+        "id": "condo-carlaalves",
+        "name": "Gestão de Condomínios de Carla Alves",
+        "category": "Website",
+        "image": "/portfolio/condo-carlaalves.webp",
+        "url": "https://demo-condo-carlaalves.vercel.app",
+        "description": "Gestão de condomínios em Alverca do Ribatejo: assembleias, contas, manutenção, limpeza e jardins.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Gestão de Condomínios",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "2+",
+        "rating": "3"
+      },
+      {
         "id": "danca-joanamachado",
         "name": "Escola de Dança Joana Machado",
         "category": "Website",
@@ -10403,7 +10421,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "584 projetos em 67 setores",
+    "projectCount": "585 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
