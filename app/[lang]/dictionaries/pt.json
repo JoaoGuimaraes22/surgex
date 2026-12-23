@@ -9103,6 +9103,22 @@
         "rating": "5"
       },
       {
+        "id": "flooring-monginho",
+        "name": "Alcindo Monginho",
+        "category": "Website",
+        "image": "/portfolio/flooring-monginho.webp",
+        "url": "https://demo-flooring-monginho.vercel.app",
+        "description": "Afagamento, reparação e envernizamento de pavimentos de madeira em Évora e Beja.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Pavimentos & Decks",
+        "location": "Évora"
+      },
+      {
         "id": "flooring-beckerdecor",
         "name": "Becker Décor",
         "category": "Website",
@@ -10027,7 +10043,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "563 projetos em 67 setores",
+    "projectCount": "564 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

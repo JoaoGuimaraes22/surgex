@@ -2840,6 +2840,22 @@
         "rating": "5"
       },
       {
+        "id": "flooring-monginho",
+        "name": "Alcindo Monginho",
+        "category": "Website",
+        "image": "/portfolio/flooring-monginho.webp",
+        "url": "https://demo-flooring-monginho.vercel.app",
+        "description": "Wood floor sanding, repair and varnishing in Évora and Beja.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Flooring & Decks",
+        "location": "Évora"
+      },
+      {
         "id": "flooring-beckerdecor",
         "name": "Becker Décor",
         "category": "Website",
@@ -10027,7 +10043,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "563 projects across 67 industries",
+    "projectCount": "564 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
