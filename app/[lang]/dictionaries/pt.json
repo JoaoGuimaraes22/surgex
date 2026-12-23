@@ -3698,6 +3698,24 @@
         "rating": "5"
       },
       {
+        "id": "condo-global",
+        "name": "Condomínio Global",
+        "category": "Website",
+        "image": "/portfolio/condo-global.webp",
+        "url": "https://demo-condo-global.vercel.app",
+        "description": "Administração de condomínios em Coimbra, com limpeza, manutenção e jardinagem.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Gestão de Condomínios",
+        "location": "Coimbra",
+        "reviewCount": "51+",
+        "rating": "4.1"
+      },
+      {
         "id": "alojamento-salamstays",
         "name": "Salam Stays",
         "category": "Website",
@@ -9659,7 +9677,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "543 projetos em 65 setores",
+    "projectCount": "544 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
