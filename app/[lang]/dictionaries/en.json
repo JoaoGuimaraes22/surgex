@@ -1562,6 +1562,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-nubia",
+        "name": "Núbia Centro de Estética",
+        "category": "Website",
+        "image": "/portfolio/estetica-nubia.webp",
+        "url": "https://demo-estetica-nubia.vercel.app",
+        "description": "Facials, Alexandrite laser, LPG Endermologie, massage and nails at Av. da República 666, Matosinhos.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Matosinhos",
+        "reviewCount": "60+",
+        "rating": "4.6"
+      },
+      {
         "id": "estetica-phpeel",
         "name": "PHPeel Estética",
         "category": "Website",
@@ -9569,7 +9587,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "538 projects across 65 industries",
+    "projectCount": "539 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
