@@ -9,6 +9,8 @@ export type BlogPostMeta = {
   title: string;
   description: string;
   date: string;
+  /** The last real change to the text, when there was one: what Google is told, never the date shown. */
+  updated?: string;
   category: string;
   locale: string;
   image?: string;
@@ -38,6 +40,7 @@ export function getAllPosts(locale: string): BlogPostMeta[] {
         title: data.title as string,
         description: data.description as string,
         date: data.date as string,
+        updated: data.updated as string | undefined,
         category: data.category as string,
         locale: data.locale as string,
         image: data.image as string | undefined,
@@ -66,6 +69,7 @@ export function getPostBySlug(
         title: data.title as string,
         description: data.description as string,
         date: data.date as string,
+        updated: data.updated as string | undefined,
         category: data.category as string,
         locale: data.locale as string,
         image: data.image as string | undefined,

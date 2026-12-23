@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const other = i18n.locales.find((l) => l !== lang) ?? lang;
       return {
         url: `${siteUrl}/${lang}/blog/${post.slug}`,
-        lastModified: new Date(post.date),
+        lastModified: new Date(post.updated ?? post.date),
         changeFrequency: "monthly" as const,
         priority: 0.7,
         alternates: {

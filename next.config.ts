@@ -26,6 +26,20 @@ const LEGACY_SERVICE_REDIRECTS: Record<string, string> = {
   "geo-aeo": "get-found",
 };
 
+/** 2026-12-23: posts on the same subject folded into one (old address → the post that keeps it). */
+const MERGED_POSTS: Record<string, string> = {
+  "pt/blog/redes-sociais-vs-website": "pt/blog/porque-sua-empresa-precisa-website",
+  "pt/blog/como-responder-avaliacoes-google": "pt/blog/otimizar-perfil-empresarial-google",
+  "pt/blog/chatbot-para-pequenas-empresas": "pt/blog/automacao-whatsapp-negocios-locais",
+  "pt/blog/ia-automatizacao-negocios-locais": "pt/blog/automacao-whatsapp-negocios-locais",
+  "pt/blog/automacao-marcacoes-online": "pt/blog/automacao-whatsapp-negocios-locais",
+  "en/blog/social-media-vs-website": "en/blog/why-your-business-needs-website",
+  "en/blog/google-reviews-respond-guide": "en/blog/google-business-profile-guide",
+  "en/blog/chatbot-for-small-business": "en/blog/whatsapp-automation-local-business",
+  "en/blog/ai-automation-local-businesses": "en/blog/whatsapp-automation-local-business",
+  "en/blog/online-booking-automation": "en/blog/whatsapp-automation-local-business",
+};
+
 const BARE_DOMAIN: { type: "host"; value: string }[] = [{ type: "host", value: "surgex\\.pt" }];
 
 const nextConfig: NextConfig = {
@@ -40,6 +54,7 @@ const nextConfig: NextConfig = {
         destination: `/:lang/services/${to}`,
         permanent: true,
       })),
+      ...Object.entries(MERGED_POSTS).map(([from, to]) => ({ source: `/${from}`, destination: `/${to}`, permanent: true })),
       {
         source: "/:lang(en|pt)/services/training",
         destination: "/:lang/services",

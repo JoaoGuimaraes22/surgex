@@ -44,6 +44,7 @@ Parágrafos, listas, links, código — tudo funciona.
 | `title` | Yes | Post title (used in page title, OG, cards) |
 | `description` | Yes | SEO description, 120-155 chars |
 | `date` | Yes | Publish date, `YYYY-MM-DD` format |
+| `updated` | No | Last real change to the text, `YYYY-MM-DD` (sitemap and JSON-LD) |
 | `category` | Yes | Category slug (e.g. `web-development`, `ai-automation`, `seo`) |
 | `slug` | Yes | URL slug for this locale |
 | `alternateSlug` | Yes | Slug of the counterpart post in the other locale (for locale switcher) |
@@ -60,7 +61,13 @@ Always create both PT and EN versions. They don't need to be literal translation
 
 Each post's `alternateSlug` must point to the other locale's `slug`. This enables the locale switcher on blog post pages.
 
-### 4. Deploy
+### 4. Before publishing
+
+- One post per subject: check SurgeX's page map first (ignite `clients/surgex/interno/mapa-paginas.md`). A post that goes away gets a line in `MERGED_POSTS` (`next.config.ts`), in both languages.
+- Plain first person, no em dashes, our price said openly, a link to the service page and to the next post.
+- **No number without a source**, and nothing about "clients we work with" that did not happen: the ten posts merged on 2026-12-23 carried percentages nobody could trace.
+
+### 5. Deploy
 
 Posts are picked up automatically at build time — just commit and push (or `/ship`). No config changes needed.
 

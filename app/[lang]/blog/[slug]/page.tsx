@@ -71,6 +71,7 @@ export async function generateMetadata({
       locale: lang === "pt" ? "pt_PT" : "en_US",
       article: {
         publishedTime: post.date,
+        modifiedTime: post.updated ?? post.date,
       },
       images: [
         {
@@ -111,6 +112,7 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated ?? post.date,
     author: {
       "@type": "Organization",
       name: "SurgeX",
