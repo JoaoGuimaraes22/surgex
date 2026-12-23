@@ -2084,6 +2084,24 @@
         "rating": "4.4"
       },
       {
+        "id": "materiais-poucochinho",
+        "name": "José Caetano Poucochinho",
+        "category": "Website",
+        "image": "/portfolio/materiais-poucochinho.webp",
+        "url": "https://demo-materiais-poucochinho.vercel.app",
+        "description": "Tile and bathroom showroom on one side of Rua da Pedra, cement and mortar warehouse on the other.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Building Materials",
+        "location": "Portimão",
+        "reviewCount": "16+",
+        "rating": "4.2"
+      },
+      {
         "id": "coach-empreendedoresvencedores",
         "name": "Empreendedores Vencedores",
         "category": "Website",
@@ -9767,7 +9785,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "549 projects across 65 industries",
+    "projectCount": "550 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

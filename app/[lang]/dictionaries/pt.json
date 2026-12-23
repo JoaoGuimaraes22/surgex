@@ -8185,6 +8185,24 @@
         "rating": "4.4"
       },
       {
+        "id": "materiais-poucochinho",
+        "name": "José Caetano Poucochinho",
+        "category": "Website",
+        "image": "/portfolio/materiais-poucochinho.webp",
+        "url": "https://demo-materiais-poucochinho.vercel.app",
+        "description": "Exposição de azulejos e casa de banho de um lado da Rua da Pedra, armazém de cimento e argamassas do outro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Materiais de Construção",
+        "location": "Portimão",
+        "reviewCount": "16+",
+        "rating": "4.2"
+      },
+      {
         "id": "coach-empreendedoresvencedores",
         "name": "Empreendedores Vencedores",
         "category": "Website",
@@ -9767,7 +9785,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "549 projetos em 65 setores",
+    "projectCount": "550 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
