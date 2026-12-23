@@ -8257,6 +8257,24 @@
         "rating": "4.7"
       },
       {
+        "id": "medspa-indigo",
+        "name": "Índigo, Centro de Estética e Spa Urbano",
+        "category": "Website",
+        "image": "/portfolio/medspa-indigo.webp",
+        "url": "https://demo-medspa-indigo.vercel.app",
+        "description": "Massagens, tratamentos de rosto, depilação, manicura e pedicura em Coimbra.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Coimbra",
+        "reviewCount": "52+",
+        "rating": "4.7"
+      },
+      {
         "id": "mechanic-cardosoalves",
         "name": "Auto Cardoso Alves",
         "category": "Website",
@@ -10043,7 +10061,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "564 projetos em 67 setores",
+    "projectCount": "565 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
