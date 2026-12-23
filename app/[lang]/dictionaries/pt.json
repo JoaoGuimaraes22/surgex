@@ -6527,6 +6527,24 @@
         "rating": "4.7"
       },
       {
+        "id": "vet-varzimvet",
+        "name": "VarzimVet",
+        "category": "Website",
+        "image": "/portfolio/vet-varzimvet.webp",
+        "url": "https://demo-vet-varzimvet.vercel.app",
+        "description": "Clínica veterinária na Praça João XXIII, Póvoa de Varzim: consultas, vacinas, cirurgia, análises, banhos e tosquias.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Póvoa de Varzim",
+        "reviewCount": "73+",
+        "rating": "4.8"
+      },
+      {
         "id": "vet-vetconde",
         "name": "Vetconde - Clínica Veterinária",
         "category": "Website",
@@ -9937,7 +9955,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "558 projetos em 67 setores",
+    "projectCount": "559 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
