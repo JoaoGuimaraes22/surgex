@@ -6742,6 +6742,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-pereiraleal",
+        "name": "Pereira & Leal Auto Peças",
+        "category": "Website",
+        "image": "/portfolio/mechanic-pereiraleal.webp",
+        "url": "https://demo-mechanic-pereiraleal.vercel.app",
+        "description": "New and part-worn tyres, 3D alignment, brakes, exhausts and rim repair on the Gala industrial estate, Figueira da Foz.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Tire Shop",
+        "location": "Figueira da Foz",
+        "reviewCount": "145+",
+        "rating": "4.4"
+      },
+      {
         "id": "tutoring-hsa",
         "name": "HSA - High School Academy",
         "category": "Website",
@@ -9317,7 +9335,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "524 projects across 65 industries",
+    "projectCount": "525 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
