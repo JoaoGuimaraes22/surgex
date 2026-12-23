@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
+import pt from "./app/[lang]/dictionaries/pt.json";
 
 const isDev = process.env.NODE_ENV === "development";
+
+// The project pages embed the site itself: the demos are on vercel.app, a real client is on its own domain
+// (four of them showed a blank box until 2026-12-23). Read from the showcase, so the next one needs nothing here.
+const clientSites = [...new Set(pt.portfolio.projects.map((p) => new URL(p.url).origin).filter((o) => !o.endsWith(".vercel.app")))].join(" ");
 
 const cspHeader = `
   default-src 'self';
@@ -12,7 +17,7 @@ const cspHeader = `
   object-src 'none';
   base-uri 'self';
   form-action 'self' https://formspree.io;
-  frame-src 'self' https://www.google.com https://maps.google.com https://*.vercel.app;
+  frame-src 'self' https://www.google.com https://maps.google.com https://*.vercel.app ${clientSites};
   frame-ancestors 'none';
   upgrade-insecure-requests;
 `;
