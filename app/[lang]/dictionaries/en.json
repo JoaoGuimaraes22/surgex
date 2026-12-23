@@ -10200,15 +10200,19 @@
     },
     "location": {
       "label": "LOCATION",
-      "headline": "Based in Lisbon. Working everywhere.",
-      "description": "We operate from Lisbon, Portugal — but the entire engagement happens online. Discovery calls, builds, support: same speed and quality whether you're across the street or across the country.",
-      "cityLabel": "CITY",
-      "city": "Lisbon",
+      "headline": "In Carcavelos, for the whole country.",
+      "description": "The work happens online: the first conversation, the site, the changes and the support. It works the same in Cascais or in Bragança.",
+      "cityLabel": "ADDRESS",
+      "city": "Praceta das Cravinas, 2775-652 Carcavelos",
       "country": "Portugal",
       "emailLabel": "EMAIL",
       "email": "contact@surgex.pt",
       "phoneLabel": "PHONE",
-      "phone": "+351 915 109 181"
+      "phone": "+351 915 109 181",
+      "legalNameLabel": "LEGAL NAME",
+      "legalName": "João Sebastião Saúde Guimarães",
+      "taxIdLabel": "TAX NUMBER (NIF)",
+      "taxId": "239 413 962"
     },
     "connect": {
       "label": "CONNECT",
@@ -10438,6 +10442,10 @@
       {
         "label": "Cookie Policy",
         "href": "/en/legal/cookies"
+      },
+      {
+        "label": "Legal Details",
+        "href": "/en/about#legal"
       }
     ]
   },

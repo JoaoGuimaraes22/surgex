@@ -114,7 +114,7 @@ export default async function AboutPage({
         telephone: dict.metadata.phone,
         address: {
           "@type": "PostalAddress",
-          addressLocality: "Lisbon",
+          addressLocality: "Carcavelos",
           addressCountry: "PT",
         },
         sameAs: dict.metadata.sameAs,

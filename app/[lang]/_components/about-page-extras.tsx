@@ -33,6 +33,10 @@ export default function AboutPageExtras({
       email: string;
       phoneLabel: string;
       phone: string;
+      legalNameLabel: string;
+      legalName: string;
+      taxIdLabel: string;
+      taxId: string;
     };
     connect: {
       label: string;
@@ -121,15 +125,24 @@ export default function AboutPageExtras({
             </p>
           </div>
           <div className="border border-muted/20 p-10">
-            <dl className="space-y-6 font-mono text-[10px] uppercase tracking-[2px]">
+            <dl id="legal" className="scroll-mt-32 space-y-6 text-sm">
+              {[
+                [dict.location.legalNameLabel, dict.location.legalName],
+                [dict.location.taxIdLabel, dict.location.taxId],
+              ].map(([label, value]) => (
+                <div key={label}>
+                  <dt className="text-foreground/60">{label}</dt>
+                  <dd className="mt-1 text-foreground">{value}</dd>
+                </div>
+              ))}
               <div>
-                <dt className="text-muted">{dict.location.cityLabel}</dt>
+                <dt className="text-foreground/60">{dict.location.cityLabel}</dt>
                 <dd className="mt-1 text-foreground">
                   {dict.location.city}, {dict.location.country}
                 </dd>
               </div>
               <div>
-                <dt className="text-muted">{dict.location.emailLabel}</dt>
+                <dt className="text-foreground/60">{dict.location.emailLabel}</dt>
                 <dd className="mt-1 text-foreground">
                   <a
                     href={`mailto:${dict.location.email}`}
@@ -140,7 +153,7 @@ export default function AboutPageExtras({
                 </dd>
               </div>
               <div>
-                <dt className="text-muted">{dict.location.phoneLabel}</dt>
+                <dt className="text-foreground/60">{dict.location.phoneLabel}</dt>
                 <dd className="mt-1 text-foreground">
                   <a
                     href={`tel:${dict.location.phone.replace(/\s/g, "")}`}
