@@ -3178,6 +3178,24 @@
         "rating": "3"
       },
       {
+        "id": "junk-marcosvinhas",
+        "name": "Marcos Vinhas Entulhos",
+        "category": "Website",
+        "image": "/portfolio/junk-marcosvinhas.webp",
+        "url": "https://demo-junk-marcosvinhas.vercel.app",
+        "description": "Skip hire and removal of rubble, scrap, waste and wood in Barreiro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Junk Removal",
+        "location": "Barreiro",
+        "reviewCount": "9+",
+        "rating": "4.6"
+      },
+      {
         "id": "junk-isidromonteiro",
         "name": "Sucata Isidro Monteiro",
         "category": "Website",
@@ -9879,7 +9897,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "555 projects across 66 industries",
+    "projectCount": "556 projects across 66 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
