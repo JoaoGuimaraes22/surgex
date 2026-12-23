@@ -12,7 +12,7 @@ const cspHeader = `
   connect-src 'self' https://formspree.io;
   script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""};
   style-src 'self' 'unsafe-inline';
-  img-src 'self' blob: data:;
+  img-src 'self' blob: data: https://www.zaask.pt;
   font-src 'self';
   object-src 'none';
   base-uri 'self';

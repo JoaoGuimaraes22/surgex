@@ -170,6 +170,12 @@ export default function AboutPageExtras({
                 </dd>
               </div>
             </dl>
+            {/* Zaask validates the site by this badge: its server sees the page it is shown on, so the full address goes
+                with the request. Off again once validated (ignite tasks/todo.md 14c), with its line in next.config.ts. */}
+            <a href="https://www.zaask.pt/user/contact433" target="_blank" rel="noopener" className="mt-8 inline-block">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="https://www.zaask.pt/widget?user=1103262&widget=pro-since" alt="SurgeX no Zaask" referrerPolicy="no-referrer-when-downgrade" />
+            </a>
           </div>
         </div>
       </section>
