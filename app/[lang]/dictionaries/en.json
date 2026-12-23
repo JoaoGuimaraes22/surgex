@@ -9562,6 +9562,24 @@
         "rating": "4.9"
       },
       {
+        "id": "vet-vetfitares",
+        "name": "VetFitares",
+        "category": "Website",
+        "image": "/portfolio/vet-vetfitares.webp",
+        "url": "https://demo-vet-vetfitares.vercel.app",
+        "description": "Vet clinic on Avenida de Fitares, Rio de Mouro: check-ups, vaccines, surgery, tests and home visits with Dr. Mariana and Dr. Joana.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Sintra",
+        "reviewCount": "234+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-vetinzone",
         "name": "Vetin Zone",
         "category": "Website",
@@ -10218,7 +10236,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "574 projects across 67 industries",
+    "projectCount": "575 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

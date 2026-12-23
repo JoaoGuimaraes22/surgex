@@ -6833,6 +6833,24 @@
         "rating": "4.9"
       },
       {
+        "id": "vet-vetfitares",
+        "name": "VetFitares",
+        "category": "Website",
+        "image": "/portfolio/vet-vetfitares.webp",
+        "url": "https://demo-vet-vetfitares.vercel.app",
+        "description": "Clínica veterinária na Avenida de Fitares, Rio de Mouro: consultas, vacinas, cirurgia, análises e domicílios com a Dra. Mariana e a Dra. Joana.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Sintra",
+        "reviewCount": "234+",
+        "rating": "4.7"
+      },
+      {
         "id": "vet-vetinzone",
         "name": "Vetin Zone",
         "category": "Website",
@@ -10223,7 +10241,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "574 projetos em 67 setores",
+    "projectCount": "575 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
