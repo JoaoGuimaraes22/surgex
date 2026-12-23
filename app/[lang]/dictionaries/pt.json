@@ -6815,6 +6815,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-vetsac",
+        "name": "Vet SAC",
+        "category": "Website",
+        "image": "/portfolio/vet-vetsac.webp",
+        "url": "https://demo-vet-vetsac.vercel.app",
+        "description": "Clínica veterinária em Santo António dos Cavaleiros, Loures: consultas, vacinas, cirurgias, exames e domicílios.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Loures",
+        "reviewCount": "53+",
+        "rating": "4.5"
+      },
+      {
         "id": "vet-vetconde",
         "name": "Vetconde - Clínica Veterinária",
         "category": "Website",
@@ -10421,7 +10439,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "585 projetos em 67 setores",
+    "projectCount": "586 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
