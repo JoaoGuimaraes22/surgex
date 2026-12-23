@@ -5140,6 +5140,24 @@
         "rating": "4.3"
       },
       {
+        "id": "metalwork-winox",
+        "name": "Winox",
+        "category": "Website",
+        "image": "/portfolio/metalwork-winox.webp",
+        "url": "https://demo-metalwork-winox.vercel.app",
+        "description": "Metalwork made to measure in Corroios, Seixal: handrails, railings, grilles, gates, doors and windows in stainless steel, iron and aluminium.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Metalwork",
+        "location": "Seixal",
+        "reviewCount": "15+",
+        "rating": "4.3"
+      },
+      {
         "id": "serralharia-frteixeira",
         "name": "Fernando Rafael Teixeira",
         "category": "Website",
@@ -9263,7 +9281,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "521 projects across 65 industries",
+    "projectCount": "522 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

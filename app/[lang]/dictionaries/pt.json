@@ -2728,6 +2728,24 @@
         "rating": "4.3"
       },
       {
+        "id": "metalwork-winox",
+        "name": "Winox",
+        "category": "Website",
+        "image": "/portfolio/metalwork-winox.webp",
+        "url": "https://demo-metalwork-winox.vercel.app",
+        "description": "Serralharia à medida em Corroios, Seixal: corrimãos, gradeamentos, grades, portões, portas e janelas em aço inox, ferro e alumínio.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Serralharia",
+        "location": "Seixal",
+        "reviewCount": "15+",
+        "rating": "4.3"
+      },
+      {
         "id": "serralharia-frteixeira",
         "name": "Fernando Rafael Teixeira",
         "category": "Website",
@@ -9263,7 +9281,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "521 projetos em 65 setores",
+    "projectCount": "522 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
