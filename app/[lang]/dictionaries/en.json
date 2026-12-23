@@ -3963,6 +3963,24 @@
         "rating": "4.2"
       },
       {
+        "id": "chaves-pedros",
+        "name": "Pedro's Chaves",
+        "category": "Website",
+        "image": "/portfolio/chaves-pedros.webp",
+        "url": "https://demo-chaves-pedros.vercel.app",
+        "description": "Locksmith in Coimbra: car keys and remotes, locks, safes and armoured doors.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Locksmith",
+        "location": "Coimbra",
+        "reviewCount": "42+",
+        "rating": "4.6"
+      },
+      {
         "id": "spa-alquimia",
         "name": "Alquimia",
         "category": "Website",
@@ -10056,7 +10074,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "565 projects across 67 industries",
+    "projectCount": "566 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

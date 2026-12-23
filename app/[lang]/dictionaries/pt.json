@@ -1306,6 +1306,24 @@
         "rating": "4.2"
       },
       {
+        "id": "chaves-pedros",
+        "name": "Pedro's Chaves",
+        "category": "Website",
+        "image": "/portfolio/chaves-pedros.webp",
+        "url": "https://demo-chaves-pedros.vercel.app",
+        "description": "Chaveiro em Coimbra: chaves auto e comandos, fechaduras, cofres e portas blindadas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Chaves e Fechaduras",
+        "location": "Coimbra",
+        "reviewCount": "42+",
+        "rating": "4.6"
+      },
+      {
         "id": "spa-alquimia",
         "name": "Alquimia",
         "category": "Website",
@@ -10061,7 +10079,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "565 projetos em 67 setores",
+    "projectCount": "566 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
