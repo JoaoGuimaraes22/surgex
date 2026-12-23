@@ -770,6 +770,24 @@
         "rating": "4.7"
       },
       {
+        "id": "medspa-fatimateixeira",
+        "name": "Centro Estética Avançada Fátima Teixeira",
+        "category": "Website",
+        "image": "/portfolio/medspa-fatimateixeira.webp",
+        "url": "https://demo-medspa-fatimateixeira.vercel.app",
+        "description": "Laser, face, brows, nails, massage and osteopathy in Rio Tinto, near Porto, with prices in full view.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Gondomar",
+        "reviewCount": "89+",
+        "rating": "5"
+      },
+      {
         "id": "medspa-academymorena",
         "name": "Clinic Academy Morena by Izabel Majeschi",
         "category": "Website",
@@ -9785,7 +9803,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "550 projects across 65 industries",
+    "projectCount": "551 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

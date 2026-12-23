@@ -9373,6 +9373,24 @@
         "rating": "4.7"
       },
       {
+        "id": "medspa-fatimateixeira",
+        "name": "Centro Estética Avançada Fátima Teixeira",
+        "category": "Website",
+        "image": "/portfolio/medspa-fatimateixeira.webp",
+        "url": "https://demo-medspa-fatimateixeira.vercel.app",
+        "description": "Laser, rosto, sobrancelhas, unhas, massagem e osteopatia em Rio Tinto, Gondomar, com os preços à vista.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Gondomar",
+        "reviewCount": "89+",
+        "rating": "5"
+      },
+      {
         "id": "medspa-academymorena",
         "name": "Clinic Academy Morena by Izabel Majeschi",
         "category": "Website",
@@ -9785,7 +9803,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "550 projetos em 65 setores",
+    "projectCount": "551 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
