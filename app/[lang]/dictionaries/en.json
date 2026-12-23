@@ -1328,6 +1328,24 @@
         "rating": "4.9"
       },
       {
+        "id": "medspa-laserwave",
+        "name": "Laser Wave Estética Avançada",
+        "category": "Website",
+        "image": "/portfolio/medspa-laserwave.webp",
+        "url": "https://demo-medspa-laserwave.vercel.app",
+        "description": "Four-wave diode laser hair removal for women and men, facials and tattoo removal with Josi, in Braga.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Braga",
+        "reviewCount": "83+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-latelier",
         "name": "L’Atelier — Estética Avançada & Bem-Estar",
         "category": "Website",
@@ -9353,7 +9371,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "526 projects across 65 industries",
+    "projectCount": "527 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
