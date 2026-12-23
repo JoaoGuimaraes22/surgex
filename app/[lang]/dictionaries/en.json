@@ -2174,6 +2174,24 @@
         "rating": "5"
       },
       {
+        "id": "cleaning-limpaebrilha",
+        "name": "Limpa e Brilha",
+        "category": "Website",
+        "image": "/portfolio/cleaning-limpaebrilha.webp",
+        "url": "https://demo-cleaning-limpaebrilha.vercel.app",
+        "description": "After-builders and moving-day cleaning in Torres Vedras: flats, houses, offices and shops.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Cleaning",
+        "location": "Torres Vedras",
+        "reviewCount": "6+",
+        "rating": "5"
+      },
+      {
         "id": "limpezas-pbm",
         "name": "PBM Limpeza & Higienização",
         "category": "Website",
@@ -9479,7 +9497,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "533 projects across 65 industries",
+    "projectCount": "534 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
