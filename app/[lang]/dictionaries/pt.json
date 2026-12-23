@@ -10474,7 +10474,11 @@
         "label": "Dados Legais",
         "href": "/pt/about#legal"
       }
-    ]
+    ],
+    "complaints": {
+      "label": "Livro de Reclamações",
+      "href": "https://www.livroreclamacoes.pt/Inicio/"
+    }
   },
   "whatsapp": {
     "ariaLabel": "Conversar no WhatsApp",

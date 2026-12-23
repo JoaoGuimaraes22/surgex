@@ -10465,7 +10465,11 @@
         "label": "Legal Details",
         "href": "/en/about#legal"
       }
-    ]
+    ],
+    "complaints": {
+      "label": "Complaints Book",
+      "href": "https://www.livroreclamacoes.pt/Inicio/"
+    }
   },
   "whatsapp": {
     "ariaLabel": "Chat on WhatsApp",

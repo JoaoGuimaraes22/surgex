@@ -7,6 +7,7 @@ export default function Footer({
     copyright: string;
     links: { label: string; href: string }[];
     legal?: { label: string; href: string }[];
+    complaints: { label: string; href: string };
   };
 }) {
   return (
@@ -31,6 +32,16 @@ export default function Footer({
           ))}
         </nav>
       </div>
+
+      {/* DL 156/2005, art. 5.º-B n.º 2: visible and set apart, so never among the small links. */}
+      <a
+        href={dict.complaints.href}
+        target="_blank"
+        rel="noopener"
+        className="mt-8 inline-block border border-foreground/60 px-4 py-2 text-sm text-foreground transition-colors duration-300 hover:bg-foreground hover:text-background"
+      >
+        {dict.complaints.label}
+      </a>
 
       {/* Copyright + Legal */}
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
