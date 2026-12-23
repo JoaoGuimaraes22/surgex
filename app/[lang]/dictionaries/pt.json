@@ -9371,6 +9371,24 @@
         "rating": "4.9"
       },
       {
+        "id": "medspa-alannastudio",
+        "name": "Alanna Studio",
+        "category": "Website",
+        "image": "/portfolio/medspa-alannastudio.webp",
+        "url": "https://demo-medspa-alannastudio.vercel.app",
+        "description": "Depilação a laser para mulher e homem, pestanas, sobrancelhas e unhas com a Alanna e a equipa, em Vila Franca de Xira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "39+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-allinbeauty",
         "name": "All in Beauty",
         "category": "Website",
@@ -10187,7 +10205,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "572 projetos em 67 setores",
+    "projectCount": "573 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

@@ -423,6 +423,24 @@
         "rating": "4.9"
       },
       {
+        "id": "medspa-alannastudio",
+        "name": "Alanna Studio",
+        "category": "Website",
+        "image": "/portfolio/medspa-alannastudio.webp",
+        "url": "https://demo-medspa-alannastudio.vercel.app",
+        "description": "Laser hair removal for women and men, lashes, brows and nails with Alanna and her team in Vila Franca de Xira.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "39+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-allinbeauty",
         "name": "All in Beauty",
         "category": "Website",
@@ -10182,7 +10200,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "572 projects across 67 industries",
+    "projectCount": "573 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
