@@ -3752,6 +3752,24 @@
         "rating": "3.4"
       },
       {
+        "id": "plumbing-tiagooliveira",
+        "name": "Pichelaria Tiago Oliveira",
+        "category": "Website",
+        "image": "/portfolio/plumbing-tiagooliveira.webp",
+        "url": "https://demo-plumbing-tiagooliveira.vercel.app",
+        "description": "Canalizações e casas de banho em Gondomar: duches, sanitas suspensas, redes de água e esgoto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Canalizações",
+        "location": "Gondomar",
+        "reviewCount": "4+",
+        "rating": "5"
+      },
+      {
         "id": "pool-atlantida",
         "name": "Atlântida Pool",
         "category": "Website",
@@ -10009,7 +10027,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "562 projetos em 67 setores",
+    "projectCount": "563 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

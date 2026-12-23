@@ -6380,6 +6380,24 @@
         "rating": "3.4"
       },
       {
+        "id": "plumbing-tiagooliveira",
+        "name": "Pichelaria Tiago Oliveira",
+        "category": "Website",
+        "image": "/portfolio/plumbing-tiagooliveira.webp",
+        "url": "https://demo-plumbing-tiagooliveira.vercel.app",
+        "description": "Plumbing and bathrooms in Gondomar: showers, wall-hung toilets, water and waste pipes.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Plumbing",
+        "location": "Gondomar",
+        "reviewCount": "4+",
+        "rating": "5"
+      },
+      {
         "id": "pool-atlantida",
         "name": "Atlântida Pool",
         "category": "Website",
@@ -10009,7 +10027,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "562 projects across 67 industries",
+    "projectCount": "563 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
