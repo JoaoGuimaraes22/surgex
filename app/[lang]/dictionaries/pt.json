@@ -2854,6 +2854,24 @@
         "rating": "4.3"
       },
       {
+        "id": "metalwork-lemosgomes",
+        "name": "Lemos & Gomes",
+        "category": "Website",
+        "image": "/portfolio/metalwork-lemosgomes.webp",
+        "url": "https://demo-metalwork-lemosgomes.vercel.app",
+        "description": "Serralharia mecânica em Guimarães: veios e chumaceiras recuperados, soldadura de inox, carcaças, bombas e peças únicas para máquinas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Serralharia",
+        "location": "Guimarães",
+        "reviewCount": "12+",
+        "rating": "5"
+      },
+      {
         "id": "locksmith-serralhariabranco",
         "name": "Serralharia Branco",
         "category": "Website",
@@ -9843,7 +9861,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "553 projetos em 66 setores",
+    "projectCount": "554 projetos em 66 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

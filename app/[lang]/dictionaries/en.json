@@ -5464,6 +5464,24 @@
         "rating": "4.3"
       },
       {
+        "id": "metalwork-lemosgomes",
+        "name": "Lemos & Gomes",
+        "category": "Website",
+        "image": "/portfolio/metalwork-lemosgomes.webp",
+        "url": "https://demo-metalwork-lemosgomes.vercel.app",
+        "description": "Mechanical metalwork in Guimarães: worn shafts and seats rebuilt, stainless welding, housings, pumps and one-off machine parts.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Metalwork",
+        "location": "Guimarães",
+        "reviewCount": "12+",
+        "rating": "5"
+      },
+      {
         "id": "locksmith-serralhariabranco",
         "name": "Serralharia Branco",
         "category": "Website",
@@ -9843,7 +9861,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "553 projects across 66 industries",
+    "projectCount": "554 projects across 66 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
