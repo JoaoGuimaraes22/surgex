@@ -8329,6 +8329,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-luispires",
+        "name": "Auto Luís Pires",
+        "category": "Website",
+        "image": "/portfolio/mechanic-luispires.webp",
+        "url": "https://demo-mechanic-luispires.vercel.app",
+        "description": "Bate-chapa, pintura, mecânica e pronto-socorro licenciado no Cruzamento do Alvendre, junto à A25, na Guarda.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Bate-chapa e Pintura",
+        "location": "Guarda",
+        "reviewCount": "40+",
+        "rating": "4.6"
+      },
+      {
         "id": "mechanic-freshmotive",
         "name": "Fresh Motive",
         "category": "Website",
@@ -10115,7 +10133,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "568 projetos em 67 setores",
+    "projectCount": "569 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

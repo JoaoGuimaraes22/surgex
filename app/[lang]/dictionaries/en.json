@@ -2025,6 +2025,24 @@
         "rating": "4.6"
       },
       {
+        "id": "mechanic-luispires",
+        "name": "Auto Luís Pires",
+        "category": "Website",
+        "image": "/portfolio/mechanic-luispires.webp",
+        "url": "https://demo-mechanic-luispires.vercel.app",
+        "description": "Body repair, paint, mechanics and a licensed breakdown truck at the Alvendre junction, by the A25 in Guarda.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Auto Body",
+        "location": "Guarda",
+        "reviewCount": "40+",
+        "rating": "4.6"
+      },
+      {
         "id": "mechanic-freshmotive",
         "name": "Fresh Motive",
         "category": "Website",
@@ -10110,7 +10128,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "568 projects across 67 industries",
+    "projectCount": "569 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
