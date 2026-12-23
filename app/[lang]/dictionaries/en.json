@@ -428,6 +428,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-amluxe",
+        "name": "AM Luxe Beauty",
+        "category": "Website",
+        "image": "/portfolio/estetica-amluxe.webp",
+        "url": "https://demo-estetica-amluxe.vercel.app",
+        "description": "Lash extensions, lash lift, brow lamination and HidraGloss by Andreia Martins in Infantado, Loures.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Loures",
+        "reviewCount": "25+",
+        "rating": "5"
+      },
+      {
         "id": "estetica-anacarina",
         "name": "Ana Carina Gabinete de Estética",
         "category": "Website",
@@ -9245,7 +9263,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "520 projects across 65 industries",
+    "projectCount": "521 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
