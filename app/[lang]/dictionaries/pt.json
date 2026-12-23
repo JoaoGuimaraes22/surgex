@@ -354,6 +354,24 @@
         "rating": "5"
       },
       {
+        "id": "hardware-alcobia",
+        "name": "Alcobia & Fernandes",
+        "category": "Website",
+        "image": "/portfolio/hardware-alcobia.webp",
+        "url": "https://demo-hardware-alcobia.vercel.app",
+        "description": "Loja de material de canalização, eletricidade e ferragens na Damaia, Amadora, desde 1985.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Drogaria & Ferragens",
+        "location": "Amadora",
+        "reviewCount": "36+",
+        "rating": "4.8"
+      },
+      {
         "id": "drogaria-jomarsil",
         "name": "Jomarsil",
         "category": "Website",
@@ -9623,7 +9641,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "541 projetos em 65 setores",
+    "projectCount": "542 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

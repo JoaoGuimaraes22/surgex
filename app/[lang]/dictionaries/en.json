@@ -2892,6 +2892,24 @@
         "rating": "5"
       },
       {
+        "id": "hardware-alcobia",
+        "name": "Alcobia & Fernandes",
+        "category": "Website",
+        "image": "/portfolio/hardware-alcobia.webp",
+        "url": "https://demo-hardware-alcobia.vercel.app",
+        "description": "Plumbing, electrical and hardware supplies in Damaia, Amadora, since 1985.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Hardware Store",
+        "location": "Amadora",
+        "reviewCount": "36+",
+        "rating": "4.8"
+      },
+      {
         "id": "drogaria-jomarsil",
         "name": "Jomarsil",
         "category": "Website",
@@ -9623,7 +9641,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "541 projects across 65 industries",
+    "projectCount": "542 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
