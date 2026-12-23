@@ -8931,6 +8931,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-cmvolivais",
+        "name": "CMVO - Centro Médico Veterinário dos Olivais",
+        "category": "Website",
+        "image": "/portfolio/vet-cmvolivais.webp",
+        "url": "https://demo-vet-cmvolivais.vercel.app",
+        "description": "Medicine, surgery, emergencies, home visits and grooming for dogs and cats in Olivais, Lisbon.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Lisboa",
+        "reviewCount": "86+",
+        "rating": "4.6"
+      },
+      {
         "id": "vet-cvloures",
         "name": "Consultorio Veterinário de Loures",
         "category": "Website",
@@ -10074,7 +10092,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "566 projects across 67 industries",
+    "projectCount": "567 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
