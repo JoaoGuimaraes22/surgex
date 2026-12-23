@@ -3,8 +3,9 @@ import {
   getDictionary,
   hasLocale,
   getBlogDictionary,
+  getServicesDictionary,
 } from "../../dictionaries";
-import { BLOG_ELSEWHERE, BLOG_LOCALE, getPostBySlug, getAllPosts } from "../../_lib/blog";
+import { BLOG_ELSEWHERE, BLOG_LOCALE, getPostBySlug, getAllPosts, nextPosts } from "../../_lib/blog";
 import ThemeProvider from "../../_components/theme-provider";
 import Navbar from "../../_components/navbar";
 import BackgroundSphere from "../../_components/background-sphere";
@@ -90,6 +91,9 @@ export default async function BlogPostPage({
 
   if (!post) notFound();
 
+  const { services } = await getServicesDictionary(lang);
+  const about = services[post.service as keyof typeof services];
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -130,6 +134,9 @@ export default async function BlogPostPage({
         <JsonLd data={breadcrumbJsonLd} />
         <BlogArticle
           post={post}
+          // The page's own title says what it sells; its short name («Ser Encontrado») does not.
+          service={about ? { href: `/${lang}/services/${post.service}`, name: about.meta.title.split(" | ")[0], description: about.shortDescription } : null}
+          next={nextPosts(post)}
           dict={{
             backToBlog: blogDict.backToBlog,
             publishedOn: blogDict.publishedOn,
@@ -137,6 +144,8 @@ export default async function BlogPostPage({
             minuteRead: blogDict.minuteRead,
             quickAnswerLabel: blogDict.quickAnswerLabel,
             updatedOn: blogDict.updatedOn,
+            serviceLabel: blogDict.serviceLabel,
+            nextLabel: blogDict.nextLabel,
             author: { name: dict.about.founder.name, role: dict.about.founder.role, bio: dict.about.founder.description, more: blogDict.aboutAuthor },
           }}
           lang={lang}

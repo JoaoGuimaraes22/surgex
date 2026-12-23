@@ -4,6 +4,7 @@ import { motion, useInView } from "motion/react";
 import { useRef } from "react";
 import Link from "next/link";
 import Faq from "./faq";
+import PostLinks, { type PostLink } from "./post-links";
 
 /* ---------- reusable sub-components ---------- */
 
@@ -366,8 +367,11 @@ function CtaSection({
 export default function ServiceLanding({
   service,
   lang,
+  guides,
   children,
 }: {
+  /** The posts about this service; none in a language without a blog. */
+  guides: { label: string; headline: string; posts: PostLink[] };
   /** Proof, when the service has it: after what is included. */
   children?: React.ReactNode;
   service: {
@@ -423,6 +427,14 @@ export default function ServiceLanding({
       <ProcessSection data={service.process} />
       <BenefitsSection data={service.benefits} />
       <Faq dict={service.faq} />
+      {guides.posts.length > 0 && (
+        <section className="relative z-[5] overflow-hidden px-10 py-24">
+          <SectionHeader label={guides.label} headline={guides.headline} />
+          <div className="max-w-3xl">
+            <PostLinks posts={guides.posts} lang={lang} />
+          </div>
+        </section>
+      )}
       <CtaSection data={service.cta} lang={lang} />
     </>
   );

@@ -15,5 +15,8 @@
   "allPosts": "Todos os Artigos",
   "noPosts": "Ainda sem artigos. Volte em breve.",
   "updatedOn": "Atualizado a",
-  "aboutAuthor": "Saber mais sobre quem escreve"
+  "aboutAuthor": "Saber mais sobre quem escreve",
+  "serviceLabel": "O serviço de que fala este artigo",
+  "nextLabel": "Ler a seguir",
+  "guides": { "label": "GUIAS", "headline": "Antes de decidir." }
 }

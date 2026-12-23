@@ -25,6 +25,7 @@ title: "Título do Artigo"
 description: "Descrição curta para SEO (120-155 caracteres)"
 date: "2026-04-07"
 category: "web-development"
+service: "online-presence"
 slug: "meu-novo-artigo"
 locale: "pt"
 readingTime: 7
@@ -46,6 +47,7 @@ Parágrafos, listas, links, código — tudo funciona.
 | `date` | Yes | Publish date, `YYYY-MM-DD` format |
 | `updated` | No | Last real change to the text, `YYYY-MM-DD` (sitemap and JSON-LD) |
 | `category` | Yes | Category slug (e.g. `web-development`, `ai-automation`, `seo`) |
+| `service` | Yes | The service page it leads to (`online-presence`, `get-found`, `customer-care`, `social-media`, `campaigns`): the post ends with it, and that page lists the post |
 | `slug` | Yes | URL slug for this locale |
 | `locale` | Yes | `pt` or `en` |
 | `readingTime` | No | Minutes to read (defaults to 5) |
@@ -60,7 +62,7 @@ Always create both PT and EN versions. They don't need to be literal translation
 ### 4. Before publishing
 
 - One post per subject: check SurgeX's page map first (ignite `clients/surgex/interno/mapa-paginas.md`). A post that goes away gets a line in `MERGED_POSTS` (`next.config.ts`).
-- Plain first person, no em dashes, our price said openly, a link to the service page and to the next post.
+- Plain first person, no em dashes, our price said openly, a link in the text to the service page and to a post on the same subject, in words that say where it leads (never «SurgeX» or «aqui»).
 - **No number without a source**, and nothing about "clients we work with" that did not happen: the ten posts merged on 2026-12-23 carried percentages nobody could trace.
 
 ### 5. Deploy

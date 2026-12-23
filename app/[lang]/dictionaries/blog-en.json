@@ -15,5 +15,8 @@
   "allPosts": "All Posts",
   "noPosts": "No posts yet. Check back soon.",
   "updatedOn": "Updated",
-  "aboutAuthor": "More about the author"
+  "aboutAuthor": "More about the author",
+  "serviceLabel": "The service this article is about",
+  "nextLabel": "Read next",
+  "guides": { "label": "GUIDES", "headline": "Before you decide." }
 }

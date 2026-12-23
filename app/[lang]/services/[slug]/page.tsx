@@ -3,6 +3,7 @@ import {
   getDictionary,
   hasLocale,
   getServicesDictionary,
+  getBlogDictionary,
 } from "../../dictionaries";
 import ThemeProvider from "../../_components/theme-provider";
 import BackgroundSphere from "../../_components/background-sphere";
@@ -12,6 +13,7 @@ import ChatWidget from "../../_components/chat-widget";
 import WhatsappButton from "../../_components/whatsapp-button";
 import ServiceLanding from "../../_components/service-landing";
 import ClientCases from "../../_components/client-cases";
+import { getAllPosts } from "../../_lib/blog";
 import JsonLd from "../../_components/json-ld";
 import { SITE_URL, buildBreadcrumb, breadcrumbLabel } from "../../_lib/seo";
 
@@ -91,6 +93,9 @@ export default async function ServiceDetailPage({
 
   if (!service) notFound();
 
+  const { guides } = await getBlogDictionary(lang);
+  const posts = getAllPosts(lang).filter((p) => p.service === slug).map(({ slug, title, description }) => ({ slug, title, description }));
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -134,7 +139,7 @@ export default async function ServiceDetailPage({
         <JsonLd data={jsonLd} />
         {faqJsonLd && <JsonLd data={faqJsonLd} />}
         <JsonLd data={breadcrumbJsonLd} />
-        <ServiceLanding service={service} lang={lang}>
+        <ServiceLanding service={service} lang={lang} guides={{ ...guides, posts }}>
           {slug === "online-presence" && <ClientCases dict={dict.cases} projects={dict.portfolio.projects} />}
         </ServiceLanding>
       </main>

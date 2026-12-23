@@ -2,6 +2,7 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import Link from "next/link";
 import Author from "./author";
+import PostLinks, { type PostLink } from "./post-links";
 import type { JSX } from "react";
 
 type Comp<T extends keyof JSX.IntrinsicElements> = (
@@ -76,9 +77,14 @@ const mdxComponents = {
 
 export default function BlogArticle({
   post,
+  service,
+  next,
   dict,
   lang,
 }: {
+  /** The page that sells what the post is about. */
+  service: { href: string; name: string; description: string } | null;
+  next: PostLink[];
   post: {
     title: string;
     description: string;
@@ -97,6 +103,8 @@ export default function BlogArticle({
     minuteRead: string;
     quickAnswerLabel: string;
     updatedOn: string;
+    serviceLabel: string;
+    nextLabel: string;
     author: { name: string; role: string; bio: string; more: string };
   };
   lang: string;
@@ -152,7 +160,24 @@ export default function BlogArticle({
         {/* MDX Content */}
         <MDXRemote source={post.content} components={mdxComponents} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
 
+        {service && (
+          <section className="mt-14 border border-foreground/20 p-6">
+            <h2 className="text-sm text-muted">{dict.serviceLabel}</h2>
+            <Link href={service.href} className="mt-2 inline-block text-xl font-light underline underline-offset-4 hover:text-muted">
+              {service.name}
+            </Link>
+            <p className="mt-3 text-base leading-relaxed text-muted">{service.description}</p>
+          </section>
+        )}
+
         <Author {...dict.author} lang={lang} />
+
+        {next.length > 0 && (
+          <section className="mt-14">
+            <h2 className="mb-4 text-xl font-light">{dict.nextLabel}</h2>
+            <PostLinks posts={next} lang={lang} />
+          </section>
+        )}
 
         {/* Back to Blog CTA */}
         <div className="mt-16">

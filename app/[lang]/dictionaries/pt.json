@@ -10246,6 +10246,10 @@
       "cityLabel": "MORADA",
       "city": "Praceta das Cravinas, 2775-652 Carcavelos",
       "country": "Portugal",
+      "cityPage": {
+        "label": "Sites que desenhámos em Carcavelos",
+        "href": "/pt/cities/carcavelos"
+      },
       "emailLabel": "EMAIL",
       "email": "contact@surgex.pt",
       "phoneLabel": "TELEFONE",
@@ -10437,22 +10441,44 @@
     "brand": "SURGEX",
     "version": "[v1.0]",
     "copyright": "© 2026 SurgeX. Todos os sistemas operacionais.",
+    "services": [
+      {
+        "label": "Criação de sites",
+        "href": "/pt/services/online-presence"
+      },
+      {
+        "label": "SEO local e pesquisa com IA",
+        "href": "/pt/services/get-found"
+      },
+      {
+        "label": "Chatbot e WhatsApp",
+        "href": "/pt/services/customer-care"
+      },
+      {
+        "label": "Gestão de redes sociais",
+        "href": "/pt/services/social-media"
+      },
+      {
+        "label": "Email marketing e campanhas",
+        "href": "/pt/services/campaigns"
+      }
+    ],
     "links": [
       {
         "label": "Serviços",
-        "href": "#services"
+        "href": "/pt/services"
       },
       {
         "label": "Preços",
-        "href": "#pricing"
+        "href": "/pt#pricing"
       },
       {
         "label": "Projetos",
-        "href": "#work"
+        "href": "/pt#work"
       },
       {
         "label": "Processo",
-        "href": "#process"
+        "href": "/pt#process"
       },
       {
         "label": "Como funciona",
@@ -10468,11 +10494,7 @@
       },
       {
         "label": "Contacto",
-        "href": "#contact"
-      },
-      {
-        "label": "Carcavelos",
-        "href": "/pt/cities/carcavelos"
+        "href": "/pt#contact"
       }
     ],
     "legal": [

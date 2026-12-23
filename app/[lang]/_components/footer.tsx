@@ -5,6 +5,8 @@ export default function Footer({
     brand: string;
     version: string;
     copyright: string;
+    /** What we sell, on every page: the way Google and people reach the pages that matter. */
+    services: { label: string; href: string }[];
     links: { label: string; href: string }[];
     legal?: { label: string; href: string }[];
     complaints: { label: string; href: string };
@@ -32,6 +34,18 @@ export default function Footer({
           ))}
         </nav>
       </div>
+
+      <nav className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-muted/20 pt-8">
+        {dict.services.map((link) => (
+          <a
+            key={link.href}
+            href={link.href}
+            className="text-sm text-foreground/70 transition-colors duration-300 hover:text-foreground"
+          >
+            {link.label}
+          </a>
+        ))}
+      </nav>
 
       {/* DL 156/2005, art. 5.º-B n.º 2: visible and set apart, so never among the small links. */}
       <a

@@ -15,6 +15,8 @@ export type BlogPostMeta = {
   image?: string;
   readingTime: number;
   quickAnswer?: string;
+  /** The service page it leads to (`services/<slug>`), which lists it back. */
+  service?: string;
 };
 
 export type BlogPost = BlogPostMeta & {
@@ -44,6 +46,7 @@ export function getAllPosts(locale: string): BlogPostMeta[] {
         image: data.image as string | undefined,
         readingTime: (data.readingTime as number) ?? 5,
         quickAnswer: data.quickAnswer as string | undefined,
+        service: data.service as string | undefined,
       };
     })
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
@@ -72,6 +75,7 @@ export function getPostBySlug(
         image: data.image as string | undefined,
         readingTime: (data.readingTime as number) ?? 5,
         quickAnswer: data.quickAnswer as string | undefined,
+        service: data.service as string | undefined,
         content,
       };
     }
@@ -83,3 +87,10 @@ export function getPostBySlug(
 export const BLOG_LOCALE = "pt";
 /** Where the language switch leads from any blog page. */
 export const BLOG_ELSEWHERE = { en: "/en" };
+
+/** What to read after a post: the ones about the same service, then the newest, so there are always two. */
+export function nextPosts(post: BlogPostMeta): BlogPostMeta[] {
+  const others = getAllPosts(post.locale).filter((p) => p.slug !== post.slug);
+  const same = others.filter((p) => p.service && p.service === post.service);
+  return [...same, ...others.filter((p) => !same.includes(p))].slice(0, Math.max(2, Math.min(same.length, 3)));
+}

@@ -29,6 +29,7 @@ export default function AboutPageExtras({
       cityLabel: string;
       city: string;
       country: string;
+      cityPage: { label: string; href: string };
       emailLabel: string;
       email: string;
       phoneLabel: string;
@@ -139,6 +140,11 @@ export default function AboutPageExtras({
                 <dt className="text-foreground/60">{dict.location.cityLabel}</dt>
                 <dd className="mt-1 text-foreground">
                   {dict.location.city}, {dict.location.country}
+                </dd>
+                <dd className="mt-1">
+                  <Link href={dict.location.cityPage.href} className="text-foreground/70 underline underline-offset-4 hover:text-foreground">
+                    {dict.location.cityPage.label}
+                  </Link>
                 </dd>
               </div>
               <div>
