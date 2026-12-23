@@ -302,6 +302,24 @@
         "rating": "3.6"
       },
       {
+        "id": "accounting-contalegria",
+        "name": "Contalegria",
+        "category": "Website",
+        "image": "/portfolio/accounting-contalegria.webp",
+        "url": "https://demo-accounting-contalegria.vercel.app",
+        "description": "Accounting office at 879 Rua da Alegria, Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Accounting",
+        "location": "Porto",
+        "reviewCount": "2+",
+        "rating": "5"
+      },
+      {
         "id": "contabilidade-joc",
         "name": "JOC Contabilidade",
         "category": "Website",
@@ -9515,7 +9533,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "535 projects across 65 industries",
+    "projectCount": "536 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

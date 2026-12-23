@@ -9211,6 +9211,24 @@
         "rating": "3.6"
       },
       {
+        "id": "accounting-contalegria",
+        "name": "Contalegria",
+        "category": "Website",
+        "image": "/portfolio/accounting-contalegria.webp",
+        "url": "https://demo-accounting-contalegria.vercel.app",
+        "description": "Gabinete de contabilidade no Porto, no 879 da Rua da Alegria.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Contabilidade",
+        "location": "Porto",
+        "reviewCount": "2+",
+        "rating": "5"
+      },
+      {
         "id": "accounting-alejandramendes",
         "name": "Alejandra Mendes",
         "category": "Website",
@@ -9515,7 +9533,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "535 projetos em 65 setores",
+    "projectCount": "536 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
