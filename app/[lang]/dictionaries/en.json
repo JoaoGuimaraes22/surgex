@@ -6087,6 +6087,24 @@
         "rating": "5"
       },
       {
+        "id": "music-josesequeira",
+        "name": "José Sequeira",
+        "category": "Website",
+        "image": "/portfolio/music-josesequeira.webp",
+        "url": "https://demo-music-josesequeira.vercel.app",
+        "description": "Guitar lessons from the first string to your first solo, and a studio to record, produce and mix.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Music School",
+        "location": "Loures",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "music-orfeaovaladares",
         "name": "Orfeão de Valadares",
         "category": "Website",
@@ -10200,7 +10218,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "573 projects across 67 industries",
+    "projectCount": "574 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

@@ -3376,6 +3376,24 @@
         "rating": "5"
       },
       {
+        "id": "music-josesequeira",
+        "name": "José Sequeira",
+        "category": "Website",
+        "image": "/portfolio/music-josesequeira.webp",
+        "url": "https://demo-music-josesequeira.vercel.app",
+        "description": "Aulas de guitarra, da primeira corda ao primeiro solo, e estúdio para gravar, produzir e misturar.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Escola de Música",
+        "location": "Loures",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "music-orfeaovaladares",
         "name": "Orfeão de Valadares",
         "category": "Website",
@@ -10205,7 +10223,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "573 projetos em 67 setores",
+    "projectCount": "574 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
