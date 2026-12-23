@@ -6904,6 +6904,24 @@
         "rating": "4.4"
       },
       {
+        "id": "vet-animalpark",
+        "name": "AnimalPark, Clínica Veterinária da Sé",
+        "category": "Website",
+        "image": "/portfolio/vet-animalpark.webp",
+        "url": "https://demo-vet-animalpark.vercel.app",
+        "description": "Vet clinic in Castelo Branco for dogs, cats and exotic pets, with Dr. Humberto Pires.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Castelo Branco",
+        "reviewCount": "113+",
+        "rating": "4.9"
+      },
+      {
         "id": "vet-caopanhia",
         "name": "Aqui Há Gato e Cãopanhia",
         "category": "Website",
@@ -9389,7 +9407,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "528 projects across 65 industries",
+    "projectCount": "529 projects across 65 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
