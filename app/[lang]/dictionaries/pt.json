@@ -3842,6 +3842,24 @@
         "rating": "4.3"
       },
       {
+        "id": "realestate-patriciavieira",
+        "name": "Patrícia Vieira - Mediação Imobiliária",
+        "category": "Website",
+        "image": "/portfolio/realestate-patriciavieira.webp",
+        "url": "https://demo-realestate-patriciavieira.vercel.app",
+        "description": "Imobiliária com loja no centro da Maia.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Imobiliária",
+        "location": "Maia",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "locksmith-arranjos",
         "name": "Arranjos e Companhia Algés",
         "category": "Website",
@@ -9695,7 +9713,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "545 projetos em 65 setores",
+    "projectCount": "546 projetos em 65 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
