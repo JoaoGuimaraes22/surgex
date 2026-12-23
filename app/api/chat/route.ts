@@ -43,7 +43,7 @@ Pricing (public, final — VAT not applicable):
 - No lock-in: from month 4 cancel any time with 30 days' notice; the setup, once billed, is not refundable. No discounts on the monthly fee; never describe the site or setup as free
 
 Key facts:
-- 140+ projects delivered across 40+ niches (restaurants, clinics, salons, gyms, dentists, vets, auto services, shops, professional services)
+- Client sites live: Atelier Lá Mi Ré (music school), Me & You (wedding musicians), Bloom Vet (vet), Cartas de Mim para Ti (motherhood blog). The other projects on the site are demos we made to show a business how its site could look: never call them clients
 - Average website delivery in 48 hours; faster than a traditional agency and at a fraction of the price
 - Every project includes a revision period — we refine until the client is satisfied
 

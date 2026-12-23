@@ -4,7 +4,10 @@ type ServiceItem = { title: string; description: string; href: string };
 
 export default function AboutPageExtras({
   dict,
+  children,
 }: {
+  /** Who we are and the clients: right after the opening. */
+  children?: React.ReactNode;
   dict: {
     hero: {
       label: string;
@@ -55,6 +58,8 @@ export default function AboutPageExtras({
           {dict.hero.subheadline}
         </p>
       </section>
+
+      {children}
 
       <section className="relative z-[5] overflow-hidden px-10 py-16">
         <div className="mb-12">

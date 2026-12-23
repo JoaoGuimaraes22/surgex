@@ -18,6 +18,7 @@ import {
   bcp47Locale,
   buildBreadcrumb,
   breadcrumbLabel,
+  founderNode,
 } from "../../_lib/seo";
 
 const siteUrl = SITE_URL;
@@ -96,11 +97,7 @@ export default async function BlogPostPage({
     description: post.description,
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
-    author: {
-      "@type": "Organization",
-      name: "SurgeX",
-      url: siteUrl,
-    },
+    author: founderNode(lang, dict.about.founder),
     publisher: {
       "@type": "Organization",
       name: "SurgeX",
@@ -139,6 +136,8 @@ export default async function BlogPostPage({
             category: blogDict.category,
             minuteRead: blogDict.minuteRead,
             quickAnswerLabel: blogDict.quickAnswerLabel,
+            updatedOn: blogDict.updatedOn,
+            author: { name: dict.about.founder.name, role: dict.about.founder.role, bio: dict.about.founder.description, more: blogDict.aboutAuthor },
           }}
           lang={lang}
         />

@@ -10117,8 +10117,8 @@
     "headline": "Who We Are.",
     "founder": {
       "name": "Sebastião Guimarães",
-      "role": "Founder & AI Engineer",
-      "description": "Engineer turned agency founder. I build the whole marketing engine personally — the website, the listings, the customer care, the content. When you work with SurgeX, you work with me directly. No layers, no miscommunication.",
+      "role": "Founder of SurgeX",
+      "description": "I am an engineer and I build websites for small businesses. I look after the site, the Google profile and the changes you ask for. When you write to SurgeX, I am the one who answers.",
       "status": "ACTIVE"
     },
     "network": {
@@ -10144,7 +10144,7 @@
     "hero": {
       "label": "ABOUT",
       "headline": "About SurgeX.",
-      "subheadline": "A Lisbon-based digital marketing agency, founded and run by Sebastião Guimarães. We put local businesses online and bring them customers — website, Google Maps, SEO, automatic customer care, social media and campaigns — all built with AI, so it costs a fraction of the usual."
+      "subheadline": "We are a small agency founded by Sebastião Guimarães. We build websites for businesses all over Portugal and look after what comes next: Google, customer care, social media and campaigns."
     },
     "whatWeDo": {
       "label": "WHAT WE DO",
@@ -10194,7 +10194,7 @@
     },
     "connect": {
       "label": "CONNECT",
-      "headline": "Verified profiles.",
+      "headline": "Where to find us.",
       "description": "Same SurgeX everywhere. These are the official channels — anything else isn't us.",
       "links": [
         {
@@ -10304,20 +10304,20 @@
     "headline": "By the Numbers.",
     "items": [
       {
-        "value": "140+",
-        "label": "Projects Delivered"
+        "value": "4",
+        "label": "Client sites online"
       },
       {
         "value": "48h",
-        "label": "Avg. Delivery"
-      },
-      {
-        "value": "40+",
-        "label": "Niches Covered"
+        "label": "To have the site ready"
       },
       {
         "value": "€35",
-        "label": "A Month, From"
+        "label": "A month"
+      },
+      {
+        "value": "0",
+        "label": "Months of lock-in"
       }
     ]
   },
@@ -10439,6 +10439,34 @@
       "How much does it cost?",
       "How do I show up on Google Maps?",
       "I want to get started"
+    ]
+  },
+  "cases": {
+    "label": "CLIENTS",
+    "headline": "Sites we built that are online.",
+    "description": "Real businesses, on their own domains. Open each one and see.",
+    "visit": "See",
+    "items": [
+      {
+        "id": "music-lamire",
+        "name": "Atelier Lá Mi Ré",
+        "description": "Music school in Agualva-Cacém. The site shows the lessons with their prices, for all ages, and answers what students ask most. In Portuguese and English, online since October 2026."
+      },
+      {
+        "id": "music-meyou",
+        "name": "Me & You",
+        "description": "A couple of musicians who play at weddings in and around Lisbon. The site has the moments of the day, the starting prices and a page just for church music. Online since October 2026."
+      },
+      {
+        "id": "vet-bloomvet",
+        "name": "Bloom Vet",
+        "description": "Vet practice in Telheiras, Lisbon, for cats and dogs. The site shows the services, the address and how to book, in Portuguese and English. Online since December 2026."
+      },
+      {
+        "id": "rita-blog",
+        "name": "Cartas de Mim para Ti",
+        "description": "A blog about motherhood. The site has its own editor, so the author writes and publishes without needing us. Online since July 2026."
+      }
     ]
   }
 }

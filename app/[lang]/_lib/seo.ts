@@ -29,6 +29,22 @@ export function schemaIds(lang: string) {
   };
 }
 
+export const FOUNDER_PHOTO = "/sebastiao-guimaraes.webp";
+export const FOUNDER_LINKEDIN = "https://www.linkedin.com/in/jo%C3%A3o-sebasti%C3%A3o-guimar%C3%A3es-4abaa7197/";
+
+/** The founder as the author of what the site says: one person, one `@id`, on the About page and on every post. */
+export function founderNode(lang: string, founder: { name: string; role: string }) {
+  return {
+    "@type": "Person",
+    "@id": schemaIds(lang).founder,
+    name: founder.name,
+    jobTitle: founder.role,
+    url: `${SITE_URL}/${lang}/about`,
+    image: `${SITE_URL}${FOUNDER_PHOTO}`,
+    sameAs: [FOUNDER_LINKEDIN],
+  };
+}
+
 export type BreadcrumbItem = {
   name: string;
   path: string;
