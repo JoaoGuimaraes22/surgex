@@ -6445,6 +6445,24 @@
         "rating": "5"
       },
       {
+        "id": "physio-bodycharged",
+        "name": "Body Charged - Fisioterapia",
+        "category": "Website",
+        "image": "/portfolio/physio-bodycharged.webp",
+        "url": "https://demo-physio-bodycharged.vercel.app",
+        "description": "Physiotherapy in Almada with Sílvia Monteiro: pain, breathing, babies, pelvic floor and insoles.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Physiotherapy",
+        "location": "Almada",
+        "reviewCount": "52+",
+        "rating": "5"
+      },
+      {
         "id": "physio-fisidermus",
         "name": "FisiDermus",
         "category": "Website",
@@ -10362,7 +10380,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "582 projects across 67 industries",
+    "projectCount": "583 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

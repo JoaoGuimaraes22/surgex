@@ -3698,6 +3698,24 @@
         "rating": "5"
       },
       {
+        "id": "physio-bodycharged",
+        "name": "Body Charged - Fisioterapia",
+        "category": "Website",
+        "image": "/portfolio/physio-bodycharged.webp",
+        "url": "https://demo-physio-bodycharged.vercel.app",
+        "description": "Fisioterapia em Almada com Sílvia Monteiro: dor, respiratória, bebés, pavimento pélvico e palmilhas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Fisioterapia",
+        "location": "Almada",
+        "reviewCount": "52+",
+        "rating": "5"
+      },
+      {
         "id": "physio-fisidermus",
         "name": "FisiDermus",
         "category": "Website",
@@ -10367,7 +10385,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "582 projetos em 67 setores",
+    "projectCount": "583 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
