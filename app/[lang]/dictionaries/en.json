@@ -5815,6 +5815,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-noname",
+        "name": "NoName Car Service",
+        "category": "Website",
+        "image": "/portfolio/mechanic-noname.webp",
+        "url": "https://demo-mechanic-noname.vercel.app",
+        "description": "Car workshop in Guarda: electronic diagnosis, brakes, batteries, air conditioning, servicing and accessories.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Guarda",
+        "reviewCount": "41+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-nunotavares",
         "name": "Nuno P. Tavares Automóveis",
         "category": "Website",
@@ -10922,7 +10940,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "613 projects across 68 industries",
+    "projectCount": "614 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

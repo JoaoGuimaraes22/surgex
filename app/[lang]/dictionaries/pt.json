@@ -2906,6 +2906,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-noname",
+        "name": "NoName Car Service",
+        "category": "Website",
+        "image": "/portfolio/mechanic-noname.webp",
+        "url": "https://demo-mechanic-noname.vercel.app",
+        "description": "Oficina automóvel na Guarda: diagnóstico eletrónico, travões, baterias, ar condicionado, revisões e acessórios.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Oficina Mecânica",
+        "location": "Guarda",
+        "reviewCount": "41+",
+        "rating": "4.5"
+      },
+      {
         "id": "mechanic-nunotavares",
         "name": "Nuno P. Tavares Automóveis",
         "category": "Website",
@@ -10927,7 +10945,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "613 projetos em 68 setores",
+    "projectCount": "614 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
