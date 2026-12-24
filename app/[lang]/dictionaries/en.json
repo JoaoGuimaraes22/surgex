@@ -9793,6 +9793,24 @@
         "rating": "4.7"
       },
       {
+        "id": "vet-curaevet",
+        "name": "Curae Vet",
+        "category": "Website",
+        "image": "/portfolio/vet-curaevet.webp",
+        "url": "https://demo-vet-curaevet.vercel.app",
+        "description": "Vet clinic in Campo de Ourique, Lisbon: three floors, separate waiting rooms for cats and dogs, 24-hour emergency line.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Lisboa",
+        "reviewCount": "109+",
+        "rating": "4.5"
+      },
+      {
         "id": "vet-cvet",
         "name": "CVET - Centro Veterinário da Guarda",
         "category": "Website",
@@ -10958,7 +10976,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "615 projects across 68 industries",
+    "projectCount": "616 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

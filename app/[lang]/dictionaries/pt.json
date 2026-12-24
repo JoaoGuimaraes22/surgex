@@ -6866,6 +6866,24 @@
         "rating": "4.7"
       },
       {
+        "id": "vet-curaevet",
+        "name": "Curae Vet",
+        "category": "Website",
+        "image": "/portfolio/vet-curaevet.webp",
+        "url": "https://demo-vet-curaevet.vercel.app",
+        "description": "Clínica veterinária em Campo de Ourique: três pisos, salas de espera separadas para cães e gatos, urgências 24 horas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Lisboa",
+        "reviewCount": "109+",
+        "rating": "4.5"
+      },
+      {
         "id": "vet-cvet",
         "name": "CVET - Centro Veterinário da Guarda",
         "category": "Website",
@@ -10963,7 +10981,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "615 projetos em 68 setores",
+    "projectCount": "616 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
