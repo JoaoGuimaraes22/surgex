@@ -4285,6 +4285,24 @@
         "rating": "4.8"
       },
       {
+        "id": "locksmith-helpdaschaves",
+        "name": "Help das Chaves",
+        "category": "Website",
+        "image": "/portfolio/locksmith-helpdaschaves.webp",
+        "url": "https://demo-locksmith-helpdaschaves.vercel.app",
+        "description": "24-hour locksmith in Lisbon and Setúbal: doors opened, locks changed, car keys coded.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Locksmith",
+        "location": "Odivelas",
+        "reviewCount": "27+",
+        "rating": "4.9"
+      },
+      {
         "id": "chaves-misterchaves",
         "name": "Mister Chaves",
         "category": "Website",
@@ -10904,7 +10922,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "612 projects across 68 industries",
+    "projectCount": "613 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

@@ -1376,6 +1376,24 @@
         "rating": "4.8"
       },
       {
+        "id": "locksmith-helpdaschaves",
+        "name": "Help das Chaves",
+        "category": "Website",
+        "image": "/portfolio/locksmith-helpdaschaves.webp",
+        "url": "https://demo-locksmith-helpdaschaves.vercel.app",
+        "description": "Chaveiro 24 horas em Lisboa e Setúbal: abertura de portas, troca de fechaduras e chaves de carro.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Chaveiro",
+        "location": "Odivelas",
+        "reviewCount": "27+",
+        "rating": "4.9"
+      },
+      {
         "id": "chaves-misterchaves",
         "name": "Mister Chaves",
         "category": "Website",
@@ -10909,7 +10927,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "612 projetos em 68 setores",
+    "projectCount": "613 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
