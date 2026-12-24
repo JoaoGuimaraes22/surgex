@@ -13,7 +13,7 @@ export default function Footer({
   };
 }) {
   return (
-    <footer className="relative z-[5] overflow-hidden border-t border-muted/20 px-6 pt-12 pb-32 md:px-10">
+    <footer className="relative z-[5] overflow-hidden border-t border-line/20 px-6 pt-12 pb-32 md:px-10">
       <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
         {/* Brand */}
         <div className="text-sm font-bold uppercase tracking-[4px]">
@@ -35,7 +35,7 @@ export default function Footer({
         </nav>
       </div>
 
-      <nav className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-muted/20 pt-8">
+      <nav className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-line/20 pt-8">
         {dict.services.map((link) => (
           <a
             key={link.href}
@@ -68,7 +68,7 @@ export default function Footer({
               <a
                 key={link.href}
                 href={link.href}
-                className="font-mono text-[8px] uppercase tracking-[2px] text-muted/60 transition-colors duration-300 hover:text-muted"
+                className="font-mono text-[8px] uppercase tracking-[2px] text-muted transition-colors duration-300 hover:text-foreground"
               >
                 {link.label}
               </a>

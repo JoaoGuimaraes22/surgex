@@ -42,7 +42,7 @@ function PricingCard({
       className={`group relative border p-10 ${inView ? "is-active" : ""} ${
         isRecommended
           ? "border-foreground/40"
-          : "border-muted/20"
+          : "border-line/20"
       }`}
     >
       <div className="flex items-center justify-between">
@@ -74,7 +74,7 @@ function PricingCard({
         </span>
       </div>
 
-      <div className="my-6 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-muted md:group-hover:w-full md:group-hover:bg-foreground" />
+      <div className="my-6 h-px w-12 bg-line transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-line md:group-hover:w-full md:group-hover:bg-foreground" />
 
       <p className="text-sm leading-relaxed text-muted">
         {plan.description}
@@ -84,7 +84,7 @@ function PricingCard({
         {plan.features.map((f) => (
           <li
             key={f}
-            className="border border-muted/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted transition-colors duration-300 group-hover:border-foreground/20 group-hover:text-foreground group-[.is-active]:border-foreground/20 group-[.is-active]:text-foreground md:group-[.is-active]:border-muted/30 md:group-[.is-active]:text-muted md:group-hover:border-foreground/20 md:group-hover:text-foreground"
+            className="border border-line/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted transition-colors duration-300 group-hover:border-foreground/20 group-hover:text-foreground group-[.is-active]:border-foreground/20 group-[.is-active]:text-foreground md:group-[.is-active]:border-line/30 md:group-[.is-active]:text-muted md:group-hover:border-foreground/20 md:group-hover:text-foreground"
           >
             {f}
           </li>
@@ -157,7 +157,7 @@ export default function Pricing({
           <span className="text-xs uppercase tracking-[3px] text-muted transition-colors duration-300 group-hover:text-foreground">
             {dict.more.label}
           </span>
-          <div className="h-px w-[40px] bg-muted transition-all duration-300 group-hover:w-[80px] group-hover:bg-foreground" />
+          <div className="h-px w-[40px] bg-line transition-all duration-300 group-hover:w-[80px] group-hover:bg-foreground" />
         </Link>
         <a
           href="#contact"

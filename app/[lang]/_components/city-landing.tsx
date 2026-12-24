@@ -107,7 +107,7 @@ export default function CityLanding({
           >
             {dict.projectsHeadline}
           </h2>
-          <div className="mt-4 h-px w-full bg-muted/20" />
+          <div className="mt-4 h-px w-full bg-line/20" />
         </motion.div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -121,7 +121,7 @@ export default function CityLanding({
             >
               <Link
                 href={`/${lang}/projects/${project.id}`}
-                className="group relative block aspect-[4/3] overflow-hidden border border-muted/20 bg-muted/5"
+                className="group relative block aspect-[4/3] overflow-hidden border border-line/20 bg-line/5"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -163,7 +163,7 @@ export default function CityLanding({
         </div>
 
         {/* Demo disclaimer (legal) */}
-        <p className="mt-10 max-w-2xl font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted/60">
+        <p className="mt-10 max-w-2xl font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted">
           {dict.disclaimer}
         </p>
       </section>
@@ -171,7 +171,7 @@ export default function CityLanding({
       {/* CTA */}
       <section className="relative z-[5] overflow-hidden px-6 pb-32 md:px-10">
         <motion.div
-          className="flex flex-col items-center justify-center py-20 border border-muted/20 bg-muted/5"
+          className="flex flex-col items-center justify-center py-20 border border-line/20 bg-line/5"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

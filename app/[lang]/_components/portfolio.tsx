@@ -70,7 +70,7 @@ export default function Portfolio({
           >
             <Link
               href={`/${lang}/projects/${project.id}`}
-              className="group relative block aspect-[4/3] overflow-hidden border border-muted/20 bg-muted/5"
+              className="group relative block aspect-[4/3] overflow-hidden border border-line/20 bg-line/5"
             >
               {/* Project image */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -119,7 +119,7 @@ export default function Portfolio({
       </div>
 
       {/* Demo disclaimer (legal) */}
-      <p className="mx-auto mt-12 max-w-2xl text-center font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted/60">
+      <p className="mx-auto mt-12 max-w-2xl text-center font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted">
         {dict.disclaimer}
       </p>
 

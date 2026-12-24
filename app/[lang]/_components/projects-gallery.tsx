@@ -74,7 +74,7 @@ function ProjectCard({
     >
       <Link
         href={`/${lang}/projects/${project.id}`}
-        className="group relative block aspect-[4/3] overflow-hidden border border-muted/20 bg-muted/5"
+        className="group relative block aspect-[4/3] overflow-hidden border border-line/20 bg-line/5"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -194,16 +194,16 @@ export default function ProjectsGallery({
         <p className="mt-6 max-w-lg text-sm leading-relaxed text-muted">
           {dict.description}
         </p>
-        <span className="mt-3 block font-mono text-[10px] uppercase tracking-[2px] text-foreground/50">
+        <span className="mt-3 block font-mono text-[10px] uppercase tracking-[2px] text-foreground/60">
           {dict.projectCount}
         </span>
-        <p className="mt-6 max-w-lg font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted/60">
+        <p className="mt-6 max-w-lg font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted">
           {dict.disclaimer}
         </p>
 
         {/* City filter */}
         <div className="mt-8">
-          <span className="mb-2 block font-mono text-[8px] uppercase tracking-[2px] text-muted/60">
+          <span className="mb-2 block font-mono text-[8px] uppercase tracking-[2px] text-muted">
             {dict.cityFilterLabel}
           </span>
           <div className="flex flex-wrap gap-2">
@@ -212,7 +212,7 @@ export default function ProjectsGallery({
               className={`rounded-full border px-3 py-1 font-mono text-[9px] uppercase tracking-[1.5px] transition-all duration-200 ${
                 !cityFilter
                   ? "border-foreground/30 text-foreground bg-foreground/5"
-                  : "border-muted/20 text-muted/60 hover:text-foreground/70 hover:border-muted/40"
+                  : "border-line/20 text-muted hover:text-foreground/70 hover:border-line/40"
               }`}
             >
               {dict.cityFilterAll}
@@ -224,7 +224,7 @@ export default function ProjectsGallery({
                 className={`rounded-full border px-3 py-1 font-mono text-[9px] uppercase tracking-[1.5px] transition-all duration-200 ${
                   cityFilter === city
                     ? "border-foreground/30 text-foreground bg-foreground/5"
-                    : "border-muted/20 text-muted/60 hover:text-foreground/70 hover:border-muted/40"
+                    : "border-line/20 text-muted hover:text-foreground/70 hover:border-line/40"
                 }`}
               >
                 {city} ({count})
@@ -253,7 +253,7 @@ export default function ProjectsGallery({
             <p className="text-sm text-muted mb-6">
               {dict.categories.webDevelopment.description}
             </p>
-            <div className="h-px w-full bg-muted/20" />
+            <div className="h-px w-full bg-line/20" />
           </motion.div>
 
           {/* Niche groups */}
@@ -272,7 +272,7 @@ export default function ProjectsGallery({
                     {niche}
                   </h3>
                 </div>
-                <span className="font-mono text-[9px] text-muted/50">
+                <span className="font-mono text-[9px] text-muted">
                   {projects.length}
                 </span>
               </motion.div>
@@ -313,12 +313,12 @@ export default function ProjectsGallery({
             <p className="text-sm text-muted mb-6">
               {dict.categories.automations.description}
             </p>
-            <div className="h-px w-full bg-muted/20" />
+            <div className="h-px w-full bg-line/20" />
           </motion.div>
 
           {/* Coming soon state */}
           <motion.div
-            className="flex flex-col items-center justify-center py-20 border border-dashed border-muted/20 bg-muted/5"
+            className="flex flex-col items-center justify-center py-20 border border-dashed border-line/20 bg-line/5"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}

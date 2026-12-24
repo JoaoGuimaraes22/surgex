@@ -34,7 +34,7 @@ function ProcessCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.6, delay: i * 0.1 }}
-      className={`group relative border border-muted/20 p-10 ${inView ? "is-active" : ""}`}
+      className={`group relative border border-line/20 p-10 ${inView ? "is-active" : ""}`}
     >
       <div className="flex items-center justify-between">
         <span className="font-mono text-[10px] tracking-[2px] text-muted">
@@ -49,7 +49,7 @@ function ProcessCard({
         {step.title}
       </h3>
 
-      <div className="my-5 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-muted md:group-hover:w-full md:group-hover:bg-foreground" />
+      <div className="my-5 h-px w-12 bg-line transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-line md:group-hover:w-full md:group-hover:bg-foreground" />
 
       <p className="text-sm leading-relaxed text-muted">
         {step.description}
@@ -103,7 +103,7 @@ export default function Process({
           <span className="text-xs uppercase tracking-[3px] text-muted transition-colors duration-300 group-hover:text-foreground">
             {dict.more.label}
           </span>
-          <div className="h-px w-[40px] bg-muted transition-all duration-300 group-hover:w-[80px] group-hover:bg-foreground" />
+          <div className="h-px w-[40px] bg-line transition-all duration-300 group-hover:w-[80px] group-hover:bg-foreground" />
       </Link>
     </section>
   );

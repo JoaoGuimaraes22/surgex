@@ -86,7 +86,7 @@ export default function Contact({
               name="name"
               required
               placeholder={dict.fields.namePlaceholder}
-              className="w-full border-b border-muted/30 bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors duration-300 placeholder:text-muted/50 focus:border-foreground"
+              className="w-full border-b border-line/30 bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors duration-300 placeholder:text-muted focus:border-foreground"
             />
           </div>
 
@@ -99,7 +99,7 @@ export default function Contact({
               name="email"
               required
               placeholder={dict.fields.emailPlaceholder}
-              className="w-full border-b border-muted/30 bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors duration-300 placeholder:text-muted/50 focus:border-foreground"
+              className="w-full border-b border-line/30 bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors duration-300 placeholder:text-muted focus:border-foreground"
             />
           </div>
 
@@ -112,7 +112,7 @@ export default function Contact({
               rows={4}
               required
               placeholder={dict.fields.messagePlaceholder}
-              className="w-full resize-none border-b border-muted/30 bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors duration-300 placeholder:text-muted/50 focus:border-foreground"
+              className="w-full resize-none border-b border-line/30 bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors duration-300 placeholder:text-muted focus:border-foreground"
             />
           </div>
 
@@ -163,7 +163,7 @@ export default function Contact({
             </div>
           </div>
 
-          <div className="mt-12 border border-muted/20 p-6">
+          <div className="mt-12 border border-line/20 p-6">
             <span className="font-mono text-[8px] uppercase tracking-[2px] text-muted">
               SYSTEM_STATUS:
             </span>

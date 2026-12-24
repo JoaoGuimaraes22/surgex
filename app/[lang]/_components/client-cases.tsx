@@ -21,7 +21,7 @@ export default function ClientCases({ dict, projects }: { dict: CasesDict; proje
           const p = projects.find((x) => x.id === c.id);
           if (!p) return null;
           return (
-            <a key={c.id} href={p.url} target="_blank" rel="noopener" className="group block border border-muted/20 transition-colors duration-300 hover:border-foreground/40">
+            <a key={c.id} href={p.url} target="_blank" rel="noopener" className="group block border border-line/20 transition-colors duration-300 hover:border-foreground/40">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={p.image} alt={c.name} loading="lazy" className="aspect-[16/10] w-full object-cover object-top" />
               <div className="p-6">

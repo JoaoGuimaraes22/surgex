@@ -42,7 +42,7 @@ function ServiceCard({
     >
       <Link
         href={`/${lang}/services/${item.id}`}
-        className={`group relative block border border-muted/20 p-10 ${inView ? "is-active" : ""}`}
+        className={`group relative block border border-line/20 p-10 ${inView ? "is-active" : ""}`}
       >
         <span className="font-mono text-[10px] tracking-[2px] text-muted">
           ({item.tag})
@@ -52,7 +52,7 @@ function ServiceCard({
           {item.title}
         </h3>
 
-        <div className="my-6 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-muted md:group-hover:w-full md:group-hover:bg-foreground" />
+        <div className="my-6 h-px w-12 bg-line transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-line md:group-hover:w-full md:group-hover:bg-foreground" />
 
         <p className="text-sm leading-relaxed text-muted">
           {item.description}
@@ -62,7 +62,7 @@ function ServiceCard({
           {item.features.map((f) => (
             <li
               key={f}
-              className="border border-muted/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted transition-colors duration-300 group-hover:border-foreground/20 group-hover:text-foreground group-[.is-active]:border-foreground/20 group-[.is-active]:text-foreground md:group-[.is-active]:border-muted/30 md:group-[.is-active]:text-muted md:group-hover:border-foreground/20 md:group-hover:text-foreground"
+              className="border border-line/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted transition-colors duration-300 group-hover:border-foreground/20 group-hover:text-foreground group-[.is-active]:border-foreground/20 group-[.is-active]:text-foreground md:group-[.is-active]:border-line/30 md:group-[.is-active]:text-muted md:group-hover:border-foreground/20 md:group-hover:text-foreground"
             >
               {f}
             </li>

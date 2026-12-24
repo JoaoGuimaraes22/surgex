@@ -101,7 +101,7 @@ export default function Hero({
       </div>
 
       {/* Sidebar vertical text */}
-      <div className="fixed right-10 top-1/2 z-[5] hidden -translate-y-1/2 border-r border-muted/50 pr-[10px] text-[10px] uppercase tracking-[8px] text-muted [writing-mode:vertical-rl] md:block">
+      <div className="fixed right-10 top-1/2 z-[5] hidden -translate-y-1/2 border-r border-line/50 pr-[10px] text-[10px] uppercase tracking-[8px] text-muted [writing-mode:vertical-rl] md:block">
         {dict.sidebar}
       </div>
 

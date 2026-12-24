@@ -26,7 +26,7 @@ export default function Stats({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: i * 0.1 }}
-            className="border border-muted/20 p-8 text-center md:p-12"
+            className="border border-line/20 p-8 text-center md:p-12"
           >
             <div
               className="font-sans font-extralight tracking-[-2px]"

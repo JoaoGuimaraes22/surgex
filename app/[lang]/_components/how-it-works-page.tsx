@@ -41,7 +41,7 @@ export default function HowItWorksPage({ dict, clients, lang }: { dict: HowItWor
       <section className="relative z-[5] overflow-hidden px-10 pb-24">
         <div className="grid gap-px md:grid-cols-2">
           {[dict.monthly, dict.setup].map((b) => (
-            <div key={b.tag} className="border border-muted/20 p-8">
+            <div key={b.tag} className="border border-line/20 p-8">
               <span className="font-mono text-[10px] tracking-[2px] text-muted">({b.tag})</span>
               <h2 className="mt-3 text-xl font-light tracking-[-0.3px]">{b.title}</h2>
               <ul className="mt-6 space-y-3 text-sm leading-relaxed">
@@ -63,7 +63,7 @@ export default function HowItWorksPage({ dict, clients, lang }: { dict: HowItWor
         <h2 className="mt-4 text-2xl font-extralight tracking-[-0.5px] md:text-3xl">{dict.faqHeadline}</h2>
         <dl className="mt-10 max-w-3xl">
           {dict.faq.map((q, i) => (
-            <div key={q.question} className="border-b border-muted/20 py-6">
+            <div key={q.question} className="border-b border-line/20 py-6">
               <dt className="flex items-baseline gap-4 text-base font-light tracking-[-0.3px]">
                 <span className="font-mono text-[10px] tracking-[2px] text-muted">({String(i + 1).padStart(2, "0")})</span>
                 {q.question}
@@ -92,7 +92,7 @@ export default function HowItWorksPage({ dict, clients, lang }: { dict: HowItWor
           <h2 className="mt-4 text-2xl font-extralight tracking-[-0.5px] md:text-3xl">{dict.clientsHeadline}</h2>
           <ul className="mt-8 grid gap-px sm:grid-cols-2">
             {clients.map((c) => (
-              <li key={c.id} className="border border-muted/20 p-6">
+              <li key={c.id} className="border border-line/20 p-6">
                 <p className="text-base font-light">{c.name}</p>
                 <p className="mt-1 font-mono text-[10px] uppercase tracking-[1px] text-muted">
                   {[c.niche, c.location].filter(Boolean).join(" · ")}
@@ -107,7 +107,7 @@ export default function HowItWorksPage({ dict, clients, lang }: { dict: HowItWor
       )}
 
       <section className="relative z-[5] overflow-hidden px-10 pb-32">
-        <div className="max-w-3xl border border-muted/20 p-8">
+        <div className="max-w-3xl border border-line/20 p-8">
           <p className="text-base font-light leading-relaxed">{dict.cta.text}</p>
           <Link href={`/${lang}#contact`} className="mt-6 inline-block border border-foreground/40 px-6 py-3 font-mono text-[10px] uppercase tracking-[2px]">
             {dict.cta.button}

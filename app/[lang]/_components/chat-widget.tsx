@@ -120,13 +120,13 @@ export default function ChatWidget({
             className={`flex w-[calc(100vw-2rem)] flex-col overflow-hidden border sm:w-96 ${
               isDark
                 ? "border-[#333] bg-[#0a0a0a]"
-                : "border-muted/30 bg-white"
+                : "border-line/30 bg-white"
             }`}
           >
             {/* Header */}
             <div
               className={`flex items-center justify-between border-b px-4 py-3 ${
-                isDark ? "border-[#333]" : "border-muted/20"
+                isDark ? "border-[#333]" : "border-line/20"
               }`}
             >
               <div>
@@ -165,7 +165,7 @@ export default function ChatWidget({
                       ? `max-w-[85%] whitespace-pre-line border px-4 py-2.5 text-sm ${
                           isDark
                             ? "border-[#333] text-[#ccc]"
-                            : "border-muted/20 text-foreground/70"
+                            : "border-line/20 text-foreground/70"
                         }`
                       : `max-w-[85%] ml-auto px-4 py-2.5 text-sm ${
                           isDark
@@ -182,7 +182,7 @@ export default function ChatWidget({
                   {[0, 1, 2].map((i) => (
                     <motion.span
                       key={i}
-                      className="h-1.5 w-1.5 rounded-full bg-muted"
+                      className="h-1.5 w-1.5 rounded-full bg-line"
                       animate={{ y: [0, -4, 0] }}
                       transition={{
                         duration: 0.6,
@@ -206,7 +206,7 @@ export default function ChatWidget({
                     className={`border px-3 py-1.5 font-mono text-[9px] uppercase tracking-[1px] transition-colors ${
                       isDark
                         ? "border-[#333] text-muted hover:border-white hover:text-white"
-                        : "border-muted/30 text-muted hover:border-foreground hover:text-foreground"
+                        : "border-line/30 text-muted hover:border-foreground hover:text-foreground"
                     }`}
                   >
                     {chip}
@@ -219,7 +219,7 @@ export default function ChatWidget({
             <form
               onSubmit={handleSubmit}
               className={`flex items-center gap-2 border-t px-4 py-3 ${
-                isDark ? "border-[#333]" : "border-muted/20"
+                isDark ? "border-[#333]" : "border-line/20"
               }`}
             >
               <input
@@ -227,7 +227,7 @@ export default function ChatWidget({
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder={dict.placeholder}
-                className="flex-1 bg-transparent px-0 py-1 font-mono text-sm text-foreground outline-none placeholder:text-muted/50"
+                className="flex-1 bg-transparent px-0 py-1 font-mono text-sm text-foreground outline-none placeholder:text-muted"
               />
               <button
                 type="submit"
@@ -263,7 +263,7 @@ export default function ChatWidget({
             className={`relative flex items-center gap-2 border px-4 py-2.5 ${
               isDark
                 ? "border-[#333] bg-[#0a0a0a]"
-                : "border-muted/30 bg-white"
+                : "border-line/30 bg-white"
             }`}
           >
             <button
@@ -277,7 +277,7 @@ export default function ChatWidget({
             </button>
             <button
               onClick={() => setShowBubble(false)}
-              className="text-muted/50 transition-colors hover:text-foreground"
+              className="text-muted transition-colors hover:text-foreground"
               aria-label="Dismiss"
             >
               <svg
@@ -305,7 +305,7 @@ export default function ChatWidget({
         className={`relative flex h-12 w-12 items-center justify-center border transition-all ${
           isDark
             ? "border-[#333] bg-[#0a0a0a] text-white hover:bg-[#111]"
-            : "border-muted/30 bg-white text-foreground hover:bg-muted/10"
+            : "border-line/30 bg-white text-foreground hover:bg-line/10"
         }`}
       >
         {showBubble && !open && (

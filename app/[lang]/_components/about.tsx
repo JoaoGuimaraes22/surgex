@@ -51,7 +51,7 @@ export default function About({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.6 }}
-          className={`group relative border border-muted/20 p-10 ${inView ? "is-active" : ""}`}
+          className={`group relative border border-line/20 p-10 ${inView ? "is-active" : ""}`}
         >
           <div className="flex items-center justify-between">
             <span className="font-mono text-[10px] tracking-[2px] text-muted">
@@ -74,7 +74,7 @@ export default function About({
             {dict.founder.role}
           </span>
 
-          <div className="my-5 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-muted md:group-hover:w-full md:group-hover:bg-foreground" />
+          <div className="my-5 h-px w-12 bg-line transition-all duration-500 group-hover:w-full group-hover:bg-foreground group-[.is-active]:w-full group-[.is-active]:bg-foreground md:group-[.is-active]:w-12 md:group-[.is-active]:bg-line md:group-hover:w-full md:group-hover:bg-foreground" />
 
           <p className="text-base leading-relaxed text-foreground/70">
             {dict.founder.description}
@@ -95,7 +95,7 @@ export default function About({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="group relative border border-muted/20 p-10"
+            className="group relative border border-line/20 p-10"
           >
             <span className="font-mono text-[10px] tracking-[2px] text-muted">
               (02)
@@ -105,7 +105,7 @@ export default function About({
               {dict.network.label}
             </h3>
 
-            <div className="my-5 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground" />
+            <div className="my-5 h-px w-12 bg-line transition-all duration-500 group-hover:w-full group-hover:bg-foreground" />
 
             <p className="text-sm leading-relaxed text-muted">
               {dict.network.description}
@@ -115,7 +115,7 @@ export default function About({
               {dict.network.tags.map((tag) => (
                 <li
                   key={tag}
-                  className="border border-muted/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted transition-colors duration-300 group-hover:border-foreground/20 group-hover:text-foreground"
+                  className="border border-line/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted transition-colors duration-300 group-hover:border-foreground/20 group-hover:text-foreground"
                 >
                   {tag}
                 </li>
@@ -135,7 +135,7 @@ export default function About({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="group relative flex flex-1 flex-col justify-center border border-muted/20 p-10"
+            className="group relative flex flex-1 flex-col justify-center border border-line/20 p-10"
           >
             <span className="font-mono text-[10px] tracking-[2px] text-muted">
               (03)
@@ -145,7 +145,7 @@ export default function About({
               {dict.philosophy.label}
             </h3>
 
-            <div className="my-5 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground" />
+            <div className="my-5 h-px w-12 bg-line transition-all duration-500 group-hover:w-full group-hover:bg-foreground" />
 
             <p className="text-sm italic leading-relaxed text-muted">
               &ldquo;{dict.philosophy.text}&rdquo;

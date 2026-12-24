@@ -70,7 +70,7 @@ export default function Navbar({
   return (
     <>
       <header
-        className={`fixed top-0 left-0 z-20 flex w-full items-center justify-between p-6 md:px-10 md:pt-6 md:pb-4 ${nicheNav ? "bg-background/80 backdrop-blur-md border-b border-muted/10" : "md:items-start md:pb-10"}`}
+        className={`fixed top-0 left-0 z-20 flex w-full items-center justify-between p-6 md:px-10 md:pt-6 md:pb-4 ${nicheNav ? "bg-background/80 backdrop-blur-md border-b border-line/10" : "md:items-start md:pb-10"}`}
       >
         {/* Brand + back */}
         <div className="flex shrink-0 items-center gap-4">
@@ -93,7 +93,7 @@ export default function Navbar({
           {backHref && (
             <Link
               href={backHref}
-              className="hidden items-center gap-1.5 border border-muted/30 rounded-full px-2.5 py-1 text-[9px] uppercase tracking-[2px] text-muted transition-colors duration-300 hover:text-foreground hover:border-foreground/30 md:flex"
+              className="hidden items-center gap-1.5 border border-line/30 rounded-full px-2.5 py-1 text-[9px] uppercase tracking-[2px] text-muted transition-colors duration-300 hover:text-foreground hover:border-foreground/30 md:flex"
             >
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M19 12H5M12 19l-7-7 7-7" />
@@ -130,7 +130,7 @@ export default function Navbar({
                   className={`shrink-0 rounded-full px-3 py-1 font-mono text-[9px] uppercase tracking-[1.5px] transition-all duration-200 ${
                     activeNiche === item.id
                       ? "text-foreground bg-foreground/10"
-                      : "text-muted/60 hover:text-foreground/70"
+                      : "text-muted hover:text-foreground/70"
                   }`}
                 >
                   {item.label}
@@ -269,7 +269,7 @@ export default function Navbar({
 
       {/* Mobile niche nav row */}
       {nicheNav && (
-        <div className="fixed top-[58px] left-0 z-20 w-full border-b border-muted/10 bg-background/80 backdrop-blur-md md:hidden">
+        <div className="fixed top-[58px] left-0 z-20 w-full border-b border-line/10 bg-background/80 backdrop-blur-md md:hidden">
           <div className="flex gap-1 overflow-x-auto scrollbar-hide px-4 py-2">
             {nicheNav.items.map((item) => (
               <button
@@ -281,7 +281,7 @@ export default function Navbar({
                 className={`shrink-0 rounded-full px-2.5 py-1 font-mono text-[8px] uppercase tracking-[1px] transition-all duration-200 ${
                   activeNiche === item.id
                     ? "text-foreground bg-foreground/10"
-                    : "text-muted/60"
+                    : "text-muted"
                 }`}
               >
                 {item.label}

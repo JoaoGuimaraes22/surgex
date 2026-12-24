@@ -35,7 +35,7 @@ export default function LocaleSwitcher({
             className={`cursor-pointer uppercase tracking-wider transition-colors ${
               currentLocale === locale
                 ? "font-semibold text-current"
-                : "text-current/40 hover:text-current/70"
+                : "text-current/60 hover:text-current"
             }`}
           >
             {locale}

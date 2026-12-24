@@ -3,14 +3,17 @@
 :root {
   --background: #ffffff;
   --foreground: #000000;
-  --muted: #999999;
+  /* Text: 5.7:1 on white (readable text needs 4.5:1), so never fainter with /60. Lines and decoration: --line. */
+  --muted: #666666;
+  --line: #999999;
   --accent: #000000;
 }
 
 [data-theme="dark"] {
   --background: #000000;
   --foreground: #ffffff;
-  --muted: #888888;
+  --muted: #8c8c8c;
+  --line: #888888;
   --accent: #ffffff;
 }
 
@@ -18,6 +21,7 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
+  --color-line: var(--line);
   --color-accent: var(--accent);
   --font-sans: var(--font-inter);
   --font-mono: var(--font-jetbrains);
@@ -53,7 +57,7 @@ body {
 
 /* Stipple dot grid pattern */
 .stipple-grid {
-  background-image: radial-gradient(var(--muted) 0.5px, transparent 0.5px);
+  background-image: radial-gradient(var(--line) 0.5px, transparent 0.5px);
 
   background-size: 4px 4px;
 }

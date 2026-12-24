@@ -48,13 +48,13 @@ const mdxComponents = {
   )) as Comp<"blockquote">,
   code: ((props) => (
     <code
-      className="bg-muted/10 px-1.5 py-0.5 font-mono text-sm"
+      className="bg-line/10 px-1.5 py-0.5 font-mono text-sm"
       {...props}
     />
   )) as Comp<"code">,
   pre: ((props) => (
     <pre
-      className="my-6 overflow-x-auto border border-muted/20 bg-muted/5 p-6 font-mono text-sm"
+      className="my-6 overflow-x-auto border border-line/20 bg-line/5 p-6 font-mono text-sm"
       {...props}
     />
   )) as Comp<"pre">,
@@ -67,9 +67,9 @@ const mdxComponents = {
     <th className="border-b border-foreground/30 py-3 pr-4 align-bottom font-medium" {...props} />
   )) as Comp<"th">,
   td: ((props) => (
-    <td className="border-b border-muted/20 py-3 pr-4 align-top text-foreground/80" {...props} />
+    <td className="border-b border-line/20 py-3 pr-4 align-top text-foreground/80" {...props} />
   )) as Comp<"td">,
-  hr: () => <hr className="my-12 border-muted/20" />,
+  hr: () => <hr className="my-12 border-line/20" />,
   strong: ((props) => (
     <strong className="text-foreground font-medium" {...props} />
   )) as Comp<"strong">,
@@ -144,7 +144,7 @@ export default function BlogArticle({
         <Author name={dict.author.name} role={dict.author.role} lang={lang} />
 
         {/* Divider */}
-        <div className="my-8 h-px w-16 bg-muted" />
+        <div className="my-8 h-px w-16 bg-line" />
 
         {post.quickAnswer && (
           <aside className="quick-answer mb-12 border border-foreground/20 bg-foreground/[0.03] p-6">

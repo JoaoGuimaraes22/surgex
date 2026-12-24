@@ -45,7 +45,7 @@ export default function ProjectShowcase({
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="relative aspect-[4/3] overflow-hidden border border-muted/20"
+          className="relative aspect-[4/3] overflow-hidden border border-line/20"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -76,7 +76,7 @@ export default function ProjectShowcase({
           </h1>
 
           {/* Divider */}
-          <div className="my-8 h-px w-16 bg-muted" />
+          <div className="my-8 h-px w-16 bg-line" />
 
           {/* Description */}
           <p className="max-w-md text-sm leading-relaxed text-muted">
@@ -84,7 +84,7 @@ export default function ProjectShowcase({
           </p>
 
           {/* A client site says so; a demo carries the legal disclaimer */}
-          <p className="mt-6 max-w-md font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted/60">
+          <p className="mt-6 max-w-md font-mono text-[10px] leading-relaxed tracking-[0.5px] text-muted">
             {project.client ? portfolio.clientNote : portfolio.disclaimerSingle}
           </p>
 
@@ -136,7 +136,7 @@ export default function ProjectShowcase({
                 {project.services.map((s) => (
                   <li
                     key={s}
-                    className="border border-muted/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted"
+                    className="border border-line/30 px-3 py-1 font-mono text-[9px] uppercase tracking-[1px] text-muted"
                   >
                     {s}
                   </li>
@@ -170,7 +170,7 @@ export default function ProjectShowcase({
         <span className="mb-4 block font-mono text-[9px] uppercase tracking-[2px] text-muted">
           LIVE_PREVIEW
         </span>
-        <div className="relative h-[85vh] overflow-hidden border border-muted/20 md:h-0 md:pb-[56.25%]">
+        <div className="relative h-[85vh] overflow-hidden border border-line/20 md:h-0 md:pb-[56.25%]">
           <iframe
             src={`${project.url.replace(/\/$/, "")}/pt`}
             title={project.name}

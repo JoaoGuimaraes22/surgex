@@ -31,7 +31,7 @@ export default function BlogCard({
     >
       <Link
         href={`/${lang}/blog/${post.slug}`}
-        className="group relative flex h-full flex-col border border-muted/20 bg-muted/5 p-6 transition-colors duration-300 hover:bg-muted/10"
+        className="group relative flex h-full flex-col border border-line/20 bg-line/5 p-6 transition-colors duration-300 hover:bg-line/10"
       >
         {/* Corner accent on hover */}
         <div className="absolute top-4 right-4 h-6 w-6 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
@@ -58,7 +58,7 @@ export default function BlogCard({
         <div className="mt-auto" />
 
         {/* Date + Reading time */}
-        <div className="mt-6 flex items-center gap-3 font-mono text-[9px] uppercase tracking-[2px] text-muted/60">
+        <div className="mt-6 flex items-center gap-3 font-mono text-[9px] uppercase tracking-[2px] text-muted">
           <time dateTime={post.date}>{post.date}</time>
           <span>·</span>
           <span>{post.readingTime} min</span>

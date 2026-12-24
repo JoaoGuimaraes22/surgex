@@ -23,7 +23,7 @@ export default function WhatsappButton({
       className={`fixed bottom-6 left-6 z-50 flex h-12 w-12 items-center justify-center border transition-all ${
         isDark
           ? "border-[#333] bg-[#0a0a0a] text-white hover:border-[#25D366] hover:text-[#25D366]"
-          : "border-muted/30 bg-white text-foreground hover:border-[#25D366] hover:text-[#25D366]"
+          : "border-line/30 bg-white text-foreground hover:border-[#25D366] hover:text-[#25D366]"
       }`}
     >
       <svg

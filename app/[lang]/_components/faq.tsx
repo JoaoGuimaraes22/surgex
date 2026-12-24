@@ -20,7 +20,7 @@ function FaqItem({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.5, delay: i * 0.08 }}
-      className="group border-b border-muted/20"
+      className="group border-b border-line/20"
     >
       <button
         onClick={onToggle}
@@ -38,7 +38,7 @@ function FaqItem({
           className={`flex h-6 w-6 shrink-0 items-center justify-center border text-xs transition-all duration-300 ${
             isOpen
               ? "border-foreground/40 rotate-45"
-              : "border-muted/30 rotate-0"
+              : "border-line/30 rotate-0"
           }`}
         >
           +
@@ -89,7 +89,7 @@ export default function Faq({
         </h2>
       </div>
 
-      <div className="mx-auto max-w-3xl border-t border-muted/20">
+      <div className="mx-auto max-w-3xl border-t border-line/20">
         {dict.items.map((item, i) => (
           <FaqItem
             key={i}

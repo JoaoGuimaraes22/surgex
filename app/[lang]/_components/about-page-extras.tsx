@@ -86,7 +86,7 @@ export default function AboutPageExtras({
             <Link
               key={service.href}
               href={service.href}
-              className="group relative border border-muted/20 p-8 transition-colors duration-300 hover:border-foreground/40"
+              className="group relative border border-line/20 p-8 transition-colors duration-300 hover:border-foreground/40"
             >
               <span className="font-mono text-[10px] tracking-[2px] text-muted">
                 ({String(i + 1).padStart(2, "0")})
@@ -94,7 +94,7 @@ export default function AboutPageExtras({
               <h3 className="mt-6 text-xl font-light tracking-[-0.5px]">
                 {service.title}
               </h3>
-              <div className="my-5 h-px w-12 bg-muted transition-all duration-500 group-hover:w-full group-hover:bg-foreground" />
+              <div className="my-5 h-px w-12 bg-line transition-all duration-500 group-hover:w-full group-hover:bg-foreground" />
               <p className="text-sm leading-relaxed text-muted">
                 {service.description}
               </p>
@@ -111,7 +111,7 @@ export default function AboutPageExtras({
 
       <section className="relative z-[5] overflow-hidden px-10 py-16">
         <div className="grid gap-px md:grid-cols-2">
-          <div className="border border-muted/20 p-10">
+          <div className="border border-line/20 p-10">
             <span className="font-mono text-[9px] uppercase tracking-[2px] text-muted">
               {dict.location.label}
             </span>
@@ -125,7 +125,7 @@ export default function AboutPageExtras({
               {dict.location.description}
             </p>
           </div>
-          <div className="border border-muted/20 p-10">
+          <div className="border border-line/20 p-10">
             <dl id="legal" className="scroll-mt-32 space-y-6 text-sm">
               {[
                 [dict.location.legalNameLabel, dict.location.legalName],
@@ -200,7 +200,7 @@ export default function AboutPageExtras({
                 href={link.href}
                 target="_blank"
                 rel="me noopener"
-                className="border border-muted/30 px-4 py-2 font-mono text-[10px] uppercase tracking-[2px] text-muted transition-colors duration-300 hover:border-foreground/40 hover:text-foreground"
+                className="border border-line/30 px-4 py-2 font-mono text-[10px] uppercase tracking-[2px] text-muted transition-colors duration-300 hover:border-foreground/40 hover:text-foreground"
               >
                 {link.label} →
               </a>
