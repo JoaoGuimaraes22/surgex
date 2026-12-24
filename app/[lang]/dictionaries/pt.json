@@ -8203,6 +8203,24 @@
         "rating": "4.8"
       },
       {
+        "id": "estetica-mysecretplace",
+        "name": "My Secret Place",
+        "category": "Website",
+        "image": "/portfolio/estetica-mysecretplace.webp",
+        "url": "https://demo-estetica-mysecretplace.vercel.app",
+        "description": "Rosto, corpo, massagem, unhas, depilação, sobrancelhas e pestanas na Praceta Fernando Pessoa 4, em Setúbal.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Setúbal",
+        "reviewCount": "63+",
+        "rating": "4.9"
+      },
+      {
         "id": "hifu-marciasilvano",
         "name": "Márcia Silvano HIFU EXPERT",
         "category": "Website",
@@ -10587,7 +10605,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "594 projetos em 68 setores",
+    "projectCount": "595 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

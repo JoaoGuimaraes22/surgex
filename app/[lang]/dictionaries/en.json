@@ -1629,6 +1629,24 @@
         "rating": "4.8"
       },
       {
+        "id": "estetica-mysecretplace",
+        "name": "My Secret Place",
+        "category": "Website",
+        "image": "/portfolio/estetica-mysecretplace.webp",
+        "url": "https://demo-estetica-mysecretplace.vercel.app",
+        "description": "Facials, body care, massage, nails, hair removal, brows and lashes at Praceta Fernando Pessoa 4, Setúbal.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Setúbal",
+        "reviewCount": "63+",
+        "rating": "4.9"
+      },
+      {
         "id": "hifu-marciasilvano",
         "name": "Márcia Silvano HIFU EXPERT",
         "category": "Website",
@@ -10582,7 +10600,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "594 projects across 68 industries",
+    "projectCount": "595 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
