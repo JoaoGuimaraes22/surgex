@@ -8858,6 +8858,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-citypets",
+        "name": "City Pets",
+        "category": "Website",
+        "image": "/portfolio/vet-citypets.webp",
+        "url": "https://demo-vet-citypets.vercel.app",
+        "description": "Vet practice in Matosinhos, opposite Mercadona: consultations, vaccines, surgery, tests and pet spa.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Matosinhos",
+        "reviewCount": "120+",
+        "rating": "4.9"
+      },
+      {
         "id": "vet-antoniocarlossantos",
         "name": "Clinica Veterinaria António Carlos Santos",
         "category": "Website",
@@ -10618,7 +10636,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "596 projects across 68 industries",
+    "projectCount": "597 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

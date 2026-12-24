@@ -6003,6 +6003,24 @@
         "rating": "4.8"
       },
       {
+        "id": "vet-citypets",
+        "name": "City Pets",
+        "category": "Website",
+        "image": "/portfolio/vet-citypets.webp",
+        "url": "https://demo-vet-citypets.vercel.app",
+        "description": "Consultório veterinário em Matosinhos, em frente ao Mercadona: consultas, vacinas, cirurgia, análises e pet spa.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinário",
+        "location": "Matosinhos",
+        "reviewCount": "120+",
+        "rating": "4.9"
+      },
+      {
         "id": "vet-antoniocarlossantos",
         "name": "Clinica Veterinaria António Carlos Santos",
         "category": "Website",
@@ -10623,7 +10641,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "596 projetos em 68 setores",
+    "projectCount": "597 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
