@@ -1791,6 +1791,24 @@
         "rating": "4.9"
       },
       {
+        "id": "medspa-ritamaia",
+        "name": "RITAMAIA | Clínica de Estética",
+        "category": "Website",
+        "image": "/portfolio/medspa-ritamaia.webp",
+        "url": "https://demo-medspa-ritamaia.vercel.app",
+        "description": "Nails, lashes, brows, skin, body and laser with Rita Maia in Marzovelos, Viseu.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Viseu",
+        "reviewCount": "57+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-rosanaguarines",
         "name": "Rosana Guarines | Estética Avançada",
         "category": "Website",
@@ -10796,7 +10814,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "606 projects across 68 industries",
+    "projectCount": "607 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
