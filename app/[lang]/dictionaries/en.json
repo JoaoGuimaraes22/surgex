@@ -8029,6 +8029,24 @@
         "rating": "4.7"
       },
       {
+        "id": "estudos-globalcoach",
+        "name": "Global Coach",
+        "category": "Website",
+        "image": "/portfolio/estudos-globalcoach.webp",
+        "url": "https://demo-estudos-globalcoach.vercel.app",
+        "description": "Study centre and school support in Vila do Conde: study room, tutoring and school-holiday programmes.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Tutoring Centre",
+        "location": "Vila do Conde",
+        "reviewCount": "18+",
+        "rating": "4"
+      },
+      {
         "id": "tutoring-hsa",
         "name": "HSA - High School Academy",
         "category": "Website",
@@ -10886,7 +10904,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "611 projects across 68 industries",
+    "projectCount": "612 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

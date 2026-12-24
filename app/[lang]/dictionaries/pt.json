@@ -5083,6 +5083,24 @@
         "rating": "4.7"
       },
       {
+        "id": "estudos-globalcoach",
+        "name": "Global Coach",
+        "category": "Website",
+        "image": "/portfolio/estudos-globalcoach.webp",
+        "url": "https://demo-estudos-globalcoach.vercel.app",
+        "description": "Centro de estudos e apoio escolar em Vila do Conde: sala de estudo, explicações e programas de férias.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Centro de Explicações",
+        "location": "Vila do Conde",
+        "reviewCount": "18+",
+        "rating": "4"
+      },
+      {
         "id": "tutoring-hsa",
         "name": "HSA - High School Academy",
         "category": "Website",
@@ -10891,7 +10909,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "611 projetos em 68 setores",
+    "projectCount": "612 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
