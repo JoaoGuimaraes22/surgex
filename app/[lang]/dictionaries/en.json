@@ -5151,6 +5151,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-garage14",
+        "name": "Garage14",
+        "category": "Website",
+        "image": "/portfolio/mechanic-garage14.webp",
+        "url": "https://demo-mechanic-garage14.vercel.app",
+        "description": "José Duarte's workshop in Bom Retiro, Vila Franca de Xira: everyday cars, classics and competition.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "47+",
+        "rating": "4.9"
+      },
+      {
         "id": "mechanic-amadorauto",
         "name": "Garagem Amadorauto",
         "category": "Website",
@@ -10434,7 +10452,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "586 projects across 67 industries",
+    "projectCount": "587 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

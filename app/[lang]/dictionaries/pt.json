@@ -2368,6 +2368,24 @@
         "rating": "4.7"
       },
       {
+        "id": "mechanic-garage14",
+        "name": "Garage14",
+        "category": "Website",
+        "image": "/portfolio/mechanic-garage14.webp",
+        "url": "https://demo-mechanic-garage14.vercel.app",
+        "description": "A oficina de José Duarte no Bom Retiro, em Vila Franca de Xira: carros do dia a dia, clássicos e competição.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânico",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "47+",
+        "rating": "4.9"
+      },
+      {
         "id": "mechanic-amadorauto",
         "name": "Garagem Amadorauto",
         "category": "Website",
@@ -10439,7 +10457,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "586 projetos em 67 setores",
+    "projectCount": "587 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
