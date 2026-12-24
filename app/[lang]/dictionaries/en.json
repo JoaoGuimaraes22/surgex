@@ -6357,6 +6357,24 @@
         "rating": "5"
       },
       {
+        "id": "pest-biocontrol",
+        "name": "Bio-Control",
+        "category": "Website",
+        "image": "/portfolio/pest-biocontrol.webp",
+        "url": "https://demo-pest-biocontrol.vercel.app",
+        "description": "Cockroaches, rats, ants, wasps and termites in Loulé.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Pest Control",
+        "location": "Loulé",
+        "reviewCount": "23+",
+        "rating": "5"
+      },
+      {
         "id": "pest-biodesinfest",
         "name": "Biodesinfest",
         "category": "Website",
@@ -10488,7 +10506,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "589 projects across 67 industries",
+    "projectCount": "590 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
