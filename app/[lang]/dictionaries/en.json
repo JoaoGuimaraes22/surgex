@@ -10335,6 +10335,24 @@
         "rating": "4.9"
       },
       {
+        "id": "scrap-farmetais",
+        "name": "Farmetais Lda",
+        "category": "Website",
+        "image": "/portfolio/scrap-farmetais.webp",
+        "url": "https://demo-scrap-farmetais.vercel.app",
+        "description": "Scrap metal bought, sold and collected in Faro: iron, copper, brass, aluminium, stainless.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Waste Management",
+        "location": "Faro",
+        "reviewCount": "18+",
+        "rating": "4.3"
+      },
+      {
         "id": "residuos-recissequeira",
         "name": "Recissequeira",
         "category": "Website",
@@ -10778,7 +10796,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "605 projects across 68 industries",
+    "projectCount": "606 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

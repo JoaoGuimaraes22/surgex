@@ -7462,6 +7462,24 @@
         "rating": "4.9"
       },
       {
+        "id": "scrap-farmetais",
+        "name": "Farmetais Lda",
+        "category": "Website",
+        "image": "/portfolio/scrap-farmetais.webp",
+        "url": "https://demo-scrap-farmetais.vercel.app",
+        "description": "Compra, venda e recolha de sucata em Faro: ferro, cobre, latão, alumínio, inox e mais.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Gestão de Resíduos",
+        "location": "Faro",
+        "reviewCount": "18+",
+        "rating": "4.3"
+      },
+      {
         "id": "residuos-recissequeira",
         "name": "Recissequeira",
         "category": "Website",
@@ -10783,7 +10801,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "605 projetos em 68 setores",
+    "projectCount": "606 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
