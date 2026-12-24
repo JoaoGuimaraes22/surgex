@@ -6643,6 +6643,24 @@
         "rating": "4.3"
       },
       {
+        "id": "music-studioart",
+        "name": "Studio ART",
+        "category": "Website",
+        "image": "/portfolio/music-studioart.webp",
+        "url": "https://demo-music-studioart.vercel.app",
+        "description": "Piano lessons in Braga for adults and children from 4, with Eliete Gonçalves.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Music School",
+        "location": "Braga",
+        "reviewCount": "53+",
+        "rating": "5"
+      },
+      {
         "id": "guitar-teresaabreu",
         "name": "Teresa Abreu · Guitarra Clássica",
         "category": "Website",
@@ -10994,7 +11012,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "617 projects across 68 industries",
+    "projectCount": "618 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

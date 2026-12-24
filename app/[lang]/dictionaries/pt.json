@@ -3734,6 +3734,24 @@
         "rating": "4.3"
       },
       {
+        "id": "music-studioart",
+        "name": "Studio ART",
+        "category": "Website",
+        "image": "/portfolio/music-studioart.webp",
+        "url": "https://demo-music-studioart.vercel.app",
+        "description": "Aulas de piano em Braga para adultos e crianças a partir dos 4 anos, com Eliete Gonçalves.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Escola de Música",
+        "location": "Braga",
+        "reviewCount": "53+",
+        "rating": "5"
+      },
+      {
         "id": "guitar-teresaabreu",
         "name": "Teresa Abreu · Guitarra Clássica",
         "category": "Website",
@@ -10999,7 +11017,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "617 projetos em 68 setores",
+    "projectCount": "618 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
