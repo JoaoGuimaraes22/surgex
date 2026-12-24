@@ -3051,6 +3051,24 @@
         "rating": "5"
       },
       {
+        "id": "trainer-studioum",
+        "name": "Studio Um Coimbra",
+        "category": "Website",
+        "image": "/portfolio/trainer-studioum.webp",
+        "url": "https://demo-trainer-studioum.vercel.app",
+        "description": "Personal training studio in Fonte da Cheira, Coimbra.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Fitness",
+        "location": "Coimbra",
+        "reviewCount": "22+",
+        "rating": "5"
+      },
+      {
         "id": "flooring-carloscabral",
         "name": "Pavimentos Carlos Cabral",
         "category": "Website",
@@ -10814,7 +10832,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "607 projects across 68 industries",
+    "projectCount": "608 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
