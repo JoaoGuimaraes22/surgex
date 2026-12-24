@@ -8113,6 +8113,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-lotus",
+        "name": "Lotus - Centro de Estética",
+        "category": "Website",
+        "image": "/portfolio/estetica-lotus.webp",
+        "url": "https://demo-estetica-lotus.vercel.app",
+        "description": "Rosto, corpo, unhas, laser de díodo, massagens e Reiki com a Márcia e a Rita, em Barcelos.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Estética",
+        "location": "Barcelos",
+        "reviewCount": "22+",
+        "rating": "4.9"
+      },
+      {
         "id": "estetica-latelier",
         "name": "L’Atelier — Estética Avançada & Bem-Estar",
         "category": "Website",
@@ -10695,7 +10713,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "600 projetos em 68 setores",
+    "projectCount": "601 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
