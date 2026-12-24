@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# written by scripts/vercel-skip.mjs just before a Vercel build
+/public/build-inputs.txt
