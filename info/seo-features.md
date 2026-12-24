@@ -54,7 +54,7 @@
 ### Medium Priority
 - [ ] City SEO pages for SDR (~10 projects) and Cascais (~5 projects) when density is sufficient
 - [ ] Citation building — list SurgeX on PT business directories (Páginas Amarelas, Racius, Infoempresas)
-- [ ] Structured data expansion — add `offers` to Service JSON-LD (setup 500€, plans 35/65/100€), `hasOfferCatalog`
+- [ ] Structured data expansion — add `offers` to Service JSON-LD (setup 150€, plans 35/65/100€), `hasOfferCatalog`
 - [ ] Internal linking strategy — blog→services, services→portfolio, portfolio→services
 
 ### Nice-to-have

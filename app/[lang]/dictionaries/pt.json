@@ -195,7 +195,7 @@
         "title": "Setup",
         "price": "150€",
         "period": "único",
-        "description": "Tudo para pôr o seu negócio online em 48 horas. O valor depende do tamanho do negócio e fica combinado antes de começarmos. Faturado só no 4.º mês, depois de 3 meses a ver o site a trabalhar.",
+        "description": "Tudo para pôr o seu negócio online em 48 horas. O mesmo valor para todos os negócios. Faturado só no 4.º mês, depois de 3 meses a ver o site a trabalhar.",
         "features": [
           "Website em 48h",
           "Listagem Google Maps",
@@ -439,9 +439,7 @@
           "Multi-language"
         ],
         "niche": "AVAC",
-        "location": "Vila Franca de Xira",
-        "reviewCount": "10+",
-        "rating": "3.7"
+        "location": "Vila Franca de Xira"
       },
       {
         "id": "hvac-inclima",
@@ -493,9 +491,7 @@
           "Multi-language"
         ],
         "niche": "Recolha de Entulho",
-        "location": "Bobadela",
-        "reviewCount": "9+",
-        "rating": "3"
+        "location": "Bobadela"
       },
       {
         "id": "junk-marcosvinhas",
@@ -619,9 +615,7 @@
           "Multi-language"
         ],
         "niche": "Escola de Línguas",
-        "location": "Figueira da Foz",
-        "reviewCount": "8+",
-        "rating": "3.9"
+        "location": "Figueira da Foz"
       },
       {
         "id": "language-englishinstitute",
@@ -1408,9 +1402,7 @@
           "Multi-language"
         ],
         "niche": "Escola de Música",
-        "location": "Amadora",
-        "reviewCount": "44+",
-        "rating": "3.9"
+        "location": "Amadora"
       },
       {
         "id": "music-lamire",
@@ -1803,9 +1795,7 @@
           "Multi-language"
         ],
         "niche": "Canalização",
-        "location": "Porto",
-        "reviewCount": "61+",
-        "rating": "3.4"
+        "location": "Porto"
       },
       {
         "id": "plumbing-tiagooliveira",
@@ -1839,9 +1829,7 @@
           "Multi-language"
         ],
         "niche": "Piscina & Spa",
-        "location": "Fernão Ferro",
-        "reviewCount": "19+",
-        "rating": "3"
+        "location": "Fernão Ferro"
       },
       {
         "id": "pool-mergulhosalgado",
@@ -1893,9 +1881,7 @@
           "Multi-language"
         ],
         "niche": "Manutenção de Piscinas",
-        "location": "Santa Maria da Feira",
-        "reviewCount": "26+",
-        "rating": "3.8"
+        "location": "Santa Maria da Feira"
       },
       {
         "id": "pool-tomasmonteiro",
@@ -2290,9 +2276,7 @@
           "Multi-language"
         ],
         "niche": "Energia Solar",
-        "location": "Viseu",
-        "reviewCount": "5+",
-        "rating": "3.8"
+        "location": "Viseu"
       },
       {
         "id": "solar-srdospaineis",
@@ -2488,9 +2472,7 @@
           "Multi-language"
         ],
         "niche": "Madeiras & Carpintaria",
-        "location": "Azeitão",
-        "reviewCount": "77+",
-        "rating": "3.7"
+        "location": "Azeitão"
       },
       {
         "id": "tires-agpneus",
@@ -2780,9 +2762,7 @@
           "Multi-language"
         ],
         "niche": "Bar & Noite",
-        "location": "Carcavelos",
-        "reviewCount": "307+",
-        "rating": "3.8"
+        "location": "Carcavelos"
       },
       {
         "id": "dealership-notoriouscar",
@@ -3355,9 +3335,7 @@
           "Multi-language"
         ],
         "niche": "Gestão de Resíduos",
-        "location": "Braga",
-        "reviewCount": "27+",
-        "rating": "3.6"
+        "location": "Braga"
       },
       {
         "id": "waste-transcadavao",
@@ -3373,9 +3351,7 @@
           "Multi-language"
         ],
         "niche": "Gestão de Resíduos",
-        "location": "Canelas",
-        "reviewCount": "13+",
-        "rating": "3.4"
+        "location": "Canelas"
       },
       {
         "id": "music-meyou",
@@ -3428,9 +3404,7 @@
           "Multi-language"
         ],
         "niche": "Caixilharia",
-        "location": "Loures",
-        "reviewCount": "16+",
-        "rating": "3.6"
+        "location": "Loures"
       },
       {
         "id": "yoga-raizes",
@@ -3878,9 +3852,7 @@
           "Multi-language"
         ],
         "niche": "Administração de Condomínios",
-        "location": "Porto",
-        "reviewCount": "39+",
-        "rating": "2.3"
+        "location": "Porto"
       },
       {
         "id": "condo-domuslider",
@@ -3896,9 +3868,7 @@
           "Multi-language"
         ],
         "niche": "Administração de Condomínios",
-        "location": "Cascais",
-        "reviewCount": "",
-        "rating": "3"
+        "location": "Cascais"
       },
       {
         "id": "condo-fraccaoc",
@@ -3914,9 +3884,7 @@
           "Multi-language"
         ],
         "niche": "Administração de Condomínios",
-        "location": "Matosinhos",
-        "reviewCount": "4+",
-        "rating": "3.5"
+        "location": "Matosinhos"
       },
       {
         "id": "condo-carlaalves",
@@ -3932,9 +3900,7 @@
           "Multi-language"
         ],
         "niche": "Administração de Condomínios",
-        "location": "Vila Franca de Xira",
-        "reviewCount": "2+",
-        "rating": "3"
+        "location": "Vila Franca de Xira"
       },
       {
         "id": "danca-joanamachado",
