@@ -5841,6 +5841,24 @@
         "rating": "4.9"
       },
       {
+        "id": "vet-gualtar",
+        "name": "Centro Veterinário de Gualtar",
+        "category": "Website",
+        "image": "/portfolio/vet-gualtar.webp",
+        "url": "https://demo-vet-gualtar.vercel.app",
+        "description": "Clínica veterinária para cães e gatos em Gualtar, Braga, desde 2003.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinária",
+        "location": "Braga",
+        "reviewCount": "50+",
+        "rating": "4.6"
+      },
+      {
         "id": "vet-cvloule",
         "name": "Centro Veterinário de Loulé",
         "category": "Website",
@@ -10511,7 +10529,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "590 projetos em 67 setores",
+    "projectCount": "591 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
