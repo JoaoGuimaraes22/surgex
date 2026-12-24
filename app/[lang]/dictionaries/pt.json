@@ -2602,6 +2602,24 @@
         "rating": "4.2"
       },
       {
+        "id": "mechanic-jcp",
+        "name": "José Carlos Pereira Reparação Automóvel",
+        "category": "Website",
+        "image": "/portfolio/mechanic-jcp.webp",
+        "url": "https://demo-mechanic-jcp.vercel.app",
+        "description": "Oficina multimarca em Rio de Mouro, Sintra.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânico",
+        "location": "Sintra",
+        "reviewCount": "89+",
+        "rating": "4.6"
+      },
+      {
         "id": "mechanic-lswauto",
         "name": "LSW - Auto",
         "category": "Website",
@@ -10659,7 +10677,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "598 projetos em 68 setores",
+    "projectCount": "599 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

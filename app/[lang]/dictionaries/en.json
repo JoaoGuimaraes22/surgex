@@ -5439,6 +5439,24 @@
         "rating": "4.2"
       },
       {
+        "id": "mechanic-jcp",
+        "name": "José Carlos Pereira Reparação Automóvel",
+        "category": "Website",
+        "image": "/portfolio/mechanic-jcp.webp",
+        "url": "https://demo-mechanic-jcp.vercel.app",
+        "description": "Multi-brand garage in Rio de Mouro, Sintra.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Sintra",
+        "reviewCount": "89+",
+        "rating": "4.6"
+      },
+      {
         "id": "mechanic-lswauto",
         "name": "LSW - Auto",
         "category": "Website",
@@ -10654,7 +10672,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "598 projects across 68 industries",
+    "projectCount": "599 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
