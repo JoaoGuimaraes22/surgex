@@ -784,6 +784,24 @@
         "rating": "5"
       },
       {
+        "id": "language-aprendiferente",
+        "name": "Aprendiferente",
+        "category": "Website",
+        "image": "/portfolio/language-aprendiferente.webp",
+        "url": "https://demo-language-aprendiferente.vercel.app",
+        "description": "Inglês, português para estrangeiros, explicações do 1.º ao 12.º ano e apoio ao estudo.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Escola de Línguas",
+        "location": "Figueira da Foz",
+        "reviewCount": "8+",
+        "rating": "3.9"
+      },
+      {
         "id": "language-cla",
         "name": "CLA - Language Academy",
         "category": "Website",
@@ -10457,7 +10475,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "587 projetos em 67 setores",
+    "projectCount": "588 projetos em 67 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
