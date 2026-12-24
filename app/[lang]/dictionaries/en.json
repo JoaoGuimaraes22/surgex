@@ -3855,6 +3855,24 @@
         "rating": "5"
       },
       {
+        "id": "laundry-gowash",
+        "name": "GOwash",
+        "category": "Website",
+        "image": "/portfolio/laundry-gowash.webp",
+        "url": "https://demo-laundry-gowash.vercel.app",
+        "description": "Self-service laundry in Vila Nova de Gaia, open daily 7am to 11pm.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Laundry",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "205+",
+        "rating": "4.5"
+      },
+      {
         "id": "lavandaria-impec",
         "name": "Impec — Lavandaria Self Service",
         "category": "Website",
@@ -10940,7 +10958,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "614 projects across 68 industries",
+    "projectCount": "615 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
