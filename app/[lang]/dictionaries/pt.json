@@ -9589,6 +9589,24 @@
         "rating": "5"
       },
       {
+        "id": "flooring-carloscabral",
+        "name": "Pavimentos Carlos Cabral",
+        "category": "Website",
+        "image": "/portfolio/flooring-carloscabral.webp",
+        "url": "https://demo-flooring-carloscabral.vercel.app",
+        "description": "Loja de pavimentos em Vila Real: tacos, parquet, vinil, flutuantes e soalhos.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Pavimentos & Decks",
+        "location": "Vila Real",
+        "reviewCount": "2+",
+        "rating": "5"
+      },
+      {
         "id": "flooring-monginho",
         "name": "Alcindo Monginho",
         "category": "Website",
@@ -10605,7 +10623,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "595 projetos em 68 setores",
+    "projectCount": "596 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

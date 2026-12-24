@@ -3015,6 +3015,24 @@
         "rating": "5"
       },
       {
+        "id": "flooring-carloscabral",
+        "name": "Pavimentos Carlos Cabral",
+        "category": "Website",
+        "image": "/portfolio/flooring-carloscabral.webp",
+        "url": "https://demo-flooring-carloscabral.vercel.app",
+        "description": "Floor shop in Vila Real: wood block, parquet, vinyl, floating floors and boards.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Flooring & Decks",
+        "location": "Vila Real",
+        "reviewCount": "2+",
+        "rating": "5"
+      },
+      {
         "id": "flooring-monginho",
         "name": "Alcindo Monginho",
         "category": "Website",
@@ -10600,7 +10618,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "595 projects across 68 industries",
+    "projectCount": "596 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
