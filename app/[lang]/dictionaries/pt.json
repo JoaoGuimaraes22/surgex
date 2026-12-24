@@ -1054,6 +1054,22 @@
         "rating": "4.4"
       },
       {
+        "id": "laundry-passacompanhia",
+        "name": "Passa & Companhia",
+        "category": "Website",
+        "image": "/portfolio/laundry-passacompanhia.webp",
+        "url": "https://demo-laundry-passacompanhia.vercel.app",
+        "description": "Engomadoria e lavandaria no Infantado, Loures.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Lavandaria",
+        "location": "Loures"
+      },
+      {
         "id": "laundry-summerwash",
         "name": "Summer Wash",
         "category": "Website",
@@ -10713,7 +10729,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "601 projetos em 68 setores",
+    "projectCount": "602 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

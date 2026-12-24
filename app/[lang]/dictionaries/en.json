@@ -3909,6 +3909,22 @@
         "rating": "4.4"
       },
       {
+        "id": "laundry-passacompanhia",
+        "name": "Passa & Companhia",
+        "category": "Website",
+        "image": "/portfolio/laundry-passacompanhia.webp",
+        "url": "https://demo-laundry-passacompanhia.vercel.app",
+        "description": "Ironing, washing and dry cleaning in Infantado, Loures.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Laundry",
+        "location": "Loures"
+      },
+      {
         "id": "laundry-summerwash",
         "name": "Summer Wash",
         "category": "Website",
@@ -10708,7 +10724,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "601 projects across 68 industries",
+    "projectCount": "602 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
