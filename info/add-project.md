@@ -2,6 +2,8 @@
 
 > Automated since 2026-09-16: `npx tsx scripts/add-portfolio-project.ts <project-dir>` from the monorepo root does every step below, reading the niche pair from the project's `info/info.md` (`**Niche**` / `**Niche (PT)**`) and the PT table from `packages/cli/src/core/leads/niches.ts` (`NICHE_LABELS_PT` — the table below is a copy, keep the code one current). `scripts/register-demo.ts` runs it together with `ignite leads add`. The manual steps stay here as the reference of what the script writes.
 
+> **The list is a selection** (2026-12-24): at most five demos per niche, clients on top. The script gives a card only while the niche has room; otherwise the demo goes to `content/demo-links.json` (`/v/<project>` and the redirect of its old project page read it). `--replace <id>` swaps one of the five.
+
 ## Quick Steps
 
 1. **Copy og-image** from the project into surgex-ai:
@@ -37,9 +39,6 @@
    - PT: `{ "id": "niche-slug", "label": "Nome do Nicho" }` (same `id`, translated `label`)
    - The `id` is always English-based: lowercase, spaces→hyphens, `&`→hyphen (e.g. "Bar & Nightlife" → "bar-nightlife")
    - Insert in alphabetical order by English niche name
-
-5. **Update counts** in both dicts:
-   - `projectsPage.projectCount` — EN: `"X projects across Y industries"`, PT: `"X projetos em Y setores"`
 
 ## Niche → PT Translation Reference
 
@@ -80,5 +79,5 @@ Pick from: `Web Design`, `SEO`, `Google Reviews Integration`, `Multi-language`, 
 - The `id` field must match the dirname used for the image file
 - Projects are grouped by niche on the page — the gallery component groups by `niche` field
 - Section IDs on the page use the `nicheNav[].id` (English-based), not the translated niche name
-- Homepage shows first 6 unique niches from the portfolio array — reorder if you want different homepage representation
+- Homepage: the clients, then `FEATURED_DEMO_IDS` in `_components/portfolio.tsx`; those must stay in the list
 - Project pages are `noindex` and not in the sitemap (2026-09-30) — no sitemap changes needed

@@ -92,7 +92,7 @@ export default async function ProjectsPage({
         dict={dict.navbar}
         hideLinks
         backHref={`/${lang}`}
-        nicheNav={{ items: navWithProjects(dict.projectsPage.nicheNav, listedProjects), label: dict.projectsPage.nicheNavLabel }}
+        nicheNav={{ items: navWithProjects(dict.projectsPage.nicheNav, listedProjects.filter((p: { client?: boolean }) => !p.client)), label: dict.projectsPage.nicheNavLabel }}
       />
       <main>
         <JsonLd data={jsonLd} />

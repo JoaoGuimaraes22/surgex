@@ -3,6 +3,14 @@ import type { NextRequest } from "next/server";
 import { match } from "@formatjs/intl-localematcher";
 import Negotiator from "negotiator";
 import { i18n } from "./i18n-config";
+import demoLinks from "./content/demo-links.json";
+
+/** Demos that left the portfolio (up to 5 per niche since 2026-12-24): their old page leads to their niche. */
+function unlistedProject(pathname: string): string | null {
+  const [, lang, id] = pathname.match(/^\/(en|pt)\/projects\/([a-z0-9-]+)\/?$/) ?? [];
+  const demo = id && Object.hasOwn(demoLinks, id) ? demoLinks[id as keyof typeof demoLinks] : null;
+  return demo ? `/${lang}/projects#${demo.niche}` : null;
+}
 
 function getLocale(request: NextRequest): string {
   const headers: Record<string, string> = {};
@@ -22,7 +30,11 @@ export function proxy(request: NextRequest) {
     (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`
   );
 
-  if (pathnameHasLocale) return;
+  if (pathnameHasLocale) {
+    const unlisted = unlistedProject(pathname);
+    // 307: a demo can come back to the list
+    return unlisted ? NextResponse.redirect(new URL(unlisted, request.url), 307) : undefined;
+  }
 
   const locale = getLocale(request);
   request.nextUrl.pathname = `/${locale}${pathname}`;

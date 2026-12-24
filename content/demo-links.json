@@ -1,0 +1,1414 @@
+{
+ "accounting-contasperfeitas": {
+  "url": "https://demo-accounting-contasperfeitas.vercel.app",
+  "niche": "accounting"
+ },
+ "autorepair-electroautoluis": {
+  "url": "https://autorepair-electroautoluis.vercel.app",
+  "niche": "mechanic"
+ },
+ "avac-avanorte": {
+  "url": "https://demo-avac-avanorte.vercel.app",
+  "niche": "hvac"
+ },
+ "avac-sotecniar": {
+  "url": "https://demo-avac-sotecniar.vercel.app",
+  "niche": "hvac"
+ },
+ "barbershop-jaydixon": {
+  "url": "https://barbershop-jaydixon.vercel.app",
+  "niche": "salon"
+ },
+ "barbershop-vip": {
+  "url": "https://barbershop-vip.vercel.app",
+  "niche": "salon"
+ },
+ "chaves-bonjardim": {
+  "url": "https://demo-chaves-bonjardim.vercel.app",
+  "niche": "locksmith"
+ },
+ "chaves-cmarques": {
+  "url": "https://demo-chaves-cmarques.vercel.app",
+  "niche": "locksmith"
+ },
+ "chaves-massama": {
+  "url": "https://demo-chaves-massama.vercel.app",
+  "niche": "locksmith"
+ },
+ "chaves-misterchaves": {
+  "url": "https://demo-chaves-misterchaves.vercel.app",
+  "niche": "locksmith"
+ },
+ "chaves-olivais": {
+  "url": "https://demo-chaves-olivais.vercel.app",
+  "niche": "locksmith"
+ },
+ "chaves-riotinto": {
+  "url": "https://demo-chaves-riotinto.vercel.app",
+  "niche": "locksmith"
+ },
+ "cleaning-elelimpa": {
+  "url": "https://demo-cleaning-elelimpa.vercel.app",
+  "niche": "cleaning"
+ },
+ "cleaning-lalimpezas": {
+  "url": "https://demo-cleaning-lalimpezas.vercel.app",
+  "niche": "cleaning"
+ },
+ "cleaning-limpaebrilha": {
+  "url": "https://demo-cleaning-limpaebrilha.vercel.app",
+  "niche": "cleaning"
+ },
+ "climatizacao-refritec": {
+  "url": "https://demo-climatizacao-refritec.vercel.app",
+  "niche": "hvac"
+ },
+ "coach-anapinhal": {
+  "url": "https://demo-coach-anapinhal.vercel.app",
+  "niche": "life-coach"
+ },
+ "coach-cristinalampreia": {
+  "url": "https://demo-coach-cristinalampreia.vercel.app",
+  "niche": "life-coach"
+ },
+ "coach-liriaguedes": {
+  "url": "https://demo-coach-liriaguedes.vercel.app",
+  "niche": "life-coach"
+ },
+ "condo-9zero9": {
+  "url": "https://demo-condo-9zero9.vercel.app",
+  "niche": "condominium-management"
+ },
+ "condo-andarconser": {
+  "url": "https://demo-condo-andarconser.vercel.app",
+  "niche": "condominium-management"
+ },
+ "condo-geofraccao": {
+  "url": "https://demo-condo-geofraccao.vercel.app",
+  "niche": "condominium-management"
+ },
+ "condo-global": {
+  "url": "https://demo-condo-global.vercel.app",
+  "niche": "condominium-management"
+ },
+ "contabilidade-codifinanca": {
+  "url": "https://demo-contabilidade-codifinanca.vercel.app",
+  "niche": "accounting"
+ },
+ "contabilidade-joaodeus": {
+  "url": "https://demo-contabilidade-joaodeus.vercel.app",
+  "niche": "accounting"
+ },
+ "contabilidade-joc": {
+  "url": "https://demo-contabilidade-joc.vercel.app",
+  "niche": "accounting"
+ },
+ "contabilidade-romadis": {
+  "url": "https://demo-contabilidade-romadis.vercel.app",
+  "niche": "accounting"
+ },
+ "dentist-sorrisosoberano": {
+  "url": "https://demo-dentist-sorrisosoberano.vercel.app",
+  "niche": "dental"
+ },
+ "detailing-sergios": {
+  "url": "https://demo-detailing-sergios.vercel.app",
+  "niche": "auto-detailing"
+ },
+ "electrician-farias": {
+  "url": "https://demo-electrician-farias.vercel.app",
+  "niche": "electrician"
+ },
+ "electrician-miguelteixeira": {
+  "url": "https://demo-electrician-miguelteixeira.vercel.app",
+  "niche": "electrician"
+ },
+ "estetica-afbeauty": {
+  "url": "https://demo-estetica-afbeauty.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-allinbeauty": {
+  "url": "https://demo-estetica-allinbeauty.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-anacarina": {
+  "url": "https://demo-estetica-anacarina.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-andreiaduraes": {
+  "url": "https://demo-estetica-andreiaduraes.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-andreiafonseca": {
+  "url": "https://demo-estetica-andreiafonseca.vercel.app",
+  "niche": "salon"
+ },
+ "estetica-andreiareis": {
+  "url": "https://demo-estetica-andreiareis.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "estetica-andryrangel": {
+  "url": "https://demo-estetica-andryrangel.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-bamboo": {
+  "url": "https://demo-estetica-bamboo.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-beatrizferreira": {
+  "url": "https://demo-estetica-beatrizferreira.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-beautyroom": {
+  "url": "https://demo-estetica-beautyroom.vercel.app",
+  "niche": "salon"
+ },
+ "estetica-benditabeleza": {
+  "url": "https://demo-estetica-benditabeleza.vercel.app",
+  "niche": "salon"
+ },
+ "estetica-bessari": {
+  "url": "https://demo-estetica-bessari.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-beunique": {
+  "url": "https://demo-estetica-beunique.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-bloomcherie": {
+  "url": "https://demo-estetica-bloomcherie.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-bodyspa": {
+  "url": "https://demo-estetica-bodyspa.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-brunamagalhaes": {
+  "url": "https://demo-estetica-brunamagalhaes.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-camai": {
+  "url": "https://demo-estetica-camai.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-camilacoelho": {
+  "url": "https://demo-estetica-camilacoelho.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-catarinaferreira": {
+  "url": "https://demo-estetica-catarinaferreira.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-cryoslim": {
+  "url": "https://demo-estetica-cryoslim.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-danicabrera": {
+  "url": "https://demo-estetica-danicabrera.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-depilcenter": {
+  "url": "https://demo-estetica-depilcenter.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-divabeauty": {
+  "url": "https://demo-estetica-divabeauty.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-dula": {
+  "url": "https://demo-estetica-dula.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-dyoliver": {
+  "url": "https://demo-estetica-dyoliver.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-elite": {
+  "url": "https://demo-estetica-elite.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-espumadepetalas": {
+  "url": "https://demo-estetica-espumadepetalas.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-evafernandes": {
+  "url": "https://demo-estetica-evafernandes.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-fabianne": {
+  "url": "https://demo-estetica-fabianne.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-feelyou": {
+  "url": "https://demo-estetica-feelyou.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-glamour": {
+  "url": "https://demo-estetica-glamour.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-harmonie": {
+  "url": "https://demo-estetica-harmonie.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-hidalinasaraiva": {
+  "url": "https://demo-estetica-hidalinasaraiva.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-higibel": {
+  "url": "https://demo-estetica-higibel.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-iambeauty": {
+  "url": "https://demo-estetica-iambeauty.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-intention": {
+  "url": "https://demo-estetica-intention.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-isabelferreira": {
+  "url": "https://demo-estetica-isabelferreira.vercel.app",
+  "niche": "salon"
+ },
+ "estetica-isabelsalgueiro": {
+  "url": "https://demo-estetica-isabelsalgueiro.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-isabelsoares": {
+  "url": "https://demo-estetica-isabelsoares.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-isaimperial": {
+  "url": "https://demo-estetica-isaimperial.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-joanacarvalho": {
+  "url": "https://demo-estetica-joanacarvalho.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-joanapereira": {
+  "url": "https://demo-estetica-joanapereira.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-joanasimoes": {
+  "url": "https://demo-estetica-joanasimoes.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-jsstudio": {
+  "url": "https://demo-estetica-jsstudio.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-kardeny": {
+  "url": "https://demo-estetica-kardeny.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-latelier": {
+  "url": "https://demo-estetica-latelier.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-loiola": {
+  "url": "https://demo-estetica-loiola.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-lotus": {
+  "url": "https://demo-estetica-lotus.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-magikclinic": {
+  "url": "https://demo-estetica-magikclinic.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-mariacarmo": {
+  "url": "https://demo-estetica-mariacarmo.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-marlovaveit": {
+  "url": "https://demo-estetica-marlovaveit.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-menteecorpo": {
+  "url": "https://demo-estetica-menteecorpo.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-monalissa": {
+  "url": "https://demo-estetica-monalissa.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-monicaviegas": {
+  "url": "https://demo-estetica-monicaviegas.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-mulheres": {
+  "url": "https://demo-estetica-mulheres.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-mysecretplace": {
+  "url": "https://demo-estetica-mysecretplace.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-nubia": {
+  "url": "https://demo-estetica-nubia.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-omstudio": {
+  "url": "https://demo-estetica-omstudio.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-phpeel": {
+  "url": "https://demo-estetica-phpeel.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-pozinhos": {
+  "url": "https://demo-estetica-pozinhos.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-pricilamartins": {
+  "url": "https://demo-estetica-pricilamartins.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-rafadeucher": {
+  "url": "https://demo-estetica-rafadeucher.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-rosanaguarines": {
+  "url": "https://demo-estetica-rosanaguarines.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-sandravalente": {
+  "url": "https://demo-estetica-sandravalente.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-santabeleza": {
+  "url": "https://demo-estetica-santabeleza.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-sarapimpao": {
+  "url": "https://demo-estetica-sarapimpao.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-silviapereira": {
+  "url": "https://demo-estetica-silviapereira.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-slimdreams": {
+  "url": "https://demo-estetica-slimdreams.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-sofiapiairo": {
+  "url": "https://demo-estetica-sofiapiairo.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-soubella": {
+  "url": "https://demo-estetica-soubella.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-studiodelas": {
+  "url": "https://demo-estetica-studiodelas.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-suedessence": {
+  "url": "https://demo-estetica-suedessence.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-sunesthetic": {
+  "url": "https://demo-estetica-sunesthetic.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-sweetcare": {
+  "url": "https://demo-estetica-sweetcare.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-taynara": {
+  "url": "https://demo-estetica-taynara.vercel.app",
+  "niche": "aesthetics"
+ },
+ "estetica-vilart": {
+  "url": "https://demo-estetica-vilart.vercel.app",
+  "niche": "aesthetics"
+ },
+ "exhaust-joescape": {
+  "url": "https://demo-exhaust-joescape.vercel.app",
+  "niche": "mechanic"
+ },
+ "flooring-beckerdecor": {
+  "url": "https://demo-flooring-beckerdecor.vercel.app",
+  "niche": "flooring-decks"
+ },
+ "flooring-lourencoamancio": {
+  "url": "https://demo-flooring-lourencoamancio.vercel.app",
+  "niche": "flooring-decks"
+ },
+ "flooring-paviera": {
+  "url": "https://demo-flooring-paviera.vercel.app",
+  "niche": "flooring-decks"
+ },
+ "flooring-revipil": {
+  "url": "https://demo-flooring-revipil.vercel.app",
+  "niche": "flooring-decks"
+ },
+ "flooring-sotapaf": {
+  "url": "https://demo-flooring-sotapaf.vercel.app",
+  "niche": "flooring-decks"
+ },
+ "guitar-teresaabreu": {
+  "url": "https://demo-guitar-teresaabreu.vercel.app",
+  "niche": "music-school"
+ },
+ "gym-fabricadofisico": {
+  "url": "https://demo-gym-fabricadofisico.vercel.app",
+  "niche": "fitness"
+ },
+ "hifu-marciasilvano": {
+  "url": "https://demo-hifu-marciasilvano.vercel.app",
+  "niche": "aesthetics"
+ },
+ "hvac-cristech": {
+  "url": "https://demo-hvac-cristech.vercel.app",
+  "niche": "hvac"
+ },
+ "hvac-instalar": {
+  "url": "https://hvac-instalar.vercel.app",
+  "niche": "hvac"
+ },
+ "landscaping-caetano": {
+  "url": "https://demo-landscaping-caetano.vercel.app",
+  "niche": "landscaping"
+ },
+ "landscaping-joaobrito": {
+  "url": "https://demo-landscaping-joaobrito.vercel.app",
+  "niche": "landscaping"
+ },
+ "landscaping-pioneiros": {
+  "url": "https://demo-landscaping-pioneiros.vercel.app",
+  "niche": "landscaping"
+ },
+ "landscaping-terrenosviseu": {
+  "url": "https://demo-landscaping-terrenosviseu.vercel.app",
+  "niche": "landscaping"
+ },
+ "language-cla": {
+  "url": "https://demo-language-cla.vercel.app",
+  "niche": "language-school"
+ },
+ "language-joanamesquita": {
+  "url": "https://demo-language-joanamesquita.vercel.app",
+  "niche": "language-school"
+ },
+ "language-juansalan": {
+  "url": "https://demo-language-juansalan.vercel.app",
+  "niche": "language-school"
+ },
+ "language-karolina": {
+  "url": "https://demo-language-karolina.vercel.app",
+  "niche": "language-school"
+ },
+ "laser-depilaser": {
+  "url": "https://demo-laser-depilaser.vercel.app",
+  "niche": "aesthetics"
+ },
+ "laundry-gowash": {
+  "url": "https://demo-laundry-gowash.vercel.app",
+  "niche": "laundry"
+ },
+ "laundry-summerwash": {
+  "url": "https://demo-laundry-summerwash.vercel.app",
+  "niche": "laundry"
+ },
+ "laundry-yourlaundry": {
+  "url": "https://demo-laundry-yourlaundry.vercel.app",
+  "niche": "laundry"
+ },
+ "lavagem-autobrilho": {
+  "url": "https://demo-lavagem-autobrilho.vercel.app",
+  "niche": "auto-detailing"
+ },
+ "lavandaria-impec": {
+  "url": "https://demo-lavandaria-impec.vercel.app",
+  "niche": "laundry"
+ },
+ "lavandaria-silvia": {
+  "url": "https://demo-lavandaria-silvia.vercel.app",
+  "niche": "laundry"
+ },
+ "limpezas-an": {
+  "url": "https://demo-limpezas-an.vercel.app",
+  "niche": "cleaning"
+ },
+ "massagem-calordaalma": {
+  "url": "https://demo-massagem-calordaalma.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "massagem-praiaecampo": {
+  "url": "https://demo-massagem-praiaecampo.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "massagem-thaisarcanjo": {
+  "url": "https://demo-massagem-thaisarcanjo.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "mechanic-9auto": {
+  "url": "https://demo-mechanic-9auto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-activa": {
+  "url": "https://demo-mechanic-activa.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-adelinolopes": {
+  "url": "https://demo-mechanic-adelinolopes.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-amadorauto": {
+  "url": "https://demo-mechanic-amadorauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-amauto": {
+  "url": "https://demo-mechanic-amauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-amsport": {
+  "url": "https://demo-mechanic-amsport.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-armandomelo": {
+  "url": "https://demo-mechanic-armandomelo.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-artvolin": {
+  "url": "https://demo-mechanic-artvolin.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autoalexandre": {
+  "url": "https://demo-mechanic-autoalexandre.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autoalves": {
+  "url": "https://demo-mechanic-autoalves.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autoarroios": {
+  "url": "https://demo-mechanic-autoarroios.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autobicalho": {
+  "url": "https://demo-mechanic-autobicalho.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autocampina": {
+  "url": "https://demo-mechanic-autocampina.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autochico": {
+  "url": "https://mechanic-autochico.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autoeste": {
+  "url": "https://demo-mechanic-autoeste.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autofeluja": {
+  "url": "https://demo-mechanic-autofeluja.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autoideal": {
+  "url": "https://demo-mechanic-autoideal.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-automafra": {
+  "url": "https://demo-mechanic-automafra.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autoprata": {
+  "url": "https://demo-mechanic-autoprata.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autosande": {
+  "url": "https://demo-mechanic-autosande.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autostamaria": {
+  "url": "https://demo-mechanic-autostamaria.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autotouril": {
+  "url": "https://demo-mechanic-autotouril.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autovilanovense": {
+  "url": "https://demo-mechanic-autovilanovense.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-autovitoriana": {
+  "url": "https://demo-mechanic-autovitoriana.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-bcauto": {
+  "url": "https://demo-mechanic-bcauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-brandauto": {
+  "url": "https://demo-mechanic-brandauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-carlosfreire": {
+  "url": "https://demo-mechanic-carlosfreire.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-carlospereira": {
+  "url": "https://demo-mechanic-carlospereira.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-centrallaranjeiro": {
+  "url": "https://demo-mechanic-centrallaranjeiro.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-dobairro": {
+  "url": "https://demo-mechanic-dobairro.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-egipower": {
+  "url": "https://demo-mechanic-egipower.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-electrobino": {
+  "url": "https://demo-mechanic-electrobino.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-electrogoncalves": {
+  "url": "https://demo-mechanic-electrogoncalves.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-electrospyder": {
+  "url": "https://demo-mechanic-electrospyder.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-escapalgarve": {
+  "url": "https://demo-mechanic-escapalgarve.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-escapesbarcelinhos": {
+  "url": "https://demo-mechanic-escapesbarcelinhos.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-espadaneira": {
+  "url": "https://demo-mechanic-espadaneira.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-evoperformance": {
+  "url": "https://demo-mechanic-evoperformance.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-faiscalandia": {
+  "url": "https://demo-mechanic-faiscalandia.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-ffautoservice": {
+  "url": "https://demo-mechanic-ffautoservice.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-fixaway": {
+  "url": "https://demo-mechanic-fixaway.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-fullpowerauto": {
+  "url": "https://demo-mechanic-fullpowerauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-garage14": {
+  "url": "https://demo-mechanic-garage14.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-garagemtransmontana": {
+  "url": "https://demo-mechanic-garagemtransmontana.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-garagemveiga": {
+  "url": "https://demo-mechanic-garagemveiga.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-helderauto": {
+  "url": "https://demo-mechanic-helderauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-hmgarage": {
+  "url": "https://demo-mechanic-hmgarage.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-incrivelauto": {
+  "url": "https://demo-mechanic-incrivelauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-jarocha": {
+  "url": "https://demo-mechanic-jarocha.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-jcp": {
+  "url": "https://demo-mechanic-jcp.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-jmc": {
+  "url": "https://demo-mechanic-jmc.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-libiauto": {
+  "url": "https://demo-mechanic-libiauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-lswauto": {
+  "url": "https://demo-mechanic-lswauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-luismecanica": {
+  "url": "https://demo-mechanic-luismecanica.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-madridauto": {
+  "url": "https://demo-mechanic-madridauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-marciosilva": {
+  "url": "https://demo-mechanic-marciosilva.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-marioaraujo": {
+  "url": "https://demo-mechanic-marioaraujo.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-mfs": {
+  "url": "https://demo-mechanic-mfs.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-miguelcunha": {
+  "url": "https://demo-mechanic-miguelcunha.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-momeself": {
+  "url": "https://demo-mechanic-momeself.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-morincheira": {
+  "url": "https://demo-mechanic-morincheira.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-motorbest": {
+  "url": "https://demo-mechanic-motorbest.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-nunotavares": {
+  "url": "https://demo-mechanic-nunotavares.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-polvora": {
+  "url": "https://demo-mechanic-polvora.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-quaresmaamaro": {
+  "url": "https://demo-mechanic-quaresmaamaro.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-quimenauto": {
+  "url": "https://demo-mechanic-quimenauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-rastodanoite": {
+  "url": "https://demo-mechanic-rastodanoite.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-ratinhoauto": {
+  "url": "https://demo-mechanic-ratinhoauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-relvalampreia": {
+  "url": "https://demo-mechanic-relvalampreia.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-robalomacedo": {
+  "url": "https://demo-mechanic-robalomacedo.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-stargarage": {
+  "url": "https://demo-mechanic-stargarage.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-topmill": {
+  "url": "https://demo-mechanic-topmill.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-txgarage": {
+  "url": "https://demo-mechanic-txgarage.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-udiel": {
+  "url": "https://demo-mechanic-udiel.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-vcautomoveis": {
+  "url": "https://demo-mechanic-vcautomoveis.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-zemau": {
+  "url": "https://demo-mechanic-zemau.vercel.app",
+  "niche": "mechanic"
+ },
+ "mechanic-zmauto": {
+  "url": "https://demo-mechanic-zmauto.vercel.app",
+  "niche": "mechanic"
+ },
+ "medspa-academymorena": {
+  "url": "https://demo-medspa-academymorena.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-alannastudio": {
+  "url": "https://demo-medspa-alannastudio.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-basestudio": {
+  "url": "https://demo-medspa-basestudio.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-bodymoments": {
+  "url": "https://demo-medspa-bodymoments.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-claudiabastos": {
+  "url": "https://demo-medspa-claudiabastos.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-edigarcia": {
+  "url": "https://demo-medspa-edigarcia.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "medspa-essenciabeleza": {
+  "url": "https://demo-medspa-essenciabeleza.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-etel": {
+  "url": "https://demo-medspa-etel.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "medspa-eva": {
+  "url": "https://demo-medspa-eva.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-fatimateixeira": {
+  "url": "https://demo-medspa-fatimateixeira.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-formenwoman": {
+  "url": "https://demo-medspa-formenwoman.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-indigo": {
+  "url": "https://demo-medspa-indigo.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-joel": {
+  "url": "https://demo-medspa-joel.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "medspa-kufundala": {
+  "url": "https://demo-medspa-kufundala.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-ritamaia": {
+  "url": "https://demo-medspa-ritamaia.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-thais": {
+  "url": "https://demo-medspa-thais.vercel.app",
+  "niche": "aesthetics"
+ },
+ "medspa-verdementa": {
+  "url": "https://demo-medspa-verdementa.vercel.app",
+  "niche": "aesthetics"
+ },
+ "movers-jms": {
+  "url": "https://demo-movers-jms.vercel.app",
+  "niche": "moving-assembly"
+ },
+ "movers-marciofelix": {
+  "url": "https://demo-movers-marciofelix.vercel.app",
+  "niche": "moving-assembly"
+ },
+ "movers-mbmudancas": {
+  "url": "https://demo-movers-mbmudancas.vercel.app",
+  "niche": "moving-assembly"
+ },
+ "movers-servico24h": {
+  "url": "https://demo-movers-servico24h.vercel.app",
+  "niche": "moving-assembly"
+ },
+ "music-atelierguitarra": {
+  "url": "https://demo-music-atelierguitarra.vercel.app",
+  "niche": "music-school"
+ },
+ "music-josesequeira": {
+  "url": "https://demo-music-josesequeira.vercel.app",
+  "niche": "music-school"
+ },
+ "music-saobras": {
+  "url": "https://demo-music-saobras.vercel.app",
+  "niche": "music-school"
+ },
+ "pest-desinfestlar": {
+  "url": "https://demo-pest-desinfestlar.vercel.app",
+  "niche": "pest-control"
+ },
+ "physio-movterapia": {
+  "url": "https://demo-physio-movterapia.vercel.app",
+  "niche": "physiotherapy"
+ },
+ "piano-julianamarin": {
+  "url": "https://demo-piano-julianamarin.vercel.app",
+  "niche": "music-school"
+ },
+ "plumbing-aqualar": {
+  "url": "https://demo-plumbing-aqualar.vercel.app",
+  "niche": "plumbing"
+ },
+ "plumbing-arkad": {
+  "url": "https://demo-plumbing-arkad.vercel.app",
+  "niche": "plumbing"
+ },
+ "plumbing-carloscosta": {
+  "url": "https://demo-plumbing-carloscosta.vercel.app",
+  "niche": "plumbing"
+ },
+ "plumbing-santoamaro": {
+  "url": "https://plumbing-santoamaro.vercel.app",
+  "niche": "plumbing"
+ },
+ "realestate-agendamediatica": {
+  "url": "https://demo-realestate-agendamediatica.vercel.app",
+  "niche": "real-estate"
+ },
+ "realestate-alvarocastela": {
+  "url": "https://demo-realestate-alvarocastela.vercel.app",
+  "niche": "real-estate"
+ },
+ "realestate-domusplaza": {
+  "url": "https://demo-realestate-domusplaza.vercel.app",
+  "niche": "real-estate"
+ },
+ "residuos-recissequeira": {
+  "url": "https://demo-residuos-recissequeira.vercel.app",
+  "niche": "waste-management"
+ },
+ "restaurant-brasabelavista": {
+  "url": "https://restaurant-brasabelavista.vercel.app",
+  "niche": "restaurant"
+ },
+ "restaurant-mir": {
+  "url": "https://demo-restaurant-mir.vercel.app",
+  "niche": "restaurant"
+ },
+ "restaurant-quitanda": {
+  "url": "https://demo-restaurant-quitanda.vercel.app",
+  "niche": "restaurant"
+ },
+ "restaurant-viveiro": {
+  "url": "https://demo-restaurant-viveiro.vercel.app",
+  "niche": "restaurant"
+ },
+ "salon-mademoiselle": {
+  "url": "https://salon-mademoiselle.vercel.app",
+  "niche": "salon"
+ },
+ "serralharia-mrlima": {
+  "url": "https://demo-serralharia-mrlima.vercel.app",
+  "niche": "metalwork"
+ },
+ "serralharia-piedense": {
+  "url": "https://demo-serralharia-piedense.vercel.app",
+  "niche": "metalwork"
+ },
+ "spa-alquimia": {
+  "url": "https://demo-spa-alquimia.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "spa-ariana": {
+  "url": "https://demo-spa-ariana.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "spa-hera": {
+  "url": "https://demo-spa-hera.vercel.app",
+  "niche": "aesthetics"
+ },
+ "spa-mainspa": {
+  "url": "https://demo-spa-mainspa.vercel.app",
+  "niche": "aesthetics"
+ },
+ "spa-mariasousa": {
+  "url": "https://demo-spa-mariasousa.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "spa-padma": {
+  "url": "https://demo-spa-padma.vercel.app",
+  "niche": "massage-therapy"
+ },
+ "spa-springfacial": {
+  "url": "https://demo-spa-springfacial.vercel.app",
+  "niche": "aesthetics"
+ },
+ "trainer-pontopt": {
+  "url": "https://demo-trainer-pontopt.vercel.app",
+  "niche": "fitness"
+ },
+ "vet-4patas": {
+  "url": "https://demo-vet-4patas.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-4v": {
+  "url": "https://demo-vet-4v.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-6fs": {
+  "url": "https://demo-vet-6fs.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-abcvet": {
+  "url": "https://demo-vet-abcvet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-aboboda": {
+  "url": "https://vet-aboboda.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-abrunheira": {
+  "url": "https://demo-vet-abrunheira.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-acveterinaria": {
+  "url": "https://demo-vet-acveterinaria.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-anaeosbichos": {
+  "url": "https://demo-vet-anaeosbichos.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-animalpark": {
+  "url": "https://demo-vet-animalpark.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-antoniocarlossantos": {
+  "url": "https://demo-vet-antoniocarlossantos.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-avenida": {
+  "url": "https://demo-vet-avenida.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-barbaraespinha": {
+  "url": "https://demo-vet-barbaraespinha.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-bicharada": {
+  "url": "https://demo-vet-bicharada.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-boanova": {
+  "url": "https://demo-vet-boanova.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-caocompulgas": {
+  "url": "https://demo-vet-caocompulgas.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-caopanhia": {
+  "url": "https://demo-vet-caopanhia.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-centralpet": {
+  "url": "https://demo-vet-centralpet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-citypets": {
+  "url": "https://demo-vet-citypets.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-clivam": {
+  "url": "https://demo-vet-clivam.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cmvolivais": {
+  "url": "https://demo-vet-cmvolivais.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-coimbroes": {
+  "url": "https://demo-vet-coimbroes.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cortes": {
+  "url": "https://demo-vet-cortes.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-costaazul": {
+  "url": "https://demo-vet-costaazul.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-covagala": {
+  "url": "https://demo-vet-covagala.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-curaevet": {
+  "url": "https://demo-vet-curaevet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cvalmada": {
+  "url": "https://demo-vet-cvalmada.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cvet": {
+  "url": "https://demo-vet-cvet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cvlamas": {
+  "url": "https://demo-vet-cvlamas.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cvloule": {
+  "url": "https://demo-vet-cvloule.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cvloures": {
+  "url": "https://demo-vet-cvloures.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cvmontijo": {
+  "url": "https://demo-vet-cvmontijo.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-cvsintra": {
+  "url": "https://demo-vet-cvsintra.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-dase": {
+  "url": "https://demo-vet-dase.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-davila": {
+  "url": "https://demo-vet-davila.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-domusstella": {
+  "url": "https://demo-vet-domusstella.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-dovale": {
+  "url": "https://demo-vet-dovale.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-draeva": {
+  "url": "https://demo-vet-draeva.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-duaspatas": {
+  "url": "https://demo-vet-duaspatas.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-feirapets": {
+  "url": "https://demo-vet-feirapets.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-fenix": {
+  "url": "https://demo-vet-fenix.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-fernandesbrito": {
+  "url": "https://demo-vet-fernandesbrito.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-flamvet": {
+  "url": "https://demo-vet-flamvet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-floratinoco": {
+  "url": "https://demo-vet-floratinoco.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-fontainhas": {
+  "url": "https://demo-vet-fontainhas.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-fontedebaixo": {
+  "url": "https://demo-vet-fontedebaixo.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-gileanes": {
+  "url": "https://demo-vet-gileanes.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-gualtar": {
+  "url": "https://demo-vet-gualtar.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-hellmanvet": {
+  "url": "https://demo-vet-hellmanvet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-hvsantarem": {
+  "url": "https://demo-vet-hvsantarem.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-infias": {
+  "url": "https://demo-vet-infias.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-lilianadias": {
+  "url": "https://demo-vet-lilianadias.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-lisvet": {
+  "url": "https://demo-vet-lisvet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-luisanunes": {
+  "url": "https://demo-vet-luisanunes.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-luispaiva": {
+  "url": "https://demo-vet-luispaiva.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-mafamude": {
+  "url": "https://demo-vet-mafamude.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-meadelavet": {
+  "url": "https://demo-vet-meadelavet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-mimavet": {
+  "url": "https://demo-vet-mimavet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-monserrate": {
+  "url": "https://demo-vet-monserrate.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-mostrarcarinho": {
+  "url": "https://demo-vet-mostrarcarinho.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-multivet": {
+  "url": "https://demo-vet-multivet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-petfamily": {
+  "url": "https://demo-vet-petfamily.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-piscinas": {
+  "url": "https://demo-vet-piscinas.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-planivet": {
+  "url": "https://demo-vet-planivet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-pombovet": {
+  "url": "https://demo-vet-pombovet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-portasdebeja": {
+  "url": "https://demo-vet-portasdebeja.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-quintadaamendoeira": {
+  "url": "https://demo-vet-quintadaamendoeira.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-quintadoparaiso": {
+  "url": "https://demo-vet-quintadoparaiso.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-ronfe": {
+  "url": "https://demo-vet-ronfe.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-santiago": {
+  "url": "https://demo-vet-santiago.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-saobernardo": {
+  "url": "https://demo-vet-saobernardo.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-saoluis": {
+  "url": "https://demo-vet-saoluis.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-setpet": {
+  "url": "https://demo-vet-setpet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-torreense": {
+  "url": "https://demo-vet-torreense.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-transmonvete": {
+  "url": "https://demo-vet-transmonvete.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-valedalvaro": {
+  "url": "https://demo-vet-valedalvaro.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-varzimvet": {
+  "url": "https://demo-vet-varzimvet.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vetconde": {
+  "url": "https://demo-vet-vetconde.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vetevora": {
+  "url": "https://demo-vet-vetevora.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vetfitares": {
+  "url": "https://demo-vet-vetfitares.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vetinzone": {
+  "url": "https://demo-vet-vetinzone.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vetlife": {
+  "url": "https://demo-vet-vetlife.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vetsesimbra": {
+  "url": "https://demo-vet-vetsesimbra.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vetspot": {
+  "url": "https://demo-vet-vetspot.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vigia": {
+  "url": "https://demo-vet-vigia.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-vilarinho": {
+  "url": "https://demo-vet-vilarinho.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-viriatupets": {
+  "url": "https://demo-vet-viriatupets.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-zoopanda": {
+  "url": "https://demo-vet-zoopanda.vercel.app",
+  "niche": "veterinary"
+ },
+ "vet-zoopharma": {
+  "url": "https://demo-vet-zoopharma.vercel.app",
+  "niche": "veterinary"
+ },
+ "vettop": {
+  "url": "https://vettop.vercel.app",
+  "niche": "veterinary"
+ }
+}

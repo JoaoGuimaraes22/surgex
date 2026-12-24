@@ -27,6 +27,7 @@ type ProjectsPageDict = {
   description: string;
   disclaimer: string;
   projectCount: string;
+  clientsLabel: string;
   nicheNav: { id: string; label: string }[];
   nicheNavLabel: string;
   cityFilterLabel: string;
@@ -156,7 +157,9 @@ export default function ProjectsGallery({
 
   // Group projects by niche
   const nicheGroups: Record<string, Project[]> = {};
+  const clients = filteredProjects.filter((p) => p.client);
   for (const project of filteredProjects) {
+    if (project.client) continue; // shown first, in their own group
     if (!nicheGroups[project.niche]) {
       nicheGroups[project.niche] = [];
     }
@@ -172,6 +175,7 @@ export default function ProjectsGallery({
   const sortedNicheEntries = Object.entries(nicheGroups).sort(
     (a, b) => navIndex(a[0]) - navIndex(b[0])
   );
+  if (clients.length) sortedNicheEntries.unshift([dict.clientsLabel, clients]);
 
   return (
     <section className="relative z-[5] overflow-hidden px-6 pt-32 pb-24 md:px-10">

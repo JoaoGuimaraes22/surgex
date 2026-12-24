@@ -12,4 +12,6 @@ Add or remove the id (from the dict `portfolio.projects` array) in `HIDDEN_PROJE
 
 Project detail pages are `noindex` and out of the sitemap since 2026-09-30 (thin demo pages that ranked for the businesses' own names), so hiding is about visitors, not search.
 
+Hidden demos do not count towards the five of their niche: one that comes back to a full niche takes the place of another: `add-portfolio-project.ts <id> --replace <other>`.
+
 Redeploy after changes.

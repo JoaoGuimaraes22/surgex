@@ -17,13 +17,15 @@ export const BATCH = 10;
 const LIVE = "https://www.surgex.pt/build-inputs.txt";
 const DICTS = ["en", "pt"].map((l) => `app/[lang]/dictionaries/${l}.json`);
 const IMAGES = "public/portfolio/";
+/** Links of the demos not listed: they go out with the next build (until then `/v/<project>` asks equipa). */
+const LINKS = "content/demo-links.json";
 
 const hash = (v) => createHash("sha256").update(typeof v === "string" ? v : JSON.stringify(v)).digest("hex").slice(0, 24);
 
 /** @param {{ path: string, id: string }[]} files the commit's files with their git ids @param {any[]} dicts en, pt */
 export function inputsOf(files, dicts, onlyIds = null) {
   const image = new Map(files.filter((f) => f.path.startsWith(IMAGES)).map((f) => [f.path, f.id]));
-  const core = files.filter((f) => !f.path.startsWith(IMAGES) && !DICTS.includes(f.path)).map((f) => `${f.path} ${f.id}`);
+  const core = files.filter((f) => !f.path.startsWith(IMAGES) && !DICTS.includes(f.path) && f.path !== LINKS).map((f) => `${f.path} ${f.id}`);
   const ids = dicts[1].portfolio.projects.map((p) => p.id);
   const keep = onlyIds ? new Set(onlyIds) : null;
   // The count and the niche list grow with every demo; they go out with the batch.

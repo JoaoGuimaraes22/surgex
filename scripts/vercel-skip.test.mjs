@@ -30,6 +30,10 @@ test("code or copy builds at once, also with entries waiting", () => {
   assert.equal(says(site(more(2), {}, "c2")), true);
   assert.equal(says(site(more(2), { hero: "y" })), true);
 });
+test("the link of a demo that is not listed waits for the next build", () => {
+  const s = site(base); s.files.push({ path: "content/demo-links.json", id: "l2" });
+  assert.equal(says(s), false);
+});
 test("[deploy] builds; so does a live site that does not say", () => {
   assert.equal(says(site(base), "portfolio: x [deploy]"), true);
   assert.equal(decide(null, site(base).files, site(base).dicts).build, true);
