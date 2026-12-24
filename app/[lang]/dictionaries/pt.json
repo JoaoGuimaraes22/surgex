@@ -2600,6 +2600,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-jmc",
+        "name": "JMC João Manuel Campos",
+        "category": "Website",
+        "image": "/portfolio/mechanic-jmc.webp",
+        "url": "https://demo-mechanic-jmc.vercel.app",
+        "description": "Oficina automóvel em Vila Nova de Gaia: mecânica, revisões, caixas DSG, serviços elétricos e autorrádios.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "56+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-jarocha",
         "name": "Joaquim Alves da Rocha",
         "category": "Website",
@@ -10765,7 +10783,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "604 projetos em 68 setores",
+    "projectCount": "605 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

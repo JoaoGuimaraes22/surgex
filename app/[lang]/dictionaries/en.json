@@ -5455,6 +5455,24 @@
         "rating": "4.5"
       },
       {
+        "id": "mechanic-jmc",
+        "name": "JMC João Manuel Campos",
+        "category": "Website",
+        "image": "/portfolio/mechanic-jmc.webp",
+        "url": "https://demo-mechanic-jmc.vercel.app",
+        "description": "Car workshop in Vila Nova de Gaia: mechanics, servicing, DSG gearboxes, electrics and car radios.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "56+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-jarocha",
         "name": "Joaquim Alves da Rocha",
         "category": "Website",
@@ -10760,7 +10778,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "604 projects across 68 industries",
+    "projectCount": "605 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
