@@ -1378,6 +1378,24 @@
         "rating": "4.6"
       },
       {
+        "id": "martialarts-miga",
+        "name": "Miga Fight Team",
+        "category": "Website",
+        "image": "/portfolio/martialarts-miga.webp",
+        "url": "https://demo-martialarts-miga.vercel.app",
+        "description": "Kempo, MMA, Kempo Fit e defesa pessoal em Torres Vedras com o Mestre Rui Miga.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Artes Marciais",
+        "location": "Torres Vedras",
+        "reviewCount": "69+",
+        "rating": "5"
+      },
+      {
         "id": "spa-alquimia",
         "name": "Alquimia",
         "category": "Website",
@@ -10400,6 +10418,10 @@
         "label": "Chaves e Fechaduras"
       },
       {
+        "id": "martial-arts",
+        "label": "Artes Marciais"
+      },
+      {
         "id": "massage-therapy",
         "label": "Massagem Terapêutica"
       },
@@ -10529,7 +10551,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "591 projetos em 67 setores",
+    "projectCount": "592 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
