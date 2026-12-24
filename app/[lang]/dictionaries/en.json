@@ -2529,6 +2529,24 @@
         "rating": "5"
       },
       {
+        "id": "cleaning-tclimpezas",
+        "name": "T&C Limpezas Profissionais",
+        "category": "Website",
+        "image": "/portfolio/cleaning-tclimpezas.webp",
+        "url": "https://demo-cleaning-tclimpezas.vercel.app",
+        "description": "Cleaning in Porto and Matosinhos: deep cleans, after building works, offices, sofas, windows and terraces.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Cleaning",
+        "location": "Porto",
+        "reviewCount": "86+",
+        "rating": "4.3"
+      },
+      {
         "id": "cleaning-vassourinha",
         "name": "Vassourinha",
         "category": "Website",
@@ -11012,7 +11030,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "618 projects across 68 industries",
+    "projectCount": "619 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
