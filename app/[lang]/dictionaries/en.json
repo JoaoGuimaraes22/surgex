@@ -9379,6 +9379,24 @@
         "rating": "4.7"
       },
       {
+        "id": "vet-duaspatas",
+        "name": "Clínica Veterinária Duas + Duas Patas",
+        "category": "Website",
+        "image": "/portfolio/vet-duaspatas.webp",
+        "url": "https://demo-vet-duaspatas.vercel.app",
+        "description": "Vet clinic for dogs and cats in Porto Salvo, Oeiras, since 2001.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Oeiras",
+        "reviewCount": "25+",
+        "rating": "4.9"
+      },
+      {
         "id": "vet-fernandesbrito",
         "name": "Clínica Veterinária Fernandes Brito",
         "category": "Website",
@@ -10724,7 +10742,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "602 projects across 68 industries",
+    "projectCount": "603 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
