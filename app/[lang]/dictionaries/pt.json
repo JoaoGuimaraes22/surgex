@@ -9299,6 +9299,24 @@
         "rating": "5"
       },
       {
+        "id": "cleaning-veneclean",
+        "name": "Veneclean",
+        "category": "Website",
+        "image": "/portfolio/cleaning-veneclean.webp",
+        "url": "https://demo-cleaning-veneclean.vercel.app",
+        "description": "Limpeza de sofás e interiores de carro em Canidelo, Vila Nova de Gaia.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Limpeza",
+        "location": "Vila Nova de Gaia",
+        "reviewCount": "19+",
+        "rating": "4.9"
+      },
+      {
         "id": "condo-9zero9",
         "name": "9zero9 - Administração de Condomínios",
         "category": "Website",
@@ -10855,7 +10873,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "609 projetos em 68 setores",
+    "projectCount": "610 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
