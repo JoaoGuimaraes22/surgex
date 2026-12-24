@@ -6073,6 +6073,24 @@
         "rating": "5.0"
       },
       {
+        "id": "vet-abrunheira",
+        "name": "Centro Veterinário Abrunheira",
+        "category": "Website",
+        "image": "/portfolio/vet-abrunheira.webp",
+        "url": "https://demo-vet-abrunheira.vercel.app",
+        "description": "Veterinário de bairro na Abrunheira, Sintra: consultas, vacinas, cirurgia, ecografia, domicílios e tosquias.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinário",
+        "location": "Sintra",
+        "reviewCount": "102+",
+        "rating": "5"
+      },
+      {
         "id": "vet-cvalmada",
         "name": "Centro Veterinário de Almada",
         "category": "Website",
@@ -10981,7 +10999,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "616 projetos em 68 setores",
+    "projectCount": "617 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

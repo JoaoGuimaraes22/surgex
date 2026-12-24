@@ -9000,6 +9000,24 @@
         "rating": "5.0"
       },
       {
+        "id": "vet-abrunheira",
+        "name": "Centro Veterinário Abrunheira",
+        "category": "Website",
+        "image": "/portfolio/vet-abrunheira.webp",
+        "url": "https://demo-vet-abrunheira.vercel.app",
+        "description": "Neighbourhood vet in Abrunheira, Sintra: consultations, vaccines, surgery, ultrasound, home visits and grooming.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Sintra",
+        "reviewCount": "102+",
+        "rating": "5"
+      },
+      {
         "id": "vet-cvalmada",
         "name": "Centro Veterinário de Almada",
         "category": "Website",
@@ -10976,7 +10994,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "616 projects across 68 industries",
+    "projectCount": "617 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
