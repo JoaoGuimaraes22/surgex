@@ -819,6 +819,24 @@
         "rating": "5"
       },
       {
+        "id": "estetica-cirleiafrancisca",
+        "name": "Cirleia Francisca Centro de Estética",
+        "category": "Website",
+        "image": "/portfolio/estetica-cirleiafrancisca.webp",
+        "url": "https://demo-estetica-cirleiafrancisca.vercel.app",
+        "description": "Brow design with thread, gel nails, laser hair removal and bridal make-up in Vila Nova de Famalicão.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Aesthetics",
+        "location": "Vila Nova de Famalicão",
+        "reviewCount": "63+",
+        "rating": "5"
+      },
+      {
         "id": "medspa-academymorena",
         "name": "Clinic Academy Morena by Izabel Majeschi",
         "category": "Website",
@@ -10470,7 +10488,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "588 projects across 67 industries",
+    "projectCount": "589 projects across 67 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
