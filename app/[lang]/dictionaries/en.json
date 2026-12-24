@@ -5689,6 +5689,24 @@
         "rating": "4.9"
       },
       {
+        "id": "mechanic-mfs",
+        "name": "MFS Centro Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-mfs.webp",
+        "url": "https://demo-mechanic-mfs.vercel.app",
+        "description": "Car workshop on Rua de Francos, Porto: exhausts, brakes, servicing, electrics and diagnostics.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Porto",
+        "reviewCount": "55+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-miguelcunha",
         "name": "Miguel Cunha Motors",
         "category": "Website",
@@ -10868,7 +10886,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "610 projects across 68 industries",
+    "projectCount": "611 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

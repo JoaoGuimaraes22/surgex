@@ -2780,6 +2780,24 @@
         "rating": "4.9"
       },
       {
+        "id": "mechanic-mfs",
+        "name": "MFS Centro Auto",
+        "category": "Website",
+        "image": "/portfolio/mechanic-mfs.webp",
+        "url": "https://demo-mechanic-mfs.vercel.app",
+        "description": "Oficina na Rua de Francos, Porto: escapes, travões, revisões, eletricidade e diagnóstico eletrónico.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânica",
+        "location": "Porto",
+        "reviewCount": "55+",
+        "rating": "4.8"
+      },
+      {
         "id": "mechanic-miguelcunha",
         "name": "Miguel Cunha Motors",
         "category": "Website",
@@ -10873,7 +10891,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "610 projetos em 68 setores",
+    "projectCount": "611 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
