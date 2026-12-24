@@ -4809,6 +4809,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-arganilense",
+        "name": "Auto Garagem Arganilense",
+        "category": "Website",
+        "image": "/portfolio/mechanic-arganilense.webp",
+        "url": "https://demo-mechanic-arganilense.vercel.app",
+        "description": "Car workshop on Praça Paiva Couceiro, Lisbon, since 1950: servicing, repairs, tyres, batteries and hand wash.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mechanic",
+        "location": "Lisboa",
+        "reviewCount": "237+",
+        "rating": "4.4"
+      },
+      {
         "id": "mechanic-autoideal",
         "name": "Auto Ideal Fonte Nova",
         "category": "Website",
@@ -10546,7 +10564,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "592 projects across 68 industries",
+    "projectCount": "593 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },

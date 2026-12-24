@@ -2008,6 +2008,24 @@
         "rating": "4.8"
       },
       {
+        "id": "mechanic-arganilense",
+        "name": "Auto Garagem Arganilense",
+        "category": "Website",
+        "image": "/portfolio/mechanic-arganilense.webp",
+        "url": "https://demo-mechanic-arganilense.vercel.app",
+        "description": "Oficina na Praça Paiva Couceiro, em Lisboa, desde 1950: revisões, mecânica, pneus, baterias e lavagem à mão.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Mecânico",
+        "location": "Lisboa",
+        "reviewCount": "237+",
+        "rating": "4.4"
+      },
+      {
         "id": "mechanic-autoideal",
         "name": "Auto Ideal Fonte Nova",
         "category": "Website",
@@ -10551,7 +10569,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "592 projetos em 68 setores",
+    "projectCount": "593 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
