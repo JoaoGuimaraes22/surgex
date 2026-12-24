@@ -3968,6 +3968,24 @@
         "rating": "5"
       },
       {
+        "id": "plumber-bercodagua",
+        "name": "Pichelaria Berçodagua",
+        "category": "Website",
+        "image": "/portfolio/plumber-bercodagua.webp",
+        "url": "https://demo-plumber-bercodagua.vercel.app",
+        "description": "Canalização em São Torcato, Guimarães: bases de duche, bombas de calor, redes de água, esgotos e tubos de queda.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Canalizações",
+        "location": "Guimarães",
+        "reviewCount": "5+",
+        "rating": "5"
+      },
+      {
         "id": "plumbing-madureira",
         "name": "Pichelaria Madureira",
         "category": "Website",
@@ -10569,7 +10587,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "593 projetos em 68 setores",
+    "projectCount": "594 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

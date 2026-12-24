@@ -6769,6 +6769,24 @@
         "rating": "5"
       },
       {
+        "id": "plumber-bercodagua",
+        "name": "Pichelaria Berçodagua",
+        "category": "Website",
+        "image": "/portfolio/plumber-bercodagua.webp",
+        "url": "https://demo-plumber-bercodagua.vercel.app",
+        "description": "Plumbing in São Torcato, Guimarães: shower trays, heat pump water heaters, water pipes, drains and downpipes.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Plumbing",
+        "location": "Guimarães",
+        "reviewCount": "5+",
+        "rating": "5"
+      },
+      {
         "id": "plumbing-madureira",
         "name": "Pichelaria Madureira",
         "category": "Website",
@@ -10564,7 +10582,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "593 projects across 68 industries",
+    "projectCount": "594 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
