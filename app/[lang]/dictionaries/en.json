@@ -9649,6 +9649,24 @@
         "rating": "4.6"
       },
       {
+        "id": "vet-luisanunes",
+        "name": "Consultório Veterinário Dra. Luísa Nunes",
+        "category": "Website",
+        "image": "/portfolio/vet-luisanunes.webp",
+        "url": "https://demo-vet-luisanunes.vercel.app",
+        "description": "Vet practice and pet grooming salon in Torre da Marinha, Seixal.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Veterinary",
+        "location": "Seixal",
+        "reviewCount": "139+",
+        "rating": "4.9"
+      },
+      {
         "id": "vet-santiago",
         "name": "Consultório Veterinário Santiago II",
         "category": "Website",
@@ -10832,7 +10850,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "608 projects across 68 industries",
+    "projectCount": "609 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
