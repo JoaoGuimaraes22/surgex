@@ -4326,6 +4326,24 @@
         "rating": "4.3"
       },
       {
+        "id": "realestate-imocasa",
+        "name": "Imocasa",
+        "category": "Website",
+        "image": "/portfolio/realestate-imocasa.webp",
+        "url": "https://demo-realestate-imocasa.vercel.app",
+        "description": "Imobiliária em Barcelos desde 1993.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Imobiliária",
+        "location": "Barcelos",
+        "reviewCount": "1+",
+        "rating": "5"
+      },
+      {
         "id": "realestate-patriciavieira",
         "name": "Patrícia Vieira - Mediação Imobiliária",
         "category": "Website",
@@ -10747,7 +10765,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "603 projetos em 68 setores",
+    "projectCount": "604 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
