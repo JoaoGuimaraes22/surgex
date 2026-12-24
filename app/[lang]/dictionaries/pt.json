@@ -1378,6 +1378,24 @@
         "rating": "4.6"
       },
       {
+        "id": "locksmith-xavexira",
+        "name": "XaveXira",
+        "category": "Website",
+        "image": "/portfolio/locksmith-xavexira.webp",
+        "url": "https://demo-locksmith-xavexira.vercel.app",
+        "description": "Carimbos numa hora, cópias de chaves, chaves auto codificadas, comandos de portão e placas gravadas.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Chaves & Fechaduras",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "2+",
+        "rating": "5"
+      },
+      {
         "id": "martialarts-miga",
         "name": "Miga Fight Team",
         "category": "Website",
@@ -10641,7 +10659,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "597 projetos em 68 setores",
+    "projectCount": "598 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },

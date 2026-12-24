@@ -4215,6 +4215,24 @@
         "rating": "4.6"
       },
       {
+        "id": "locksmith-xavexira",
+        "name": "XaveXira",
+        "category": "Website",
+        "image": "/portfolio/locksmith-xavexira.webp",
+        "url": "https://demo-locksmith-xavexira.vercel.app",
+        "description": "Rubber stamps in an hour, key copies, coded car keys, gate remotes and engraved plates.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Locksmith",
+        "location": "Vila Franca de Xira",
+        "reviewCount": "2+",
+        "rating": "5"
+      },
+      {
         "id": "martialarts-miga",
         "name": "Miga Fight Team",
         "category": "Website",
@@ -10636,7 +10654,7 @@
       }
     ],
     "nicheNavLabel": "BROWSE BY NICHE",
-    "projectCount": "597 projects across 68 industries",
+    "projectCount": "598 projects across 68 industries",
     "cityFilterLabel": "FILTER BY CITY",
     "cityFilterAll": "All Cities"
   },
