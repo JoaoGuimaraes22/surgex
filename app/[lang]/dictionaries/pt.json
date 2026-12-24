@@ -1000,6 +1000,24 @@
         "rating": "4.3"
       },
       {
+        "id": "laundry-gira",
+        "name": "Lavandaria Gira",
+        "category": "Website",
+        "image": "/portfolio/laundry-gira.webp",
+        "url": "https://demo-laundry-gira.vercel.app",
+        "description": "Lavandaria self-service na Rua da Constituição, Porto.",
+        "services": [
+          "Web Design",
+          "SEO",
+          "Google Reviews Integration",
+          "Multi-language"
+        ],
+        "niche": "Lavandaria",
+        "location": "Porto",
+        "reviewCount": "123+",
+        "rating": "4.3"
+      },
+      {
         "id": "lavandaria-splashwash",
         "name": "Lavandaria Splashwash",
         "category": "Website",
@@ -10677,7 +10695,7 @@
       }
     ],
     "nicheNavLabel": "EXPLORAR POR NICHO",
-    "projectCount": "599 projetos em 68 setores",
+    "projectCount": "600 projetos em 68 setores",
     "cityFilterLabel": "FILTRAR POR CIDADE",
     "cityFilterAll": "Todas as Cidades"
   },
